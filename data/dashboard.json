@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T08:27:35+00:00",
-    "run_id": "20261130T082735Z",
+    "generated_at": "2026-12-01T02:10:58+00:00",
+    "run_id": "20261201T021058Z",
     "timezone": "Australia/Sydney",
     "currency": "AUD",
     "black_friday": "2026-11-27",
@@ -9,18 +9,18 @@
     "brands_total": 77,
     "scan_ok": 61,
     "scan_failed": 16,
-    "last_successful_scan": "2026-11-30T08:27:35+00:00",
-    "live_black_friday": 26,
-    "live_regular": 12,
+    "last_successful_scan": "2026-12-01T02:10:58+00:00",
+    "live_black_friday": 16,
+    "live_regular": 9,
     "counts": {
-      "LIVE": 25,
-      "UPCOMING": 12,
+      "LIVE": 15,
+      "UPCOMING": 13,
       "EARLY_ACCESS": 1,
-      "NOT_ANNOUNCED": 14,
-      "ENDED": 2,
-      "NEEDS_CHECKING": 23
+      "NOT_ANNOUNCED": 15,
+      "ENDED": 5,
+      "NEEDS_CHECKING": 28
     },
-    "new_events": 6
+    "new_events": 33
   },
   "brands": [
     {
@@ -87,7 +87,7 @@
         "summary": "30-day returns by post only. Free delivery for adiClub members; guests free over $120.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -98,7 +98,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -109,7 +109,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 58,
+        "consecutive_failures": 59,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -161,7 +161,7 @@
         "shipping": "https://www.amazon.com.au/gp/help/customer/display.html?nodeId=GZXW7X6AKTHNUP6H"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "ENDED",
         "basis": "verified",
         "confidence": "high",
         "name": "Amazon Black Friday Sale 2026",
@@ -196,8 +196,8 @@
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
-          "url": "https://www.amazon.com.au/",
-          "title": "Amazon.com.au: Shop online for Electronics, Apparel, Toys, Books, DVDs & more"
+          "url": "https://www.amazon.com.au/dp/B0H2LFPQR8/",
+          "title": "Blink Outdoor Camera 2K+ (1 Camera System Black) + FREE Blink Video Doorbell 2K+ (Black) — Wireless smart security, DIY "
         },
         "regular_active": false
       },
@@ -226,7 +226,7 @@
         "summary": "Free returns within 30 days on eligible Amazon-fulfilled fashion (look for 'FREE Returns'). Free delivery on eligible orders over $59.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -239,29 +239,35 @@
         "reason": "HTTP 503"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
         "errors": [],
         "consecutive_failures": 0,
         "discovered": [
-          "https://www.amazon.com.au/blackfriday",
-          "https://www.amazon.com.au/blackfriday/",
-          "https://www.amazon.com.au/dp/B0H2LFPQR8/",
-          "https://www.amazon.com.au/b/",
-          "https://www.amazon.com.au/Cardo-PACKTALK-Motorcycle-Communication-Detection/dp/B0CZS57XYN"
+          "https://www.amazon.com.au/blackfriday/"
         ],
         "stale": false,
         "policy_errors": [
           {
             "url": "https://www.amazon.com.au/gp/help/customer/display.html?nodeId=GZXW7X6AKTHNUP6H",
-            "error": "HTTP 403 (likely bot protection)"
+            "error": "HTTP 503"
           }
         ]
       },
       "recent_changes": [
+        {
+          "id": "7352bc4d6479",
+          "brand": "amazon",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "ENDED",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "b36fa6863d10",
           "brand": "amazon",
@@ -283,7 +289,7 @@
           "run": "20261105T103342Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "culture-kings",
@@ -294,18 +300,18 @@
       "notes": null,
       "links": {
         "home": "https://www.culturekings.com.au/",
-        "sale": "https://www.culturekings.com.au/",
+        "sale": "https://www.culturekings.com.au/collections/black-friday-3-for-99",
         "returns": "https://www.culturekings.com.au/pages/shipping-returns",
         "shipping": "https://www.culturekings.com.au/pages/shipping-returns"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "UPCOMING",
         "basis": "auto",
-        "confidence": "medium",
+        "confidence": "low",
         "name": null,
-        "discount_text": "UP TO 70% OFF",
-        "discount_max_pct": 70,
-        "discount_kind": "up_to",
+        "discount_text": null,
+        "discount_max_pct": null,
+        "discount_kind": null,
         "scope": "UNKNOWN",
         "start": null,
         "end": null,
@@ -315,27 +321,27 @@
         "code": null,
         "early_access": null,
         "conditions": null,
-        "evidence": "he Next and Previous buttons to navigate through the slides, and the Pause button to stop automatic rotation. BLACK FRIDAY | 3 FOR $99 SHOP NOW - Back Catalogue BLACK FRIDAY | UP TO 70% OFF SHOP NOW - Back Catalogue Free EXPRESS Shi",
-        "source_url": "https://www.culturekings.com.au/",
+        "evidence": "cy Policy & Terms. This is a carousel. Use the Next and Previous buttons to navigate through the slides. Home BLACK FRIDAY - 3 FOR $99 BLACK FRIDAY - 3 FOR $99 Filter Filter: Filter Applied filters: Categories Brand Size Gender Colo",
+        "source_url": "https://www.culturekings.com.au/collections/black-friday-3-for-99",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
         "sale_type": "black_friday",
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "UP TO 70% OFF",
-          "discount_max_pct": 70,
-          "discount_kind": "up_to",
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
-          "early_access": false,
+          "early_access": true,
           "dates_seen": [],
-          "evidence": "he Next and Previous buttons to navigate through the slides, and the Pause button to stop automatic rotation. BLACK FRIDAY | 3 FOR $99 SHOP NOW - Back Catalogue BLACK FRIDAY | UP TO 70% OFF SHOP NOW - Back Catalogue Free EXPRESS Shi",
+          "evidence": "cy Policy & Terms. This is a carousel. Use the Next and Previous buttons to navigate through the slides. Home BLACK FRIDAY - 3 FOR $99 BLACK FRIDAY - 3 FOR $99 Filter Filter: Filter Applied filters: Categories Brand Size Gender Colo",
           "free_shipping_threshold_hint": null,
-          "status": "LIVE",
-          "confidence": "medium",
-          "url": "https://www.culturekings.com.au/",
-          "title": "Culture Kings - Streetwear Clothing & Sneakers OnlineAmerican ExpressApple PayGoogle PayMastercardPayPalShop PayUnion Pa"
+          "status": "UPCOMING",
+          "confidence": "low",
+          "url": "https://www.culturekings.com.au/collections/black-friday-3-for-99",
+          "title": "BLACK FRIDAY - 3 FOR $99 | Culture KingsAmerican ExpressApple PayGoogle PayMastercardPayPalShop PayUnion PayVisaAfterpay"
         },
         "regular_active": false
       },
@@ -365,7 +371,7 @@
         "summary": "30 days for exchange or store credit. Online refunds cost an $8.95 handling fee. Free in-store returns.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -375,16 +381,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
-        "discounted": 276,
-        "share": 0.138,
+        "discounted": 58,
+        "share": 0.029,
         "max_pct": 70,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -398,6 +404,26 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "9ad74f568f75",
+          "brand": "culture-kings",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "UPCOMING",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "bf409eb2bbd2",
+          "brand": "culture-kings",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "UP TO 70% OFF",
+          "new": null,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "abdd07c937f9",
           "brand": "culture-kings",
@@ -457,29 +483,9 @@
           "new": 30,
           "at": "2026-11-05T09:31:13+00:00",
           "run": "20261105T093113Z"
-        },
-        {
-          "id": "18d33fdcd4cd",
-          "brand": "culture-kings",
-          "field": "policy.shipping.free_threshold_aud",
-          "label": "Free shipping threshold",
-          "old": null,
-          "new": 75,
-          "at": "2026-11-05T09:31:13+00:00",
-          "run": "20261105T093113Z"
-        },
-        {
-          "id": "71ad687585e8",
-          "brand": "culture-kings",
-          "field": "brand",
-          "label": "Now tracking",
-          "old": null,
-          "new": "Culture Kings",
-          "at": "2026-11-05T09:05:28+00:00",
-          "run": "20261105T090528Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "elite-eleven",
@@ -564,7 +570,7 @@
         "summary": "Free returns for Australian customers within 30 days (store credit, or refund less a fee). Sale-period returns: store credit only.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -574,7 +580,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
         "discounted": 1937,
         "share": 0.969,
@@ -582,8 +588,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -638,7 +644,7 @@
       "notes": null,
       "links": {
         "home": "https://evdnce.com/",
-        "sale": "https://evdnce.com/",
+        "sale": "https://evdnce.com/collections/black-friday",
         "returns": "https://evdnce.com/pages/help-center",
         "shipping": "https://evdnce.com/pages/help-center"
       },
@@ -660,7 +666,7 @@
         "early_access": null,
         "conditions": "Corrected 5 Nov: no real sale. The banner contradicts the store's prices. A handful of items are marked down.",
         "evidence": "Skip to content BLACK FRIDAY: UP TO 50% OFF BLACK FRIDAY IS LIVE. SHOP NOW NEW FOR BLACK FRIDAY: JUST DROPPED Free shipping on orders over",
-        "source_url": "https://evdnce.com/",
+        "source_url": "https://evdnce.com/collections/black-friday",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "verified",
         "sale_type": "black_friday",
@@ -678,8 +684,8 @@
           "free_shipping_threshold_hint": 250,
           "status": "LIVE",
           "confidence": "medium",
-          "url": "https://evdnce.com/",
-          "title": "EVDNCE | Premium Activewear Designed To Inspire"
+          "url": "https://evdnce.com/collections/black-friday",
+          "title": "Black Friday Sale: Up to 50% Off | EVDNCE"
         },
         "regular_active": false
       },
@@ -708,7 +714,7 @@
         "summary": "14-day returns via the Loop portal; $9.95 handling and return postage deducted from refunds. Free shipping over AU$250.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -718,20 +724,29 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
-        "products": 489,
-        "discounted": 488,
+        "checked_at": "2026-12-01T02:10:58+00:00",
+        "products": 482,
+        "discounted": 481,
         "share": 0.998,
         "max_pct": 50,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
-        "pages_ok": 4,
+        "pages_ok": 2,
         "pages_tried": 4,
-        "errors": [],
+        "errors": [
+          {
+            "url": "https://evdnce.com/",
+            "error": "HTTP 500"
+          },
+          {
+            "url": "https://evdnce.com/collections/black-friday-2026-preview",
+            "error": "HTTP 500"
+          }
+        ],
         "consecutive_failures": 0,
         "discovered": [
           "https://evdnce.com/collections/black-friday-2026-preview",
@@ -904,7 +919,7 @@
         "summary": "Free returns in Australia via the returns portal, 30 days. Free standard shipping over $100.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -918,8 +933,8 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -927,9 +942,7 @@
         "consecutive_failures": 0,
         "discovered": [
           "https://au.gymshark.com/collections/outlet",
-          "https://au.gymshark.com/pages/black-friday",
-          "https://au.gymshark.com/collections/outlet/womens",
-          "https://au.gymshark.com/collections/outlet/mens"
+          "https://au.gymshark.com/pages/black-friday"
         ],
         "stale": false,
         "policy_errors": []
@@ -1071,7 +1084,7 @@
         "summary": "No change-of-mind refunds on online orders. Statutory rights for faulty goods still apply.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -1082,8 +1095,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1194,23 +1207,23 @@
         "summary": "30-day change-of-mind refunds for unused, unopened products; category exclusions apply.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
-        "discounted": 46,
-        "share": 0.023,
-        "max_pct": 52,
+        "discounted": 22,
+        "share": 0.011,
+        "max_pct": 67,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1258,13 +1271,13 @@
         "shipping": "https://www.lskd.co/pages/shipping"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "NEEDS_CHECKING",
         "basis": "auto",
-        "confidence": "medium",
+        "confidence": "low",
         "name": null,
-        "discount_text": "30% Off",
-        "discount_max_pct": 30,
-        "discount_kind": "flat",
+        "discount_text": null,
+        "discount_max_pct": null,
+        "discount_kind": null,
         "scope": "UNKNOWN",
         "start": null,
         "end": null,
@@ -1274,27 +1287,27 @@
         "code": null,
         "early_access": null,
         "conditions": null,
-        "evidence": "es Track My Order Contact Us Gift Card Balance Check FAQs Shipping AU / $ AUD Back Menu Close navigation menu Black Friday Womens 30% Off Leggings 30% Off Sports Bras 30% Off Tees & Tanks 30% Off Run Shorts 30% Off Bike Shorts Shop",
+        "evidence": "lskd.co/pages/black-friday redirects to the home page; no Black Friday 2026 sale wording found on 5 Nov.",
         "source_url": "https://www.lskd.co/",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
-        "sale_type": "black_friday",
+        "sale_type": null,
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "30% Off",
-          "discount_max_pct": 30,
-          "discount_kind": "flat",
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "es Track My Order Contact Us Gift Card Balance Check FAQs Shipping AU / $ AUD Back Menu Close navigation menu Black Friday Womens 30% Off Leggings 30% Off Sports Bras 30% Off Tees & Tanks 30% Off Run Shorts 30% Off Bike Shorts Shop",
+          "evidence": "ard our community goes every year we’re expecting a 5 day delay. We will keep you updated! Q. Can I return my Black Friday order? Yes absolutely! There are no changes to our returns policy. FREE returns for AU, NZ, US, UK, SG and CA",
           "free_shipping_threshold_hint": null,
-          "status": "LIVE",
-          "confidence": "medium",
-          "url": "https://www.lskd.co/",
-          "title": "LSKD | Official LSKD Online Store - Train / Run / All Day ApparelCustomerShopping CartAliPayAmerican ExpressApple PayGoo"
+          "status": "NEEDS_CHECKING",
+          "confidence": "low",
+          "url": "https://www.lskd.co/pages/black-friday",
+          "title": "Black Friday Sales & Deals | LSKDCustomerShopping CartAliPayAmerican ExpressApple PayGoogle PayMastercardPayPalShop PayU"
         },
         "regular_active": false
       },
@@ -1323,7 +1336,7 @@
         "summary": "30 days for a refund, 60 days for exchange or store credit. Return postage free only in some cases.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -1332,16 +1345,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
-        "discounted": 1920,
-        "share": 0.96,
-        "max_pct": 71,
+        "discounted": 239,
+        "share": 0.119,
+        "max_pct": 95,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1359,6 +1372,26 @@
         ]
       },
       "recent_changes": [
+        {
+          "id": "66f77ae515f5",
+          "brand": "lskd",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "NEEDS_CHECKING",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "051bb9f6f9ac",
+          "brand": "lskd",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "30% Off",
+          "new": null,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "015b273b38ca",
           "brand": "lskd",
@@ -1410,7 +1443,7 @@
           "run": "20261105T090528Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "lululemon",
@@ -1474,7 +1507,7 @@
         "summary": "Free 30-day returns by post or in store, but sale and We Made Too Much items are excluded. Free shipping when signed in.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -1485,7 +1518,7 @@
         "reason": "TimeoutError: The read operation timed out"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -1496,7 +1529,7 @@
             "error": "TimeoutError: The read operation timed out"
           }
         ],
-        "consecutive_failures": 58,
+        "consecutive_failures": 59,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -1553,18 +1586,18 @@
       "notes": null,
       "links": {
         "home": "https://www.nike.com/au/",
-        "sale": "https://www.nike.com/au/",
+        "sale": "https://www.nike.com/au/w/black-friday-2phlm",
         "returns": "https://www.nike.com/au/help/a/returns-policy",
         "shipping": "https://www.nike.com/au/help/a/shipping-delivery"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "NEEDS_CHECKING",
         "basis": "auto",
-        "confidence": "medium",
+        "confidence": "low",
         "name": "Black Friday Sale",
-        "discount_text": "Up to 30% off",
-        "discount_max_pct": 30,
-        "discount_kind": "up_to",
+        "discount_text": null,
+        "discount_max_pct": null,
+        "discount_kind": null,
         "scope": "UNKNOWN",
         "start": null,
         "end": null,
@@ -1574,27 +1607,27 @@
         "code": null,
         "early_access": "Sign-up for early access offered",
         "conditions": null,
-        "evidence": "ery Returns Size Charts Contact Us Privacy Policy Terms of Sale Terms of Use Send Us Feedback Join Us Sign In Black Friday Sale Featured Categories Shop All Take a Further 20% Off Sale Styles^ Up to 30% off Select Full Price Styles*",
-        "source_url": "https://www.nike.com/au/",
+        "evidence": "Something is coming... Sign up for early access to our biggest sale of the year",
+        "source_url": "https://www.nike.com/au/w/black-friday-2phlm",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "sale_type": "black_friday",
+        "sale_type": null,
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "Up to 30% off",
-          "discount_max_pct": 30,
-          "discount_kind": "up_to",
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "ery Returns Size Charts Contact Us Privacy Policy Terms of Sale Terms of Use Send Us Feedback Join Us Sign In Black Friday Sale Featured Categories Shop All Take a Further 20% Off Sale Styles^ Up to 30% off Select Full Price Styles*",
+          "evidence": "keSKIMS Lookbook NikeSKIMS Bra Guide NikeSKIMS Collection Guide SNKRS Cancel Cancel Popular Search Terms Nike Black Friday (555) (1) Sale & Offers (1) Gender Kids Shop By Price Colour Shoes Tops & T-Shirts Hoodies & Sweatshirts Jack",
           "free_shipping_threshold_hint": null,
-          "status": "LIVE",
-          "confidence": "medium",
-          "url": "https://www.nike.com/au/",
-          "title": "Nike Black Friday Sale. Up to 30% Off Select Styles* . Nike AU"
+          "status": "NEEDS_CHECKING",
+          "confidence": "low",
+          "url": "https://www.nike.com/au/w/black-friday-2phlm",
+          "title": "Nike Black Friday Sale & Deals 2026. Nike AU"
         },
         "regular_active": false
       },
@@ -1626,7 +1659,7 @@
         "summary": "30-day returns (60 days for 1 Nov to 25 Dec purchases). Free return postage for Nike Members; guests pay $9.95.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -1640,8 +1673,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -1658,6 +1691,26 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "3a5ecf6db25b",
+          "brand": "nike",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "NEEDS_CHECKING",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "c051c5caa874",
+          "brand": "nike",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "Up to 30% off",
+          "new": null,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "61743af7365b",
           "brand": "nike",
@@ -1717,19 +1770,9 @@
           "new": false,
           "at": "2026-11-05T10:33:42+00:00",
           "run": "20261105T103342Z"
-        },
-        {
-          "id": "437febfe92d0",
-          "brand": "nike",
-          "field": "brand",
-          "label": "Now tracking",
-          "old": null,
-          "new": "Nike",
-          "at": "2026-11-05T09:05:28+00:00",
-          "run": "20261105T090528Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "samsung",
@@ -1808,7 +1851,7 @@
         "summary": "Change-of-mind returns only for unopened mobile devices within 14 days. Free delivery on mobile products only.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -1819,8 +1862,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1918,7 +1961,7 @@
         "summary": "Free change-of-mind returns within 30 days. Sale items returnable unless marked Final Sale.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -1929,7 +1972,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": "2026-11-05T09:05:28+00:00",
         "ok": false,
         "pages_ok": 0,
@@ -1944,7 +1987,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 57,
+        "consecutive_failures": 58,
         "discovered": [
           "https://www.theiconic.com.au/black-friday/"
         ],
@@ -2024,7 +2067,7 @@
         "code": null,
         "early_access": null,
         "conditions": "Seen on the global Black Friday page; Australian dates and discount not stated.",
-        "evidence": "Skip to Content See all promotions A Very Abercrombie Black Friday: 25-50% Off Everything A&F* • Free Standard Shipping and Handling On All Orders Over $99^ • A Very Abercrombi",
+        "evidence": "Skip to Content See all promotions A Very Abercrombie Cyber Monday: 25-50% Off Everything A&F* • Plus, Free Standard Shipping and Handling On All Orders** • A Very Abercrombie",
         "source_url": "https://www.abercrombie.com/shop/us/black-friday?originalStore=wd",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
@@ -2039,8 +2082,8 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "Skip to Content See all promotions A Very Abercrombie Black Friday: 25-50% Off Everything A&F* • Free Standard Shipping and Handling On All Orders Over $99^ • A Very Abercrombi",
-          "free_shipping_threshold_hint": 99,
+          "evidence": "Skip to Content See all promotions A Very Abercrombie Cyber Monday: 25-50% Off Everything A&F* • Plus, Free Standard Shipping and Handling On All Orders** • A Very Abercrombie",
+          "free_shipping_threshold_hint": null,
           "status": "LIVE",
           "confidence": "medium",
           "url": "https://www.abercrombie.com/shop/us/black-friday?originalStore=wd",
@@ -2068,7 +2111,7 @@
         "summary": "Australian return and delivery terms could not be verified; the pages served were US-region content.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -2082,8 +2125,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -2256,7 +2299,7 @@
         "summary": "30-day returns at your cost. Shipping $15, free over A$230, duties included.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -2266,16 +2309,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
-        "products": 246,
+        "checked_at": "2026-12-01T02:10:58+00:00",
+        "products": 247,
         "discounted": 1,
         "share": 0.004,
         "max_pct": 21,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -2353,7 +2396,7 @@
         },
         "regular": {
           "name": "Store-wide markdowns",
-          "discount_text": "Up to 61% off (55% of products)",
+          "discount_text": "Up to 61% off (52% of products)",
           "discount_max_pct": 61,
           "basis": "feed"
         },
@@ -2382,7 +2425,7 @@
         "summary": "30-day returns with return shipping covered. Free worldwide shipping over US$75.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "shipping"
@@ -2391,16 +2434,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
-        "products": 228,
-        "discounted": 126,
-        "share": 0.553,
+        "checked_at": "2026-12-01T02:10:58+00:00",
+        "products": 226,
+        "discounted": 117,
+        "share": 0.518,
         "max_pct": 61,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -2552,7 +2595,7 @@
         "summary": "30-day returns but you pay return postage; no prepaid label or exchanges for international orders. Final Sale excluded.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -2562,7 +2605,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 1256,
         "discounted": 1255,
         "share": 0.999,
@@ -2570,8 +2613,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -2702,13 +2745,16 @@
           "code": null,
           "future_language": false,
           "early_access": false,
-          "dates_seen": [],
-          "evidence": "ast chance to get an Apple Gift Card. Up to A$420 ◊ when you make an eligible purchase during the Apple Store Black Friday Event. Shop iPhone Meet the most powerful iPhone line-up ever. Learn more Shop iPhone MacBook Neo Amazing Mac",
+          "dates_seen": [
+            "27 November",
+            "30 November"
+          ],
+          "evidence": "Apple Store Mac iPad iPhone Watch Vision AirPods Home Entertainment Accessories Support 0 + Apple Store Black Friday Event 2026 Terms and Conditions Customers shall receive an Apple Gift Card with the purchase of eligible Appl",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
-          "url": "https://www.apple.com/au/",
-          "title": "Apple (Australia)"
+          "url": "https://www.apple.com/au/shop/gifts/black-friday-event/terms-conditions",
+          "title": "Black Friday Event Terms and Conditions - Apple (AU)"
         },
         "regular_active": false
       },
@@ -2734,7 +2780,7 @@
         "summary": "14-day returns, free by post or in store. Free delivery.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -2748,8 +2794,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -2852,7 +2898,7 @@
         "summary": "45-day returns (60 for OneASICS members). Free returns for members, $9.99 for guests. Final Sale excluded. Free shipping over $199.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -2863,7 +2909,7 @@
         "reason": "HTTP 302"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -2874,7 +2920,7 @@
             "error": "HTTP 403 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 58,
+        "consecutive_failures": 59,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -2986,7 +3032,7 @@
         "summary": "28-day returns for a refund, $8.99 return fee deducted. No exchanges. Free shipping over $120 or with Premier.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -2997,7 +3043,7 @@
         "reason": "TimeoutError: The read operation timed out"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -3008,7 +3054,7 @@
             "error": "TimeoutError: The read operation timed out"
           }
         ],
-        "consecutive_failures": 58,
+        "consecutive_failures": 59,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -3144,7 +3190,7 @@
         "summary": "30-day returns but return postage is deducted for Australia (free returns only UK/US/EU). Final Sale excluded. Free shipping over $90.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -3154,7 +3200,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
         "discounted": 1998,
         "share": 0.999,
@@ -3162,8 +3208,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 3,
@@ -3304,7 +3350,7 @@
           "discount_text": "Up to 20% off",
           "discount_max_pct": 20,
           "discount_kind": "up_to",
-          "sitewide_hint": false,
+          "sitewide_hint": true,
           "code": null,
           "future_language": false,
           "early_access": false,
@@ -3342,8 +3388,8 @@
         "summary": "Purchases 1 Nov to 29 Dec returnable until 15 Jan 2027. Free delivery, no minimum.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
-        "page_ok": true,
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
+        "page_ok": false,
         "page_changed_since_verified": [
           "returns",
           "shipping"
@@ -3356,16 +3402,26 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
-        "pages_ok": 2,
+        "pages_ok": 1,
         "pages_tried": 2,
-        "errors": [],
+        "errors": [
+          {
+            "url": "https://www.dell.com/en-au/shop/lp/black-friday-deals",
+            "error": "HTTP 403 (likely bot protection)"
+          }
+        ],
         "consecutive_failures": 0,
         "discovered": [],
         "stale": false,
-        "policy_errors": []
+        "policy_errors": [
+          {
+            "url": "https://www.dell.com/en-au/shop/dell-experience/lp/shipping-and-delivery",
+            "error": "HTTP 403 (likely bot protection)"
+          }
+        ]
       },
       "recent_changes": [
         {
@@ -3459,7 +3515,7 @@
         "summary": "45-day change-of-mind returns with free return delivery; 1 Nov to 17 Dec purchases until 31 Jan 2027. Free delivery over $89.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -3473,8 +3529,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -3592,13 +3648,7 @@
           "url": "https://www.gluestore.com.au/",
           "title": "Glue Store | Curated Streetwear, Apparel & Footwear"
         },
-        "regular": {
-          "name": "Store-wide markdowns",
-          "discount_text": "Up to 67% off (46% of products)",
-          "discount_max_pct": 67,
-          "basis": "feed"
-        },
-        "regular_active": true
+        "regular_active": false
       },
       "policy": {
         "returns": {
@@ -3616,23 +3666,23 @@
         "summary": "Online store closed for relaunch; current returns and delivery terms not available.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "unverified",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
-        "products": 732,
-        "discounted": 340,
-        "share": 0.464,
+        "checked_at": "2026-12-01T02:10:58+00:00",
+        "products": 798,
+        "discounted": 175,
+        "share": 0.219,
         "max_pct": 67,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -3643,6 +3693,16 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "7f72216dff7c",
+          "brand": "glue-store",
+          "field": "sale.regular_active",
+          "label": "Regular sale",
+          "old": true,
+          "new": false,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "635ffe049c14",
           "brand": "glue-store",
@@ -3694,7 +3754,7 @@
           "run": "20261105T093113Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "hallensteins",
@@ -3776,7 +3836,7 @@
         "summary": "30-day returns at your cost to the AU warehouse. In-store returns only in Queensland. Free shipping over $110.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -3790,8 +3850,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -3950,7 +4010,7 @@
         "summary": "60-day returns for 5 Nov to 31 Dec purchases, sale items included. Postal return label costs $10; free in store. Free shipping over $200.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -3961,7 +4021,7 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -3972,7 +4032,7 @@
             "error": "HTTP 403 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 56,
+        "consecutive_failures": 57,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -4144,7 +4204,7 @@
         "summary": "14-day change of mind; you pay return costs. Free delivery over $50.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -4158,8 +4218,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -4320,7 +4380,7 @@
         "summary": "30-day returns; you pay change-of-mind postage. Sale items: in-store exchange or gift card only. Free express over $160.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -4331,7 +4391,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -4342,7 +4402,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 54,
+        "consecutive_failures": 55,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -4448,7 +4508,7 @@
         "summary": "30-day refunds; you pay postage for change-of-mind returns by post. In-store returns accepted. Free delivery over $150.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -4459,8 +4519,8 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 2,
@@ -4643,7 +4703,7 @@
         "summary": "7-day returns for PCs only with a 20% restocking fee; clearance and accessories excluded. Free shipping.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -4654,8 +4714,8 @@
         "reason": "HTTP 503"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -4719,7 +4779,7 @@
           "run": "20261105T103342Z"
         }
       ],
-      "changed_this_run": true
+      "changed_this_run": false
     },
     {
       "id": "maniere-de-voir",
@@ -4801,7 +4861,7 @@
         "summary": "14-day returns with an A$28.65 return label. Sale items: e-gift card only. Free shipping over A$400.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -4811,16 +4871,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
-        "discounted": 1505,
-        "share": 0.752,
+        "discounted": 1506,
+        "share": 0.753,
         "max_pct": 65,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -4999,7 +5059,7 @@
         "summary": "30-day change-of-mind refunds (online orders: refund, not exchange). Clearance excluded. Free delivery over $99.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "shipping"
@@ -5012,8 +5072,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -5105,7 +5165,7 @@
           "run": "20261125T214351Z"
         }
       ],
-      "changed_this_run": true
+      "changed_this_run": false
     },
     {
       "id": "myprotein",
@@ -5116,17 +5176,17 @@
       "notes": null,
       "links": {
         "home": "https://au.myprotein.com/",
-        "sale": "https://au.myprotein.com/",
+        "sale": "https://au.myprotein.com/c/black-friday/",
         "returns": "https://au.myprotein.com/c/customer-services/returns-policy/",
         "shipping": "https://au.myprotein.com/c/customer-services/delivery-information/"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "UPCOMING",
         "basis": "auto",
-        "confidence": "medium",
+        "confidence": "low",
         "name": "Black Friday 2026 (early)",
-        "discount_text": "50% OFF",
-        "discount_max_pct": 50,
+        "discount_text": "40% off everything",
+        "discount_max_pct": 40,
         "discount_kind": "flat",
         "scope": "SITEWIDE",
         "start": null,
@@ -5137,27 +5197,29 @@
         "code": null,
         "early_access": "Extra 5% off in the app (auto-applies)",
         "conditions": "Product tiles say the discount is applied automatically. One banner also mentions code 'blackfriday'; check at checkout.",
-        "evidence": "50 World's No.1 Online Sports Nutrition Brand Extra 10% off + FREE shaker for new customers Earn $10 Credit? 🔴BLACK FRIDAY NOW LIVE.🔴 50% OFF EVERYTHING | NO CODE NEEDED. APP EXCLUSIVE | EXTRA 5% OFF | AUTO APPLIES SHOP NOW Fuel You",
-        "source_url": "https://au.myprotein.com/",
+        "evidence": "HOW DO YOU BLACK FRIDAY? 40% OFF EVERYTHING | DISCOUNT APPLIED. APP EXCLUSIVE | EXTRA 5% OFF | AUTO APPLIES",
+        "source_url": "https://au.myprotein.com/c/black-friday/",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
         "sale_type": "black_friday",
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "50% OFF",
-          "discount_max_pct": 50,
+          "discount_text": "5% OFF",
+          "discount_max_pct": 5,
           "discount_kind": "flat",
           "sitewide_hint": true,
           "code": null,
-          "future_language": false,
+          "future_language": true,
           "early_access": false,
-          "dates_seen": [],
-          "evidence": "50 World's No.1 Online Sports Nutrition Brand Extra 10% off + FREE shaker for new customers Earn $10 Credit? 🔴BLACK FRIDAY NOW LIVE.🔴 50% OFF EVERYTHING | NO CODE NEEDED. APP EXCLUSIVE | EXTRA 5% OFF | AUTO APPLIES SHOP NOW Fuel You",
+          "dates_seen": [
+            "27 November"
+          ],
+          "evidence": "SALE | 40% OFF EVERYTHING | DISCOUNT APPLIED APP EXCLUSIVE | EXTRA 5% OFF | AUTO APPLIES SHOP NOW Sign Up for Black Friday 2026 Sign up below to get exclusive Cyber Week offers and be notified first about our Black Friday deals this",
           "free_shipping_threshold_hint": 150,
-          "status": "LIVE",
-          "confidence": "medium",
-          "url": "https://au.myprotein.com/",
-          "title": "Fuel Your Ambition with the No.1 Online Sports Nutrition Brand | Myprotein AU"
+          "status": "UPCOMING",
+          "confidence": "low",
+          "url": "https://au.myprotein.com/c/black-friday/",
+          "title": "Black Friday 2026 Sign Up  |  Myprotein AU"
         },
         "regular_active": false
       },
@@ -5187,7 +5249,7 @@
         "summary": "30-day returns for a refund (no exchanges). Free delivery over $150, otherwise from $9.95.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -5201,8 +5263,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -5215,6 +5277,26 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "22da317a3d65",
+          "brand": "myprotein",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "UPCOMING",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "70199c88286b",
+          "brand": "myprotein",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "50% OFF",
+          "new": "40% off everything",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "26510b9c4e68",
           "brand": "myprotein",
@@ -5274,29 +5356,9 @@
           "new": "LIVE",
           "at": "2026-11-20T20:24:25+00:00",
           "run": "20261120T202425Z"
-        },
-        {
-          "id": "f823fdecae3e",
-          "brand": "myprotein",
-          "field": "sale.discount_text",
-          "label": "Discount",
-          "old": "40% off everything",
-          "new": "45% OFF",
-          "at": "2026-11-20T20:24:25+00:00",
-          "run": "20261120T202425Z"
-        },
-        {
-          "id": "b633506f9969",
-          "brand": "myprotein",
-          "field": "sale.status",
-          "label": "Black Friday status",
-          "old": "LIVE",
-          "new": "UPCOMING",
-          "at": "2026-11-20T07:20:12+00:00",
-          "run": "20261120T072012Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "new-balance",
@@ -5361,7 +5423,7 @@
         "summary": "Free 60-day returns by post or in store. Final sale excluded. Free shipping over $150, or free for logged-in members.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -5372,7 +5434,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -5383,7 +5445,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 58,
+        "consecutive_failures": 59,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -5455,13 +5517,13 @@
         "shipping": "https://www.on.com/en-au/faq/shipping"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "NEEDS_CHECKING",
         "basis": "auto",
-        "confidence": "medium",
+        "confidence": "low",
         "name": null,
-        "discount_text": "up to 40% off",
-        "discount_max_pct": 40,
-        "discount_kind": "up_to",
+        "discount_text": null,
+        "discount_max_pct": null,
+        "discount_kind": null,
         "scope": "UNKNOWN",
         "start": null,
         "end": null,
@@ -5471,25 +5533,25 @@
         "code": null,
         "early_access": null,
         "conditions": "Only an email sign-up for Black Friday news; no sale details.",
-        "evidence": "w Last chance: up to 40% off Shop Now Last chance: up to 40% off Shop Now Last chance: up to 40% off Shop Now Black Friday collection Shoes Apparel Cloud Our mission at On is to ignite the human spirit through movement. Inspired by",
+        "evidence": "Sign up for Black Friday and Cyber Monday, limited drops, new arrivals and more. Straight to your inbox.",
         "source_url": "https://www.on.com/en-au/collection/black-friday",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "sale_type": "black_friday",
+        "sale_type": null,
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "up to 40% off",
-          "discount_max_pct": 40,
-          "discount_kind": "up_to",
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "w Last chance: up to 40% off Shop Now Last chance: up to 40% off Shop Now Last chance: up to 40% off Shop Now Black Friday collection Shoes Apparel Cloud Our mission at On is to ignite the human spirit through movement. Inspired by",
+          "evidence": "90 days returns + free express shipping on us Happy Holidays : 90 days returns + free express shipping on us Black Friday collection Shoes Apparel Cloud Our mission at On is to ignite the human spirit through movement. Inspired by",
           "free_shipping_threshold_hint": null,
-          "status": "LIVE",
-          "confidence": "medium",
+          "status": "NEEDS_CHECKING",
+          "confidence": "low",
           "url": "https://www.on.com/en-au/collection/black-friday",
           "title": "Black Friday & Cyber Monday Deals 2026 | On Australia"
         },
@@ -5519,7 +5581,7 @@
         "summary": "Free returns; purchases 21 Oct to 31 Dec get 90 days. Free standard shipping including customs.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -5530,8 +5592,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -5542,6 +5604,26 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "cf53183582ee",
+          "brand": "on-running",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "NEEDS_CHECKING",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "2b7c9b83fe1b",
+          "brand": "on-running",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "up to 40% off",
+          "new": null,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "acbbb250b483",
           "brand": "on-running",
@@ -5599,26 +5681,6 @@
           "label": "Free return postage",
           "old": null,
           "new": "YES",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
-        },
-        {
-          "id": "f94ba18cab41",
-          "brand": "on-running",
-          "field": "policy.returns.change_of_mind",
-          "label": "Change-of-mind returns",
-          "old": null,
-          "new": "YES",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
-        },
-        {
-          "id": "31acae35a5f5",
-          "brand": "on-running",
-          "field": "policy.returns.window_days",
-          "label": "Returns window",
-          "old": null,
-          "new": 90,
           "at": "2026-11-05T09:45:26+00:00",
           "run": "20261105T094526Z"
         }
@@ -5703,7 +5765,7 @@
         "summary": "60-day change-of-mind returns including sale items. Postal label costs $10; free in store. Free express shipping over $150.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -5714,8 +5776,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -5823,18 +5885,18 @@
       "notes": null,
       "links": {
         "home": "https://www.rebelsport.com.au/",
-        "sale": "https://www.rebelsport.com.au/",
+        "sale": "https://www.rebelsport.com.au/help-centre/promotions",
         "returns": "https://www.rebelsport.com.au/help-centre/refunds-and-returns",
         "shipping": "https://www.rebelsport.com.au/help-centre/shipping-and-delivery"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "NEEDS_CHECKING",
         "basis": "auto",
-        "confidence": "medium",
+        "confidence": "low",
         "name": "Black Friday Early Deal",
-        "discount_text": "Up to 50% off",
-        "discount_max_pct": 50,
-        "discount_kind": "up_to",
+        "discount_text": "30% off selected Nike running shoes",
+        "discount_max_pct": 30,
+        "discount_kind": "flat",
         "scope": "SELECTED",
         "start": null,
         "end": null,
@@ -5844,25 +5906,25 @@
         "code": null,
         "early_access": null,
         "conditions": "Listed on Rebel's promotions page; end date not shown. Other Christmas deals run 29 Oct to 26 Nov.",
-        "evidence": "cards Free Delivery Over $150* Click & Collect In 2 Hours* 60 Day Free Returns Login or Join Login Join Menu Black Friday Womens Shoes Running Training Trail Sneakers Netball Football Boots Basketball Shoes Race Day Slides and Thon",
-        "source_url": "https://www.rebelsport.com.au/",
+        "evidence": "Black Friday Early Deal - 30% Off Selected Nike Running Shoes",
+        "source_url": "https://www.rebelsport.com.au/help-centre/promotions",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "verified",
-        "sale_type": "black_friday",
+        "sale_type": null,
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "Up to 50% off",
-          "discount_max_pct": 50,
-          "discount_kind": "up_to",
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "cards Free Delivery Over $150* Click & Collect In 2 Hours* 60 Day Free Returns Login or Join Login Join Menu Black Friday Womens Shoes Running Training Trail Sneakers Netball Football Boots Basketball Shoes Race Day Slides and Thon",
+          "evidence": "Offers Womens Mens and Kids Footwear Football Accessories Swimwear & Accessories Mens & Womens Footwear Sale Black Friday Sale Clearance Clearance Womens Footwear Clearance Mens Footwear Clearance Kids Footwear Clearance Womens Clo",
           "free_shipping_threshold_hint": 150,
-          "status": "LIVE",
-          "confidence": "medium",
+          "status": "NEEDS_CHECKING",
+          "confidence": "low",
           "url": "https://www.rebelsport.com.au/",
           "title": "rebel | Sports Shoes | Footwear, Clothing and Fitness Accessories"
         },
@@ -5892,7 +5954,7 @@
         "summary": "30-day change-of-mind returns; free returns on online orders under 10kg (conditions apply). Free delivery over $150 on tagged items.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -5906,24 +5968,40 @@
         "reason": "HTTP 410"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
         "errors": [],
         "consecutive_failures": 0,
         "discovered": [
-          "https://www.rebelsport.com.au/black-friday",
-          "https://www.rebelsport.com.au/sale-and-offers/sale/black-friday-sale",
-          "https://www.rebelsport.com.au/sale-and-offers/sale/black-friday-sale/footwear/womens",
-          "https://www.rebelsport.com.au/sale-and-offers/sale/black-friday-sale/clothing/womens",
-          "https://www.rebelsport.com.au/sale-and-offers/sale/black-friday-sale/footwear/mens"
+          "https://www.rebelsport.com.au/sale-and-offers/sale/black-friday-sale"
         ],
         "stale": false,
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "d0a0ab1b4afe",
+          "brand": "rebel",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "NEEDS_CHECKING",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "642fe453fee6",
+          "brand": "rebel",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "Up to 50% off",
+          "new": "30% off selected Nike running shoes",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "4ff0aeeccb1f",
           "brand": "rebel",
@@ -5983,29 +6061,9 @@
           "new": "30% off",
           "at": "2026-11-09T22:25:00+00:00",
           "run": "20261109T222500Z"
-        },
-        {
-          "id": "8823c7b02237",
-          "brand": "rebel",
-          "field": "sale.status",
-          "label": "Black Friday status",
-          "old": "EARLY_ACCESS",
-          "new": "LIVE",
-          "at": "2026-11-08T13:28:49+00:00",
-          "run": "20261108T132849Z"
-        },
-        {
-          "id": "09150289535e",
-          "brand": "rebel",
-          "field": "sale.discount_text",
-          "label": "Discount",
-          "old": "30% off selected Nike running shoes",
-          "new": "30% Off",
-          "at": "2026-11-08T13:28:49+00:00",
-          "run": "20261108T132849Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "represent",
@@ -6016,7 +6074,7 @@
       "notes": null,
       "links": {
         "home": "https://au.representclo.com/",
-        "sale": "https://row.representclo.com/?shpxid=7068377b-c586-406c-b79c-800842419c44",
+        "sale": "https://row.representclo.com/?shpxid=a24d8e07-60ce-4cf1-aa76-c20d3597f556",
         "returns": "https://row.representclo.com/pages/shipping-returns-product-page",
         "shipping": "https://row.representclo.com/pages/shipping-returns-product-page"
       },
@@ -6038,7 +6096,7 @@
         "early_access": null,
         "conditions": null,
         "evidence": "tewide with code: EXTRA15 Represent 247 Luxury British Streetwear | Official Global Store® | REPRESENT Retail Black Friday Prestige IL / ILS 0 items Account 0 Shop Black Friday Sale New Arrivals Bestsellers Fall Winter '26 Restocked",
-        "source_url": "https://row.representclo.com/?shpxid=7068377b-c586-406c-b79c-800842419c44",
+        "source_url": "https://row.representclo.com/?shpxid=a24d8e07-60ce-4cf1-aa76-c20d3597f556",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
         "sale_type": "black_friday",
@@ -6056,7 +6114,7 @@
           "free_shipping_threshold_hint": null,
           "status": "LIVE",
           "confidence": "medium",
-          "url": "https://row.representclo.com/?shpxid=7068377b-c586-406c-b79c-800842419c44",
+          "url": "https://row.representclo.com/?shpxid=a24d8e07-60ce-4cf1-aa76-c20d3597f556",
           "title": "Luxury British Streetwear | Official Global Store®\n        | REPRESENT"
         },
         "regular_active": false
@@ -6087,7 +6145,7 @@
         "summary": "14 days to send items back for a refund. Shipping to AU $20, free over $420.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -6096,16 +6154,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
-        "products": 1598,
-        "discounted": 1391,
-        "share": 0.87,
+        "checked_at": "2026-12-01T02:10:58+00:00",
+        "products": 1420,
+        "discounted": 1214,
+        "share": 0.855,
         "max_pct": 80,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -6295,14 +6353,14 @@
         "summary": "Black Friday orders: 60 days for store credit or exchange, not refunds. Outlet not returnable. Free shipping over $120.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": 120
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
         "discounted": 1986,
         "share": 0.993,
@@ -6310,8 +6368,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -6386,12 +6444,12 @@
       "notes": null,
       "links": {
         "home": "https://salomon.com.au/",
-        "sale": "https://salomon.com.au/",
+        "sale": "https://salomon.com.au/collections/womens-black-friday",
         "returns": "https://salomon.com.au/pages/returns-2",
         "shipping": "https://salomon.com.au/pages/shipping"
       },
       "sale": {
-        "status": "UPCOMING",
+        "status": "NEEDS_CHECKING",
         "basis": "auto",
         "confidence": "low",
         "name": null,
@@ -6407,35 +6465,29 @@
         "code": null,
         "early_access": null,
         "conditions": "Corrected 5 Nov: the Black Friday pages are empty placeholders. Salomon's standing outlet has about a third of products marked down; that is not a sale event.",
-        "evidence": "r first order Exclusive pricing & much more... Register for free Already have an account? Log in here. Search Black Friday Black Friday Black Friday Black Friday See all All Men Women Shoes Shoes See all Sneakers & Lifestyle All Run",
-        "source_url": "https://salomon.com.au/",
+        "evidence": "Women's and Men's Black Friday collections show 'Black Friday sale now live!' but contain 'No products'. Home page has no sale.",
+        "source_url": "https://salomon.com.au/collections/womens-black-friday",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
-        "sale_type": "black_friday",
+        "sale_type": null,
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "10% off",
-          "discount_max_pct": 10,
-          "discount_kind": "flat",
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
-          "future_language": true,
+          "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "r first order Exclusive pricing & much more... Register for free Already have an account? Log in here. Search Black Friday Black Friday Black Friday Black Friday See all All Men Women Shoes Shoes See all Sneakers & Lifestyle All Run",
+          "evidence": "this address? If you have an ongoing order using this address, it will not be affected. Delete Cancel Home / Black Friday Sale / All Black Friday / Womens Black Friday Women's Black Friday Go for a road run or hike a rocky track. S",
           "free_shipping_threshold_hint": null,
-          "status": "UPCOMING",
+          "status": "NEEDS_CHECKING",
           "confidence": "low",
-          "url": "https://salomon.com.au/",
-          "title": "SALOMON® Australia: Shoes and clothing for running and hiking\n– Salomon Australia"
+          "url": "https://salomon.com.au/collections/womens-black-friday",
+          "title": "Women's Black Friday Sale 2026 on Shoes, Clothing and Gear\n– Salomon Australia"
         },
-        "regular": {
-          "name": "Store-wide markdowns",
-          "discount_text": "Up to 58% off (50% of products)",
-          "discount_max_pct": 58,
-          "basis": "feed"
-        },
-        "regular_active": true
+        "regular_active": false
       },
       "policy": {
         "returns": {
@@ -6462,7 +6514,7 @@
         "summary": "30-day change-of-mind returns. Free returns only for S/PLUS members, and not on sale items. Free standard delivery for S/PLUS members.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "shipping"
@@ -6471,16 +6523,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 1717,
-        "discounted": 851,
-        "share": 0.496,
+        "discounted": 594,
+        "share": 0.346,
         "max_pct": 58,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -6497,6 +6549,26 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "f36c5c0b8178",
+          "brand": "salomon",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "UPCOMING",
+          "new": "NEEDS_CHECKING",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "67afb75fc3d1",
+          "brand": "salomon",
+          "field": "sale.regular_active",
+          "label": "Regular sale",
+          "old": true,
+          "new": false,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "ef8dfc58e291",
           "brand": "salomon",
@@ -6558,7 +6630,7 @@
           "run": "20261105T090528Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "stax",
@@ -6633,7 +6705,7 @@
         "summary": "Free returns only if you pay the returns option at checkout; otherwise a handling fee applies. Full policy not visible while the store is locked.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns"
@@ -6642,7 +6714,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 74,
         "discounted": 19,
         "share": 0.257,
@@ -6650,8 +6722,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -6782,7 +6854,7 @@
         "summary": "Return requests must be emailed within 3 days of delivery. Standard shipping $12, no free-shipping threshold found.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -6792,16 +6864,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
-        "products": 760,
+        "checked_at": "2026-12-01T02:10:58+00:00",
+        "products": 761,
         "discounted": 0,
         "share": 0.0,
         "max_pct": 0,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -6939,7 +7011,7 @@
         "summary": "Unopened change-of-mind returns only; delivery fee not refunded; opened goods may cost a 20% restocking fee.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -6950,8 +7022,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -7055,7 +7127,7 @@
         "summary": "30-day returns. Posting a return costs $8; exchanges can be done free in an Australian store. Sale items covered. Free shipping over $75.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -7066,7 +7138,7 @@
         "reason": "TimeoutError: The read operation timed out"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -7077,7 +7149,7 @@
             "error": "TimeoutError: The read operation timed out"
           }
         ],
-        "consecutive_failures": 58,
+        "consecutive_failures": 59,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -7162,9 +7234,9 @@
         "sale_type": null,
         "auto": {
           "bf_mentioned": false,
-          "discount_text": "Up To 30% Off",
-          "discount_max_pct": 30,
-          "discount_kind": "up_to",
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
@@ -7175,15 +7247,9 @@
           "status": "NOT_ANNOUNCED",
           "confidence": "low",
           "url": "https://www.universalstore.com/",
-          "title": "UP TO 30% OFF* | Universal Store | Men's & Women's Clothing Online"
+          "title": "Universal Store | Men's & Women's Clothing Online"
         },
-        "regular": {
-          "name": "Store-wide markdowns",
-          "discount_text": "Up to 98% off (81% of products)",
-          "discount_max_pct": 98,
-          "basis": "feed"
-        },
-        "regular_active": true
+        "regular_active": false
       },
       "policy": {
         "returns": {
@@ -7211,7 +7277,7 @@
         "summary": "40-day returns and Universal Store pays return shipping. Free express over $145; standard $10.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -7221,16 +7287,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
-        "discounted": 1612,
-        "share": 0.806,
+        "discounted": 668,
+        "share": 0.334,
         "max_pct": 98,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -7241,6 +7307,16 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "6e8bb8e7a6a8",
+          "brand": "universal-store",
+          "field": "sale.regular_active",
+          "label": "Regular sale",
+          "old": true,
+          "new": false,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "faf7765bbe72",
           "brand": "universal-store",
@@ -7310,19 +7386,9 @@
           "new": true,
           "at": "2026-11-06T19:26:23+00:00",
           "run": "20261106T192623Z"
-        },
-        {
-          "id": "215508747a7f",
-          "brand": "universal-store",
-          "field": "sale.regular_active",
-          "label": "Regular sale",
-          "old": null,
-          "new": false,
-          "at": "2026-11-05T10:33:42+00:00",
-          "run": "20261105T103342Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "youngla",
@@ -7402,7 +7468,7 @@
         "summary": "60-day returns. Exchanges and store credit get a free label; refunds have a label fee. Free AU shipping over $100.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -7412,7 +7478,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 431,
         "discounted": 5,
         "share": 0.012,
@@ -7420,8 +7486,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -7584,7 +7650,7 @@
         "summary": "30-day returns, free in store; drop-point returns cost $3.95. Free shipping over $75 only on full-price items.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -7595,7 +7661,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -7606,7 +7672,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 58,
+        "consecutive_failures": 59,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -7663,19 +7729,19 @@
       "notes": null,
       "links": {
         "home": "https://2xu.com/",
-        "sale": "https://2xu.com/",
+        "sale": "https://2xu.com/collections/cyber-monday-daily-deals",
         "returns": "https://2xu.com/pages/terms-and-conditions",
         "shipping": "https://2xu.com/pages/shipping-and-tracking"
       },
       "sale": {
-        "status": "UPCOMING",
+        "status": "LIVE",
         "basis": "auto",
-        "confidence": "low",
+        "confidence": "medium",
         "name": "Black Friday",
-        "discount_text": null,
-        "discount_max_pct": null,
-        "discount_kind": null,
-        "scope": "UNKNOWN",
+        "discount_text": "30% off",
+        "discount_max_pct": 30,
+        "discount_kind": "flat",
+        "scope": "SELECTED",
         "start": null,
         "end": null,
         "date_basis": "unknown",
@@ -7684,35 +7750,30 @@
         "code": null,
         "early_access": "Sign up for early access",
         "conditions": null,
-        "evidence": "Skip to content Your Bag Is Empty Shopping bag Review bag Loading... Subtotal $0.00 Checkout CYBER MONDAY ONLY: EXCLUSIVE DEALS FURTHER 20% OFF OUTLET STYLES 30% OFF + FREE STANDARD SHIPPING BLACK FRIDAY Extra 20% o",
-        "source_url": "https://2xu.com/",
+        "evidence": "s All women's Triathlon accessories Swim caps Goggles Gloves Booties Calf guards Bags & belts All accessories Cyber Monday Daily Deals Cyber Monday Daily Deals Cyber Monday Has Arrived. Limited time offers for our best selling style",
+        "source_url": "https://2xu.com/collections/cyber-monday-daily-deals",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "verified",
         "sale_type": "black_friday",
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "20% OFF",
-          "discount_max_pct": 20,
+          "discount_text": "30% off",
+          "discount_max_pct": 30,
           "discount_kind": "flat",
-          "sitewide_hint": false,
+          "sitewide_hint": true,
           "code": null,
-          "future_language": true,
+          "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "Skip to content Your Bag Is Empty Shopping bag Review bag Loading... Subtotal $0.00 Checkout CYBER MONDAY ONLY: EXCLUSIVE DEALS FURTHER 20% OFF OUTLET STYLES 30% OFF + FREE STANDARD SHIPPING BLACK FRIDAY Extra 20% o",
-          "free_shipping_threshold_hint": null,
-          "status": "UPCOMING",
-          "confidence": "low",
-          "url": "https://2xu.com/",
-          "title": "2XU Compression, Fitness & Workout Gear | 2XU\nAmerican ExpressApple PayGoogle PayMastercardPayPalShop PayUnion PayVisa"
+          "evidence": "s All women's Triathlon accessories Swim caps Goggles Gloves Booties Calf guards Bags & belts All accessories Cyber Monday Daily Deals Cyber Monday Daily Deals Cyber Monday Has Arrived. Limited time offers for our best selling style",
+          "free_shipping_threshold_hint": 80,
+          "status": "LIVE",
+          "confidence": "medium",
+          "url": "https://2xu.com/collections/cyber-monday-daily-deals",
+          "title": "Cyber Monday Daily Deals\n\n        – 2XUAmerican ExpressApple PayGoogle PayMastercardPayPalShop PayUnion PayVisa"
         },
-        "regular": {
-          "name": "Store-wide markdowns",
-          "discount_text": "Up to 71% off (93% of products)",
-          "discount_max_pct": 71,
-          "basis": "feed"
-        },
-        "regular_active": true
+        "conflict": "Advertised as sitewide, but only 23% of products are discounted.",
+        "regular_active": false
       },
       "policy": {
         "returns": {
@@ -7740,7 +7801,7 @@
         "summary": "30-day change-of-mind refunds for full-price and outlet items. Free shipping over $80.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -7750,20 +7811,25 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
-        "products": 913,
-        "discounted": 851,
-        "share": 0.932,
+        "checked_at": "2026-12-01T02:10:58+00:00",
+        "products": 984,
+        "discounted": 230,
+        "share": 0.234,
         "max_pct": 71,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
-        "pages_ok": 5,
+        "pages_ok": 4,
         "pages_tried": 5,
-        "errors": [],
+        "errors": [
+          {
+            "url": "https://2xu.com/collections/black-friday-best-sellers",
+            "error": "HTTP 404"
+          }
+        ],
         "consecutive_failures": 0,
         "discovered": [
           "https://2xu.com/collections/cyber-monday-daily-deals",
@@ -7774,6 +7840,36 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "3532d1b69bd3",
+          "brand": "2xu",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "UPCOMING",
+          "new": "LIVE",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "2b657f30ad92",
+          "brand": "2xu",
+          "field": "sale.regular_active",
+          "label": "Regular sale",
+          "old": true,
+          "new": false,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "34dbfeda6153",
+          "brand": "2xu",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": null,
+          "new": "30% off",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "975b18cba306",
           "brand": "2xu",
@@ -7823,39 +7919,9 @@
           "new": "30% off",
           "at": "2026-11-17T20:58:04+00:00",
           "run": "20261117T205804Z"
-        },
-        {
-          "id": "d03831b722c5",
-          "brand": "2xu",
-          "field": "sale.regular_active",
-          "label": "Regular sale",
-          "old": null,
-          "new": false,
-          "at": "2026-11-05T10:33:42+00:00",
-          "run": "20261105T103342Z"
-        },
-        {
-          "id": "edbd6d2a6e87",
-          "brand": "2xu",
-          "field": "policy.returns.free_return_postage",
-          "label": "Free return postage",
-          "old": null,
-          "new": "UNKNOWN",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
-        },
-        {
-          "id": "d0e4e329417b",
-          "brand": "2xu",
-          "field": "policy.returns.change_of_mind",
-          "label": "Change-of-mind returns",
-          "old": null,
-          "new": "YES",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "asus",
@@ -7902,7 +7968,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "Laptops Deals Desktop / All in One PC Deals Motherboards / Components Deals Accessories Deals By Deals Events Black Friday Deals Christmas Sale Black Friday Deals Savings of up to $1500 on selected ASUS devices Filter results: 42 De",
+          "evidence": "Laptops Deals Desktop / All in One PC Deals Motherboards / Components Deals Accessories Deals By Deals Events Black Friday Deals Christmas Sale Black Friday Deals Savings of up to $1500 on selected ASUS devices Filter results: 39 De",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -7934,7 +8000,7 @@
         "summary": "Only 3 days for change-of-mind returns; restocking fees may apply. Free delivery.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -7945,8 +8011,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -8092,7 +8158,7 @@
         "summary": "14-day change-of-mind returns for unopened goods; postage deducted from online refunds.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -8103,7 +8169,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -8118,7 +8184,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 54,
+        "consecutive_failures": 55,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -8224,7 +8290,7 @@
         "summary": "14 days for refund or exchange (28 for store credit). First return free in some cases; customs may apply from the UK.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -8234,16 +8300,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 249,
-        "discounted": 114,
-        "share": 0.458,
+        "discounted": 115,
+        "share": 0.462,
         "max_pct": 70,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -8385,7 +8451,7 @@
           "future_language": true,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "ed Sale Search products Press enter to search or tab for suggestions Home / Warehouse Clearance - Top Picks / Cyber Monday Cyber Monday 52 Items Home Search Bag Sign in Chat Want $5 bucks? Sign up to Bonds Rewards and get a welcome",
+          "evidence": "ed Sale Search products Press enter to search or tab for suggestions Home / Warehouse Clearance - Top Picks / Cyber Monday Cyber Monday 25 Items Home Search Bag Sign in Chat Want $5 bucks? Sign up to Bonds Rewards and get a welcome",
           "free_shipping_threshold_hint": null,
           "status": "UPCOMING",
           "confidence": "low",
@@ -8419,7 +8485,7 @@
         "summary": "120-day returns on purchases from 1 Oct. Free shipping for Bonds Rewards members, otherwise over $59.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -8433,8 +8499,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -8552,7 +8618,7 @@
         "summary": "Free 30-day returns with a prepaid label. Free shipping over $100.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -8563,7 +8629,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -8578,7 +8644,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 54,
+        "consecutive_failures": 55,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -8670,7 +8736,7 @@
         "summary": "30-day returns with $7.95 deducted. Online orders can't be returned in store. Free shipping over $125.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -8683,7 +8749,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -8694,7 +8760,7 @@
             "error": "HTTP 403 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 58,
+        "consecutive_failures": 59,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -8737,18 +8803,18 @@
       "notes": null,
       "links": {
         "home": "https://cottonon.com/AU/",
-        "sale": "https://cottonon.com/AU/",
+        "sale": "https://cottonon.com/AU/black-friday-cyber-monday/",
         "returns": "https://cottonon.com/AU/information-about-returns.html",
         "shipping": "https://cottonon.com/AU/delivery-methods.html"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "UPCOMING",
         "basis": "auto",
-        "confidence": "medium",
+        "confidence": "low",
         "name": "Black Friday & Cyber Monday",
-        "discount_text": "40% OFF",
-        "discount_max_pct": 40,
-        "discount_kind": "flat",
+        "discount_text": null,
+        "discount_max_pct": null,
+        "discount_kind": null,
         "scope": "UNKNOWN",
         "start": null,
         "end": null,
@@ -8758,27 +8824,27 @@
         "code": null,
         "early_access": "Cotton On & Co Perks members and app users get a VIP head start",
         "conditions": null,
-        "evidence": "OFF PERSONALISATION T&Cs apply. LAST CHANCE 30–50% OFF SITEWIDE Women Men Kids Online exclusive. T&Cs apply. CYBER MONDAY CYBER MONDAY CYBER MONDAY CYBER MONDAY CYBER MONDAY CYBER MONDAY ONLINE EXCLUSIVE WOMEN’S TOPS NOW $12 T&Cs a",
-        "source_url": "https://cottonon.com/AU/",
+        "evidence": "g Added to bag Saturday Denim Short now $25 Mens swim shorts from $25 Tops 2 for $30 Swim separates 2 for $50 BLACK FRIDAY & CYBER MONDAY After living rent-free in our heads all year. Black Friday and Cyber Monday are almost here. T",
+        "source_url": "https://cottonon.com/AU/black-friday-cyber-monday/",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
         "sale_type": "black_friday",
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "40% OFF",
-          "discount_max_pct": 40,
-          "discount_kind": "flat",
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
-          "future_language": false,
+          "future_language": true,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "OFF PERSONALISATION T&Cs apply. LAST CHANCE 30–50% OFF SITEWIDE Women Men Kids Online exclusive. T&Cs apply. CYBER MONDAY CYBER MONDAY CYBER MONDAY CYBER MONDAY CYBER MONDAY CYBER MONDAY ONLINE EXCLUSIVE WOMEN’S TOPS NOW $12 T&Cs a",
+          "evidence": "g Added to bag Saturday Denim Short now $25 Mens swim shorts from $25 Tops 2 for $30 Swim separates 2 for $50 BLACK FRIDAY & CYBER MONDAY After living rent-free in our heads all year. Black Friday and Cyber Monday are almost here. T",
           "free_shipping_threshold_hint": 30,
-          "status": "LIVE",
-          "confidence": "medium",
-          "url": "https://cottonon.com/AU/",
-          "title": "Cotton On Australia | Women's, Men's & Kids Clothing & Accessoriesicon/flag/ukUAE Flag biggericon/flag/ukUAE Flag bigger"
+          "status": "UPCOMING",
+          "confidence": "low",
+          "url": "https://cottonon.com/AU/black-friday-cyber-monday/",
+          "title": "That Black Friday Energy & Cyber Monday at Cotton On! Sale Coming soon!icon/flag/ukUAE Flag biggericon/flag/ukUAE Flag b"
         },
         "regular_active": false
       },
@@ -8808,7 +8874,7 @@
         "summary": "Change-of-mind returns any time with proof of purchase. Free online returns within Australia, or return in store.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -8822,8 +8888,8 @@
         "reason": "HTTP 410"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -8840,6 +8906,26 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "68acfe7004c9",
+          "brand": "cotton-on",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "UPCOMING",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "e5c73fab216b",
+          "brand": "cotton-on",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "40% OFF",
+          "new": null,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "c390c5baa087",
           "brand": "cotton-on",
@@ -8899,29 +8985,9 @@
           "new": "EARLY_ACCESS",
           "at": "2026-11-17T20:58:04+00:00",
           "run": "20261117T205804Z"
-        },
-        {
-          "id": "47d2b7466127",
-          "brand": "cotton-on",
-          "field": "sale.discount_text",
-          "label": "Discount",
-          "old": null,
-          "new": "30% OFF",
-          "at": "2026-11-17T20:58:04+00:00",
-          "run": "20261117T205804Z"
-        },
-        {
-          "id": "eeb0872d1eb7",
-          "brand": "cotton-on",
-          "field": "sale.regular_active",
-          "label": "Regular sale",
-          "old": null,
-          "new": false,
-          "at": "2026-11-05T10:33:42+00:00",
-          "run": "20261105T103342Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "country-road",
@@ -8937,14 +9003,14 @@
         "shipping": "https://www.countryroad.com.au/pages/delivery"
       },
       "sale": {
-        "status": "NEEDS_CHECKING",
+        "status": "NOT_ANNOUNCED",
         "basis": "auto",
         "confidence": "low",
         "name": "25% off bags and shoes (not labelled Black Friday)",
-        "discount_text": "30% off",
-        "discount_max_pct": 30,
-        "discount_kind": "flat",
-        "scope": "SITEWIDE",
+        "discount_text": null,
+        "discount_max_pct": null,
+        "discount_kind": null,
+        "scope": "SELECTED",
         "start": null,
         "end": null,
         "date_basis": "unknown",
@@ -8953,29 +9019,28 @@
         "code": null,
         "early_access": null,
         "conditions": "Full-priced only, excludes Child, can't combine with other offers.",
-        "evidence": "ctor Country/Region No results found Australia AUD $ New Zealand NZD $ © 2026 Country Road Terms & Conditions CYBER MONDAY 30% off almost everything * Ends Midnight Shop woman Shop man Shop child Shop baby Shop home Shop sale *Selec",
+        "evidence": null,
         "source_url": "https://www.countryroad.com.au/",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "verified",
-        "sale_type": "black_friday",
+        "sale_type": null,
         "auto": {
-          "bf_mentioned": true,
-          "discount_text": "30% off",
-          "discount_max_pct": 30,
-          "discount_kind": "flat",
-          "sitewide_hint": true,
+          "bf_mentioned": false,
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
+          "sitewide_hint": false,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "ctor Country/Region No results found Australia AUD $ New Zealand NZD $ © 2026 Country Road Terms & Conditions CYBER MONDAY 30% off almost everything * Ends Midnight Shop woman Shop man Shop child Shop baby Shop home Shop sale *Selec",
+          "evidence": null,
           "free_shipping_threshold_hint": 100,
-          "status": "LIVE",
-          "confidence": "medium",
+          "status": "NOT_ANNOUNCED",
+          "confidence": "low",
           "url": "https://www.countryroad.com.au/",
           "title": "Country Road | Women's, Men's & Kid's Clothing & Homewares"
         },
-        "conflict": "Advertised as a store-wide sale, but the store's own prices show only 97 of 2000 products (5%) discounted.",
         "regular_active": false
       },
       "policy": {
@@ -9001,7 +9066,7 @@
         "summary": "30-day returns: free in store, $9.95 by post. Free standard delivery over $100.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -9011,16 +9076,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
-        "discounted": 97,
-        "share": 0.049,
+        "discounted": 95,
+        "share": 0.048,
         "max_pct": 63,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -9031,6 +9096,26 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "f8e863ae96d6",
+          "brand": "country-road",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "NEEDS_CHECKING",
+          "new": "NOT_ANNOUNCED",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "1dde49c6bb64",
+          "brand": "country-road",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "30% off",
+          "new": null,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "dc0de42b230a",
           "brand": "country-road",
@@ -9090,29 +9175,9 @@
           "new": null,
           "at": "2026-11-05T10:33:42+00:00",
           "run": "20261105T103342Z"
-        },
-        {
-          "id": "e86fabd422fe",
-          "brand": "country-road",
-          "field": "sale.status",
-          "label": "Sale status",
-          "old": "NOT_ANNOUNCED",
-          "new": "LIVE",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
-        },
-        {
-          "id": "0ced1dcfb09e",
-          "brand": "country-road",
-          "field": "sale.discount_text",
-          "label": "Discount",
-          "old": null,
-          "new": "25% off bags and shoes",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "david-jones",
@@ -9192,7 +9257,7 @@
         "summary": "30-day refunds or exchanges; sale items returnable. Free delivery over $100.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -9203,8 +9268,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -9287,7 +9352,7 @@
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
-          "url": "https://us.echt.com.au/?shpxid=99514be0-cacf-4b8d-8346-8cabc48ec8f1",
+          "url": "https://us.echt.com.au/?shpxid=b7fda0ea-cf92-41f0-82fb-1a0636fb21af",
           "title": "Shop ECHT Gym Wear Online | Gym Clothes & Accessories\n – Echt ApparelAmerican ExpressApple PayGoogle PayMastercardPayPal"
         },
         "regular": {
@@ -9324,7 +9389,7 @@
         "summary": "40 days for exchange or credit, refunds only within 14 days. You pay return postage unless you bought the free-returns option. Standard AU shipping free.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "shipping"
@@ -9333,7 +9398,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 692,
         "discounted": 502,
         "share": 0.725,
@@ -9341,8 +9406,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -9434,13 +9499,13 @@
         "shipping": "https://www.footlocker.com.au/en/terms/terms.html"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "ENDED",
         "basis": "auto",
-        "confidence": "medium",
+        "confidence": "low",
         "name": "Black Friday Sale 2026",
-        "discount_text": "20% off",
-        "discount_max_pct": 20,
-        "discount_kind": "flat",
+        "discount_text": null,
+        "discount_max_pct": null,
+        "discount_kind": null,
         "scope": "UNKNOWN",
         "start": null,
         "end": null,
@@ -9450,27 +9515,27 @@
         "code": null,
         "early_access": "FLX Rewards members get first access",
         "conditions": null,
-        "evidence": "xing Icons: 80s Unboxing Icons: 90s Unboxing Icons: 00s Unboxing Icons: Future FLX Rewards Sign In | Join FLX Cyber Monday Sale CYBER MONDAY LAST CHANCE! Take an extra 20% off full price and sale styles.* Discount automatically appl",
+        "evidence": "Black Friday Sale YOU'RE IN Keep an eye on your inbox for first access and exclusive FLX Rewards offers. Black Friday alerts first with SMS or the app",
         "source_url": "https://www.footlocker.com.au/en/blackfriday.html",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "verified",
-        "sale_type": "black_friday",
+        "sale_type": null,
         "auto": {
-          "bf_mentioned": true,
-          "discount_text": "20% off",
-          "discount_max_pct": 20,
-          "discount_kind": "flat",
+          "bf_mentioned": false,
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "xing Icons: 80s Unboxing Icons: 90s Unboxing Icons: 00s Unboxing Icons: Future FLX Rewards Sign In | Join FLX Cyber Monday Sale CYBER MONDAY LAST CHANCE! Take an extra 20% off full price and sale styles.* Discount automatically appl",
+          "evidence": null,
           "free_shipping_threshold_hint": null,
-          "status": "LIVE",
-          "confidence": "medium",
-          "url": "https://www.footlocker.com.au/en/blackfriday.html",
-          "title": "Cyber Monday Sale 2026 | Huge Deals on Sneakers, Clothing & Accessories | Foot Locker Australia"
+          "status": "NOT_ANNOUNCED",
+          "confidence": "low",
+          "url": "https://www.footlocker.com.au/",
+          "title": "The Heart of Sneakers | Foot Locker Australia"
         },
         "regular_active": false
       },
@@ -9495,7 +9560,7 @@
         "summary": "Returns in any Foot Locker store or by mail; window and fees not verified. Free standard delivery over $150.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "shipping"
@@ -9508,12 +9573,17 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
-        "pages_ok": 2,
+        "pages_ok": 1,
         "pages_tried": 2,
-        "errors": [],
+        "errors": [
+          {
+            "url": "https://www.footlocker.com.au/en/blackfriday.html",
+            "error": "HTTP 404"
+          }
+        ],
         "consecutive_failures": 0,
         "discovered": [],
         "stale": false,
@@ -9525,6 +9595,26 @@
         ]
       },
       "recent_changes": [
+        {
+          "id": "ef6086a322b6",
+          "brand": "foot-locker",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "ENDED",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "dfcbbfff67af",
+          "brand": "foot-locker",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "20% off",
+          "new": null,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "c691d7aa1d8e",
           "brand": "foot-locker",
@@ -9584,26 +9674,6 @@
           "new": "20% off",
           "at": "2026-11-27T21:19:46+00:00",
           "run": "20261127T211946Z"
-        },
-        {
-          "id": "3de75f1120e2",
-          "brand": "foot-locker",
-          "field": "sale.status",
-          "label": "Black Friday status",
-          "old": "NEEDS_CHECKING",
-          "new": "UPCOMING",
-          "at": "2026-11-22T19:43:10+00:00",
-          "run": "20261122T194310Z"
-        },
-        {
-          "id": "0a851ed97348",
-          "brand": "foot-locker",
-          "field": "sale.status",
-          "label": "Black Friday status",
-          "old": "UPCOMING",
-          "new": "NEEDS_CHECKING",
-          "at": "2026-11-22T06:52:54+00:00",
-          "run": "20261122T065254Z"
         }
       ],
       "changed_this_run": true
@@ -9684,7 +9754,7 @@
         "summary": "30-day returns with free return shipping. Free shipping over $49.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns"
@@ -9697,8 +9767,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -9771,8 +9841,8 @@
         "sale_type": null,
         "auto": {
           "bf_mentioned": false,
-          "discount_text": "40% OFF",
-          "discount_max_pct": 40,
+          "discount_text": "50% OFF",
+          "discount_max_pct": 50,
           "discount_kind": "flat",
           "sitewide_hint": true,
           "code": null,
@@ -9788,8 +9858,8 @@
         },
         "regular": {
           "name": "Store-wide markdowns",
-          "discount_text": "Up to 83% off (97% of products)",
-          "discount_max_pct": 83,
+          "discount_text": "Up to 91% off (99% of products)",
+          "discount_max_pct": 91,
           "basis": "feed"
         },
         "regular_active": true
@@ -9820,7 +9890,7 @@
         "summary": "Full-price items: 30-day returns by Refundid portal or in store. Final Sale not returnable. Free shipping over $145.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -9830,16 +9900,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
-        "discounted": 1931,
-        "share": 0.966,
-        "max_pct": 83,
+        "discounted": 1978,
+        "share": 0.989,
+        "max_pct": 91,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -9998,7 +10068,7 @@
         "summary": "30-day returns by post with a prepaid label; non-members pay $10.95. Online orders can't be returned in store. Free shipping over $75 for members.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -10009,7 +10079,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -10020,7 +10090,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 58,
+        "consecutive_failures": 59,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -10103,20 +10173,14 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "summer lookbook ft. kita alexander levi’s® x sacai keep it loose rose bluetab™ jeans guide blog: off the cuff Black Friday SALE Black Friday SALE all sale women's sale men's sale women's jeans men's jeans Track Order Login/ Sign up",
+          "evidence": "ft. Kita Alexander Levi’s® x sacai Keep it Loose Rose BLUETAB™ Jeans Guide Blog: Off The Cuff Men's / Levi's® Black Friday Sale Levi's® Women's Baggy Dad Jorts Levi's® Women's 318 Shaping Wide Leg Jeans Levi's® Men's 516™ Straight J",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
-          "url": "https://levis.com.au/",
-          "title": "Levi’s® Jeans, Denim Jackets & Clothing | Levi’s® Australia\n\n      \n    American ExpressApple PayMastercardPayPalVisa"
+          "url": "https://levis.com.au/collections/black-friday",
+          "title": "Levi's® Black Friday Sale\n\n      \n    American ExpressApple PayMastercardPayPalVisa"
         },
-        "regular": {
-          "name": "Store-wide markdowns",
-          "discount_text": "Up to 30% off (65% of products)",
-          "discount_max_pct": 30,
-          "basis": "feed"
-        },
-        "regular_active": true
+        "regular_active": false
       },
       "policy": {
         "returns": {
@@ -10140,7 +10204,7 @@
         "summary": "30 days from shipping confirmation to return. Free delivery on all orders.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -10150,16 +10214,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 1216,
-        "discounted": 787,
-        "share": 0.647,
-        "max_pct": 30,
+        "discounted": 1,
+        "share": 0.001,
+        "max_pct": 2,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -10172,6 +10236,16 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "f634ea252655",
+          "brand": "levis",
+          "field": "sale.regular_active",
+          "label": "Regular sale",
+          "old": true,
+          "new": false,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "94c3084cd967",
           "brand": "levis",
@@ -10241,19 +10315,9 @@
           "new": false,
           "at": "2026-11-05T10:33:42+00:00",
           "run": "20261105T103342Z"
-        },
-        {
-          "id": "06027b4313e2",
-          "brand": "levis",
-          "field": "policy.returns.free_return_postage",
-          "label": "Free return postage",
-          "old": null,
-          "new": "UNKNOWN",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "logitech",
@@ -10331,7 +10395,7 @@
         "summary": "30-day money-back guarantee. Free shipping over $80.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -10342,8 +10406,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -10376,18 +10440,18 @@
       "notes": null,
       "links": {
         "home": "https://www.lornajane.com.au/",
-        "sale": "https://www.lornajane.com.au/",
+        "sale": "https://www.lornajane.com.au/collections/black-friday-event",
         "returns": "https://www.lornajane.com.au/pages/returns-exchanges",
         "shipping": "https://www.lornajane.com.au/pages/shipping-information"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "NEEDS_CHECKING",
         "basis": "auto",
-        "confidence": "medium",
+        "confidence": "low",
         "name": "Black Friday",
-        "discount_text": "20% Off",
-        "discount_max_pct": 20,
-        "discount_kind": "flat",
+        "discount_text": "Up to 40% off selected styles",
+        "discount_max_pct": 40,
+        "discount_kind": "up_to",
         "scope": "SELECTED",
         "start": null,
         "end": null,
@@ -10397,29 +10461,35 @@
         "code": null,
         "early_access": null,
         "conditions": "Collection headline says 20% off; T&Cs say up to 40% off selected styles.",
-        "evidence": "ings · Shop Now EXTRA 30% OFF SALE* ENDS IN... 00 HRS : 00 MIN : 00 SEC Shop New Arrivals Best Sellers Outlet Black Friday Shop By New Arrivals Best Sellers As Seen On You All Clothing All Offers Offers 20% Off Full Price Styles · E",
-        "source_url": "https://www.lornajane.com.au/",
+        "evidence": "Black Friday | 20% Off* ... Offer T&Cs: Black Friday - Up To 40% Off Selected Styles",
+        "source_url": "https://www.lornajane.com.au/collections/black-friday-event",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "verified",
-        "sale_type": "black_friday",
+        "sale_type": null,
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "20% Off",
-          "discount_max_pct": 20,
-          "discount_kind": "flat",
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "ings · Shop Now EXTRA 30% OFF SALE* ENDS IN... 00 HRS : 00 MIN : 00 SEC Shop New Arrivals Best Sellers Outlet Black Friday Shop By New Arrivals Best Sellers As Seen On You All Clothing All Offers Offers 20% Off Full Price Styles · E",
+          "evidence": "Preloved Marketplace News & Progress Stay Connected Never Give Up Podcast Podcast Appearances Instagram Home Black Friday > Event Black Friday > Event Free Shipping On Orders Over $160 Free Click & Collect Buy Now, Pay Later Easy R",
           "free_shipping_threshold_hint": 160,
-          "status": "LIVE",
-          "confidence": "medium",
-          "url": "https://www.lornajane.com.au/",
-          "title": "Women's Activewear and Gym Clothes\n– Lorna Jane Australia"
+          "status": "NEEDS_CHECKING",
+          "confidence": "low",
+          "url": "https://www.lornajane.com.au/collections/black-friday-event",
+          "title": "Black Friday | 20% Off*\n– Lorna Jane Australia"
         },
-        "regular_active": false
+        "regular": {
+          "name": "Store-wide markdowns",
+          "discount_text": "Up to 88% off (79% of products)",
+          "discount_max_pct": 88,
+          "basis": "feed"
+        },
+        "regular_active": true
       },
       "policy": {
         "returns": {
@@ -10447,7 +10517,7 @@
         "summary": "Sale styles: exchange or gift card only (30 days), no refunds. Free in-store returns. Free shipping over $160.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -10457,16 +10527,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
-        "discounted": 1738,
-        "share": 0.869,
+        "discounted": 1581,
+        "share": 0.79,
         "max_pct": 88,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -10480,6 +10550,36 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "f69fd6269dae",
+          "brand": "lorna-jane",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "NEEDS_CHECKING",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "37da49b6a755",
+          "brand": "lorna-jane",
+          "field": "sale.regular_active",
+          "label": "Regular sale",
+          "old": false,
+          "new": true,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "a104b3badb00",
+          "brand": "lorna-jane",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "20% Off",
+          "new": "Up to 40% off selected styles",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "407ec813df43",
           "brand": "lorna-jane",
@@ -10529,39 +10629,9 @@
           "new": "Up to 40% off selected styles",
           "at": "2026-11-05T09:45:26+00:00",
           "run": "20261105T094526Z"
-        },
-        {
-          "id": "085e7e2cc80e",
-          "brand": "lorna-jane",
-          "field": "policy.returns.free_return_postage",
-          "label": "Free return postage",
-          "old": null,
-          "new": "NO",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
-        },
-        {
-          "id": "bd8c402124eb",
-          "brand": "lorna-jane",
-          "field": "policy.returns.change_of_mind",
-          "label": "Change-of-mind returns",
-          "old": null,
-          "new": "CONDITIONAL",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
-        },
-        {
-          "id": "f408421481b9",
-          "brand": "lorna-jane",
-          "field": "policy.returns.window_days",
-          "label": "Returns window",
-          "old": null,
-          "new": 30,
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "muscle-nation",
@@ -10608,11 +10678,11 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "or create an account to keep your wishlist on every device. Add all to cart Continue browsing the collection cyber weekend sale ends in 00 Days 00 Hours 00 Mins 00 Secs BLACK FRIDAY WOMENS MENS SUPPLEMENTS ACCESSORIES Shop All Sa",
+          "evidence": "Continue browsing the collection 3x PROTEIN WATERS + SHAKER FOR $110 ENDS IN 00 Days 00 Hours 00 Mins 00 Secs BLACK FRIDAY WOMENS MENS SUPPLEMENTS ACCESSORIES Shop All Sale Womens 40% Off Leggings from $45 Bras from $30 Tees from $3",
           "free_shipping_threshold_hint": null,
           "status": "LIVE",
           "confidence": "medium",
-          "url": "https://musclenation.us/?shpxid=66f9f2bc-6094-438c-9951-8653336bb39d",
+          "url": "https://musclenation.us/?shpxid=0b9b53f6-e97f-4b4e-abe5-14a4fc14c84d",
           "title": "Gym Clothes & Supplements - Shop Online | Muscle Nation\nAmerican ExpressApple PayBizumGoogle PayMastercardMB WAYPayPalSa"
         },
         "regular": {
@@ -10649,7 +10719,7 @@
         "summary": "15 days to lodge a return. Return postage free only if you chose Checkout Plus. Free AU shipping over $130.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -10659,16 +10729,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
-        "products": 1890,
-        "discounted": 1889,
+        "checked_at": "2026-12-01T02:10:58+00:00",
+        "products": 1873,
+        "discounted": 1872,
         "share": 0.999,
         "max_pct": 88,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -10774,21 +10844,21 @@
         "verification": "verified",
         "sale_type": "black_friday",
         "auto": {
-          "bf_mentioned": true,
-          "discount_text": null,
-          "discount_max_pct": null,
-          "discount_kind": null,
+          "bf_mentioned": false,
+          "discount_text": "10% off",
+          "discount_max_pct": 10,
+          "discount_kind": "flat",
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "available in store. You can find your nearest store here . Will the Sweat To Splash collection be part of the Black Friday sale? No, our new Sweat To Splash collection will not be included in our Black Friday sale, so shop now befor",
-          "free_shipping_threshold_hint": null,
-          "status": "NEEDS_CHECKING",
+          "evidence": null,
+          "free_shipping_threshold_hint": 190,
+          "status": "NOT_ANNOUNCED",
           "confidence": "low",
-          "url": "https://nimbleactivewear.com/pages/black-friday-sale",
-          "title": "Black Friday Sale | Women's Activewear | Nimble Activewear"
+          "url": "https://nimbleactivewear.com/",
+          "title": "Women's Activewear Australia | Nimble Activewear Australia"
         },
         "regular_active": false
       },
@@ -10818,7 +10888,7 @@
         "summary": "30-day returns; refunds cost $10, exchanges and store credit free. Promo items: store credit only. Free shipping over $175.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -10828,16 +10898,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 451,
-        "discounted": 377,
-        "share": 0.836,
+        "discounted": 307,
+        "share": 0.681,
         "max_pct": 65,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -10978,7 +11048,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "g online store for Office Supplies, Stationery, Office Furniture, and much more. Shopping method Login 0 Cart Cyber Monday expandable: Cyber Monday Technology expandable: Technology Office Supplies expandable: Office Supplies Furnit",
+          "evidence": "g online store for Office Supplies, Stationery, Office Furniture, and much more. Shopping method Login 0 Cart Black Friday expandable: Black Friday Technology expandable: Technology Office Supplies expandable: Office Supplies Furnit",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -11011,7 +11081,7 @@
         "summary": "30-day refunds or exchanges in store (365 days with OnePass). Free metro delivery over $65.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -11025,8 +11095,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -11034,10 +11104,10 @@
         "consecutive_failures": 0,
         "discovered": [
           "https://www.officeworks.com.au/campaigns/black-friday",
-          "https://www.officeworks.com.au/information/policies/delivery-offer",
+          "https://www.officeworks.com.au/shop/officeworks/b/black-friday-fitness-wearables",
           "https://www.officeworks.com.au/shop/officeworks/c/technology/headphones-earphones/apple-airpods",
           "https://www.officeworks.com.au/shop/officeworks/b/black-friday-camera-deals",
-          "https://www.officeworks.com.au/shop/officeworks/b/black-friday-computer-accessory-deals"
+          "https://www.officeworks.com.au/information/policies/onepass"
         ],
         "stale": false,
         "policy_errors": []
@@ -11111,7 +11181,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "items. In the main menu, Tab opens each menu and the down arrow key moves into it. Skip to main content Menu Black Friday Shop About Us Log In / Sign Up Loyalty Club Contact us Track your order Help center Australia & New Zealand C",
+          "evidence": "e Wide Leg Bottoms Sale All In Ones Sale Jackets & Coats Sale Underwear & Nightwear Sale Accessories Trending Black Friday Hub Krissy's Style Edit Athlete Edits Leggings Guide Sports Bra Guide Shop Activities About Us All Products N",
           "free_shipping_threshold_hint": 150,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -11120,7 +11190,7 @@
         },
         "regular": {
           "name": "Store-wide markdowns",
-          "discount_text": "Up to 60% off (89% of products)",
+          "discount_text": "Up to 60% off (46% of products)",
           "discount_max_pct": 60,
           "basis": "feed"
         },
@@ -11151,7 +11221,7 @@
         "summary": "Free 30-day returns with a prepaid label, but discounted and outlet items cannot be returned. Free shipping over $150.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -11161,27 +11231,23 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 2000,
-        "discounted": 1776,
-        "share": 0.888,
+        "discounted": 919,
+        "share": 0.46,
         "max_pct": 60,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
         "errors": [],
         "consecutive_failures": 0,
         "discovered": [
-          "https://au.oneractive.com/collections/shop",
-          "https://au.oneractive.com/collections/shop/black-friday",
-          "https://au.oneractive.com/blogs/news/black-friday-coming-soon",
-          "https://au.oneractive.com/collections/shop/black-friday-matching-sets",
-          "https://au.oneractive.com/collections/shop/black-friday-softmotion"
+          "https://au.oneractive.com/collections/shop"
         ],
         "stale": false,
         "policy_errors": []
@@ -11284,7 +11350,7 @@
         "shipping": "https://www.pe-nation.com/pages/shipping"
       },
       "sale": {
-        "status": "LIVE",
+        "status": "ENDED",
         "basis": "verified",
         "confidence": "high",
         "name": "P.E Nation Black Friday 2026",
@@ -11322,7 +11388,13 @@
           "url": "https://www.pe-nation.com/en-us",
           "title": "Active Streetwear & Athleisure for Women | P.E NationAmerican ExpressApple PayBizumGoogle PayMastercardPayPalSatispaySho"
         },
-        "regular_active": false
+        "regular": {
+          "name": "Store-wide markdowns",
+          "discount_text": "Up to 80% off (82% of products)",
+          "discount_max_pct": 80,
+          "basis": "feed"
+        },
+        "regular_active": true
       },
       "policy": {
         "returns": {
@@ -11349,7 +11421,7 @@
         "summary": "30-day free returns, but sale and Black Friday items are store credit or in-store exchange only; final sale not returnable. Free shipping over $150.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -11359,16 +11431,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
-        "products": 1924,
-        "discounted": 1843,
-        "share": 0.958,
+        "checked_at": "2026-12-01T02:10:58+00:00",
+        "products": 1951,
+        "discounted": 1602,
+        "share": 0.821,
         "max_pct": 80,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -11385,6 +11457,26 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "5ac35d3536d0",
+          "brand": "pe-nation",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "LIVE",
+          "new": "ENDED",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
+        {
+          "id": "aed5917eb985",
+          "brand": "pe-nation",
+          "field": "sale.regular_active",
+          "label": "Regular sale",
+          "old": false,
+          "new": true,
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "d1ab64ec3cb4",
           "brand": "pe-nation",
@@ -11444,29 +11536,9 @@
           "new": "2026-11-30",
           "at": "2026-11-05T09:45:26+00:00",
           "run": "20261105T094526Z"
-        },
-        {
-          "id": "1df56d4f174a",
-          "brand": "pe-nation",
-          "field": "policy.returns.free_return_postage",
-          "label": "Free return postage",
-          "old": null,
-          "new": "YES",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
-        },
-        {
-          "id": "71af90c1a7f3",
-          "brand": "pe-nation",
-          "field": "policy.returns.change_of_mind",
-          "label": "Change-of-mind returns",
-          "old": null,
-          "new": "YES",
-          "at": "2026-11-05T09:45:26+00:00",
-          "run": "20261105T094526Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "puma",
@@ -11548,7 +11620,7 @@
         "summary": "Free 30-day returns (one free return per order). Free shipping over $150, otherwise $10.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -11561,8 +11633,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -11672,10 +11744,10 @@
         "basis": "auto",
         "confidence": "medium",
         "name": "Black Friday",
-        "discount_text": "30% OFF",
-        "discount_max_pct": 30,
+        "discount_text": "15% off",
+        "discount_max_pct": 15,
         "discount_kind": "flat",
-        "scope": "SELECTED",
+        "scope": "SITEWIDE",
         "start": null,
         "end": null,
         "date_basis": "unknown",
@@ -11684,22 +11756,22 @@
         "code": null,
         "early_access": null,
         "conditions": "'Almost everything' means some exclusions apply, so this is not sitewide.",
-        "evidence": "Black Friday FURTHER 30% OFF select SALE Shop Now *Discount applied at checkout New In Shop All Womens Mens Nano Club C Ne",
+        "evidence": "Black Friday Sign up & get 15% off your first order* Free standard shipping on all orders over $99. Free & easy 30 day ret",
         "source_url": "https://reebok.com.au/collections/black-friday",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
         "sale_type": "black_friday",
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "30% OFF",
-          "discount_max_pct": 30,
+          "discount_text": "15% off",
+          "discount_max_pct": 15,
           "discount_kind": "flat",
-          "sitewide_hint": false,
+          "sitewide_hint": true,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "Black Friday FURTHER 30% OFF select SALE Shop Now *Discount applied at checkout New In Shop All Womens Mens Nano Club C Ne",
+          "evidence": "Black Friday Sign up & get 15% off your first order* Free standard shipping on all orders over $99. Free & easy 30 day ret",
           "free_shipping_threshold_hint": 99,
           "status": "LIVE",
           "confidence": "medium",
@@ -11733,32 +11805,30 @@
         "summary": "Free 30-day returns with a prepaid slip, or in store. Final sale excluded. Free shipping over $99.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-11-29T20:33:46+00:00",
+        "checked_at": "2026-12-01T02:10:58+00:00",
         "products": 1462,
-        "discounted": 1436,
-        "share": 0.982,
+        "discounted": 872,
+        "share": 0.596,
         "max_pct": 82,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
         "errors": [],
         "consecutive_failures": 0,
         "discovered": [
-          "https://reebok.com.au/collections/black-friday-taf",
-          "https://reebok.com.au/collections/black-friday",
-          "https://reebok.com.au/collections/black-friday-clubc"
+          "https://reebok.com.au/collections/black-friday"
         ],
         "stale": false,
         "policy_errors": [
@@ -11773,6 +11843,16 @@
         ]
       },
       "recent_changes": [
+        {
+          "id": "086c189093c8",
+          "brand": "reebok",
+          "field": "sale.discount_text",
+          "label": "Discount",
+          "old": "30% OFF",
+          "new": "15% off",
+          "at": "2026-12-01T02:10:58+00:00",
+          "run": "20261201T021058Z"
+        },
         {
           "id": "bd885ba52efc",
           "brand": "reebok",
@@ -11842,19 +11922,9 @@
           "new": null,
           "at": "2026-11-08T22:08:48+00:00",
           "run": "20261108T220848Z"
-        },
-        {
-          "id": "140cc83517cd",
-          "brand": "reebok",
-          "field": "sale.status",
-          "label": "Black Friday status",
-          "old": "LIVE",
-          "new": "ENDED",
-          "at": "2026-11-08T13:28:49+00:00",
-          "run": "20261108T132849Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "sony",
@@ -11917,7 +11987,7 @@
         "summary": "30-day money-back for My Sony members on eligible products. Free shipping over $200.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns",
@@ -11931,7 +12001,7 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": "2026-11-27T08:38:05+00:00",
         "ok": false,
         "pages_ok": 0,
@@ -11946,7 +12016,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 6,
+        "consecutive_failures": 7,
         "discovered": [
           "https://store.sony.com.au/blackfriday"
         ],
@@ -12068,7 +12138,7 @@
         "summary": "30-day returns including sale items. Free standard shipping Australia-wide.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -12079,7 +12149,7 @@
         "reason": "HTTP 429 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -12094,7 +12164,7 @@
             "error": "HTTP 429 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 56,
+        "consecutive_failures": 57,
         "discovered": [],
         "stale": true,
         "policy_errors": []
@@ -12242,7 +12312,7 @@
         "summary": "Free 30-day returns with a prepaid label. Free shipping over $129.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -12253,8 +12323,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -12407,7 +12477,7 @@
         "summary": "60-day returns for 5 Nov to 31 Dec purchases; free in store. Free express over $150.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -12418,8 +12488,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -12518,7 +12588,7 @@
         "summary": "Free express shipping and free returns on all orders (AU store). Returns window not stated.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-11-29T20:33:46+00:00",
+        "page_checked_at": "2026-12-01T02:10:58+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -12529,8 +12599,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-11-30T08:27:35+00:00",
-        "last_success": "2026-11-30T08:27:35+00:00",
+        "last_attempt": "2026-12-01T02:10:58+00:00",
+        "last_success": "2026-12-01T02:10:58+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
