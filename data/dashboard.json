@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T11:28:07+00:00",
-    "run_id": "20261209T112807Z",
+    "generated_at": "2026-12-10T03:06:42+00:00",
+    "run_id": "20261210T030642Z",
     "timezone": "Australia/Sydney",
     "currency": "AUD",
     "black_friday": "2026-11-27",
@@ -9,18 +9,18 @@
     "brands_total": 77,
     "scan_ok": 61,
     "scan_failed": 16,
-    "last_successful_scan": "2026-12-09T11:28:07+00:00",
+    "last_successful_scan": "2026-12-10T03:06:42+00:00",
     "live_black_friday": 8,
     "live_regular": 4,
     "counts": {
       "LIVE": 7,
-      "UPCOMING": 14,
+      "UPCOMING": 13,
       "EARLY_ACCESS": 1,
-      "NOT_ANNOUNCED": 24,
+      "NOT_ANNOUNCED": 25,
       "ENDED": 4,
       "NEEDS_CHECKING": 27
     },
-    "new_events": 0
+    "new_events": 1
   },
   "brands": [
     {
@@ -98,7 +98,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -109,7 +109,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 71,
+        "consecutive_failures": 72,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -239,8 +239,8 @@
         "reason": "HTTP 503"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -300,12 +300,12 @@
       "notes": null,
       "links": {
         "home": "https://www.culturekings.com.au/",
-        "sale": "https://www.culturekings.com.au/collections/black-friday-3-for-99",
+        "sale": "https://www.culturekings.com.au/",
         "returns": "https://www.culturekings.com.au/pages/shipping-returns",
         "shipping": "https://www.culturekings.com.au/pages/shipping-returns"
       },
       "sale": {
-        "status": "UPCOMING",
+        "status": "NOT_ANNOUNCED",
         "basis": "auto",
         "confidence": "low",
         "name": null,
@@ -321,27 +321,27 @@
         "code": null,
         "early_access": null,
         "conditions": null,
-        "evidence": "cy Policy & Terms. This is a carousel. Use the Next and Previous buttons to navigate through the slides. Home BLACK FRIDAY - 3 FOR $99 BLACK FRIDAY - 3 FOR $99 Filter Filter: Filter Applied filters: Categories Brand Size Gender Colo",
-        "source_url": "https://www.culturekings.com.au/collections/black-friday-3-for-99",
+        "evidence": null,
+        "source_url": "https://www.culturekings.com.au/",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "sale_type": "black_friday",
+        "sale_type": null,
         "auto": {
-          "bf_mentioned": true,
-          "discount_text": null,
-          "discount_max_pct": null,
-          "discount_kind": null,
+          "bf_mentioned": false,
+          "discount_text": "UP TO 70% OFF",
+          "discount_max_pct": 70,
+          "discount_kind": "up_to",
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
-          "early_access": true,
+          "early_access": false,
           "dates_seen": [],
-          "evidence": "cy Policy & Terms. This is a carousel. Use the Next and Previous buttons to navigate through the slides. Home BLACK FRIDAY - 3 FOR $99 BLACK FRIDAY - 3 FOR $99 Filter Filter: Filter Applied filters: Categories Brand Size Gender Colo",
+          "evidence": null,
           "free_shipping_threshold_hint": null,
-          "status": "UPCOMING",
+          "status": "NOT_ANNOUNCED",
           "confidence": "low",
-          "url": "https://www.culturekings.com.au/collections/black-friday-3-for-99",
-          "title": "BLACK FRIDAY - 3 FOR $99 | Culture KingsAmerican ExpressApple PayGoogle PayMastercardPayPalShop PayUnion PayVisaAfterpay"
+          "url": "https://www.culturekings.com.au/",
+          "title": "Culture Kings - Streetwear Clothing & Sneakers OnlineAmerican ExpressApple PayGoogle PayMastercardPayPalShop PayUnion Pa"
         },
         "regular_active": false
       },
@@ -389,8 +389,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -404,6 +404,16 @@
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "27a807f486e0",
+          "brand": "culture-kings",
+          "field": "sale.status",
+          "label": "Black Friday status",
+          "old": "UPCOMING",
+          "new": "NOT_ANNOUNCED",
+          "at": "2026-12-10T03:06:42+00:00",
+          "run": "20261210T030642Z"
+        },
         {
           "id": "9ad74f568f75",
           "brand": "culture-kings",
@@ -473,19 +483,9 @@
           "new": "YES",
           "at": "2026-11-05T09:31:13+00:00",
           "run": "20261105T093113Z"
-        },
-        {
-          "id": "d14f4ee4f0ef",
-          "brand": "culture-kings",
-          "field": "policy.returns.window_days",
-          "label": "Returns window",
-          "old": null,
-          "new": 30,
-          "at": "2026-11-05T09:31:13+00:00",
-          "run": "20261105T093113Z"
         }
       ],
-      "changed_this_run": false
+      "changed_this_run": true
     },
     {
       "id": "elite-eleven",
@@ -582,8 +582,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -746,8 +746,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -938,8 +938,8 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1119,8 +1119,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1246,8 +1246,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1377,8 +1377,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1542,7 +1542,7 @@
         "reason": "TimeoutError: The read operation timed out"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -1553,7 +1553,7 @@
             "error": "TimeoutError: The read operation timed out"
           }
         ],
-        "consecutive_failures": 71,
+        "consecutive_failures": 72,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -1646,7 +1646,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "KIMS Bra Guide NikeSKIMS Collection Guide SNKRS Sportswear Cancel Cancel Ask NikeAI Popular Search Terms Nike Black Friday (558) Gender Kids Shop By Price Sale & Offers Colour Shoes Tops & T-Shirts Hoodies & Sweatshirts Jackets Trou",
+          "evidence": "KIMS Bra Guide NikeSKIMS Collection Guide SNKRS Sportswear Cancel Cancel Ask NikeAI Popular Search Terms Nike Black Friday (559) Gender Kids Shop By Price Sale & Offers Colour Shoes Tops & T-Shirts Hoodies & Sweatshirts Jackets Trou",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -1697,8 +1697,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 4,
@@ -1891,8 +1891,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -2021,7 +2021,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": "2026-11-05T09:05:28+00:00",
         "ok": false,
         "pages_ok": 0,
@@ -2036,7 +2036,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 70,
+        "consecutive_failures": 71,
         "discovered": [
           "https://www.theiconic.com.au/black-friday/"
         ],
@@ -2173,8 +2173,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -2365,8 +2365,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -2484,8 +2484,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -2665,8 +2665,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -2856,8 +2856,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -2971,7 +2971,7 @@
         "reason": "HTTP 302"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -2982,7 +2982,7 @@
             "error": "HTTP 403 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 71,
+        "consecutive_failures": 72,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -3105,7 +3105,7 @@
         "reason": "TimeoutError: The read operation timed out"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -3116,7 +3116,7 @@
             "error": "TimeoutError: The read operation timed out"
           }
         ],
-        "consecutive_failures": 71,
+        "consecutive_failures": 72,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -3264,8 +3264,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 3,
@@ -3458,17 +3458,12 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
-        "pages_ok": 1,
+        "pages_ok": 2,
         "pages_tried": 2,
-        "errors": [
-          {
-            "url": "https://www.dell.com/en-au/shop/lp/black-friday-deals",
-            "error": "HTTP 403 (likely bot protection)"
-          }
-        ],
+        "errors": [],
         "consecutive_failures": 0,
         "discovered": [],
         "stale": false,
@@ -3585,8 +3580,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -3737,8 +3732,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -3906,8 +3901,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -4077,7 +4072,7 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -4088,7 +4083,7 @@
             "error": "HTTP 403 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 69,
+        "consecutive_failures": 70,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -4274,8 +4269,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -4447,7 +4442,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -4458,7 +4453,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 67,
+        "consecutive_failures": 68,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -4575,8 +4570,8 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 2,
@@ -4770,8 +4765,8 @@
         "reason": "HTTP 503"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -4945,8 +4940,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 4,
@@ -5151,8 +5146,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -5342,8 +5337,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -5513,7 +5508,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -5524,7 +5519,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 71,
+        "consecutive_failures": 72,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -5671,8 +5666,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -5855,8 +5850,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -5992,9 +5987,9 @@
         "sale_type": null,
         "auto": {
           "bf_mentioned": false,
-          "discount_text": "2% Off",
-          "discount_max_pct": 2,
-          "discount_kind": "flat",
+          "discount_text": "Up to 30% off",
+          "discount_max_pct": 30,
+          "discount_kind": "up_to",
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
@@ -6047,8 +6042,8 @@
         "reason": "HTTP 410"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -6153,7 +6148,7 @@
       "notes": null,
       "links": {
         "home": "https://au.representclo.com/",
-        "sale": "https://row.representclo.com/?shpxid=dfa1b125-3048-4a2e-aa34-aa4dd79c4d91",
+        "sale": "https://row.representclo.com/?shpxid=1998280a-9b6c-4764-b1a7-947a362dc601",
         "returns": "https://row.representclo.com/pages/shipping-returns-product-page",
         "shipping": "https://row.representclo.com/pages/shipping-returns-product-page"
       },
@@ -6175,7 +6170,7 @@
         "early_access": null,
         "conditions": null,
         "evidence": "the Brand Lookbooks Articles Retail Stores Owners Club Cafe Discover 135–141 Wardour Street, London, W1F 0UT Black Friday FAQs Your cart is empty Explore New Arrivals You May Also Like Previous Next Initial Stripe Cap - Jet Black 3",
-        "source_url": "https://row.representclo.com/?shpxid=dfa1b125-3048-4a2e-aa34-aa4dd79c4d91",
+        "source_url": "https://row.representclo.com/?shpxid=1998280a-9b6c-4764-b1a7-947a362dc601",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
         "sale_type": "black_friday",
@@ -6193,7 +6188,7 @@
           "free_shipping_threshold_hint": null,
           "status": "LIVE",
           "confidence": "medium",
-          "url": "https://row.representclo.com/?shpxid=dfa1b125-3048-4a2e-aa34-aa4dd79c4d91",
+          "url": "https://row.representclo.com/?shpxid=1998280a-9b6c-4764-b1a7-947a362dc601",
           "title": "Luxury British Streetwear | Official Global Store®\n        | REPRESENT"
         },
         "regular_active": false
@@ -6241,8 +6236,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -6447,8 +6442,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -6611,8 +6606,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -6802,8 +6797,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -6952,8 +6947,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -7102,8 +7097,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -7218,7 +7213,7 @@
         "reason": "TimeoutError: The read operation timed out"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -7229,7 +7224,7 @@
             "error": "TimeoutError: The read operation timed out"
           }
         ],
-        "consecutive_failures": 71,
+        "consecutive_failures": 72,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -7375,8 +7370,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -7566,8 +7561,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -7741,7 +7736,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -7752,7 +7747,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 71,
+        "consecutive_failures": 72,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -7899,8 +7894,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 5,
@@ -8048,7 +8043,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "Laptops Deals Desktop / All in One PC Deals Motherboards / Components Deals Accessories Deals By Deals Events Black Friday Deals Christmas Sale Black Friday Deals Savings of up to $1500 on selected ASUS devices Filter results: 39 De",
+          "evidence": "Laptops Deals Desktop / All in One PC Deals Motherboards / Components Deals Accessories Deals By Deals Events Black Friday Deals Christmas Sale Black Friday Deals Savings of up to $1500 on selected ASUS devices Filter results: 34 De",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -8091,8 +8086,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -8249,7 +8244,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -8264,7 +8259,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 67,
+        "consecutive_failures": 68,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -8388,8 +8383,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -8578,8 +8573,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -8708,7 +8703,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -8723,7 +8718,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 67,
+        "consecutive_failures": 68,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -8828,7 +8823,7 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -8839,7 +8834,7 @@
             "error": "HTTP 403 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 71,
+        "consecutive_failures": 72,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -8903,22 +8898,22 @@
         "code": null,
         "early_access": "Cotton On & Co Perks members and app users get a VIP head start",
         "conditions": null,
-        "evidence": "to bag Tops 2 for $30 Swim separates 2 for $50 40% off accessories Selected styles. Juicy Couture x Cotton On BLACK FRIDAY & CYBER MONDAY After living rent-free in our heads all year. Black Friday and Cyber Monday are almost here. T",
+        "evidence": "dded to bag Tops 2 for $30 Swim separates 2 for $50 40% off accessories Selected styles. 30% off summer faves BLACK FRIDAY & CYBER MONDAY After living rent-free in our heads all year. Black Friday and Cyber Monday are almost here. T",
         "source_url": "https://cottonon.com/AU/black-friday-cyber-monday/",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
         "sale_type": "black_friday",
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "40% off",
-          "discount_max_pct": 40,
+          "discount_text": "30% off",
+          "discount_max_pct": 30,
           "discount_kind": "flat",
           "sitewide_hint": false,
           "code": null,
           "future_language": true,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "to bag Tops 2 for $30 Swim separates 2 for $50 40% off accessories Selected styles. Juicy Couture x Cotton On BLACK FRIDAY & CYBER MONDAY After living rent-free in our heads all year. Black Friday and Cyber Monday are almost here. T",
+          "evidence": "dded to bag Tops 2 for $30 Swim separates 2 for $50 40% off accessories Selected styles. 30% off summer faves BLACK FRIDAY & CYBER MONDAY After living rent-free in our heads all year. Black Friday and Cyber Monday are almost here. T",
           "free_shipping_threshold_hint": 30,
           "status": "UPCOMING",
           "confidence": "low",
@@ -8967,8 +8962,8 @@
         "reason": "HTTP 410"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -9163,8 +9158,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -9347,8 +9342,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -9391,7 +9386,7 @@
       "notes": null,
       "links": {
         "home": "https://echt.com.au/",
-        "sale": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=bdf265de-ac3e-48ae-844e-611671b3c599",
+        "sale": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=edf6adc5-e9da-46d2-843d-266d3c8513f0",
         "returns": "https://echt.gorgias.help/en-US/how-do-i-return--exchange-an-item-430440",
         "shipping": "https://echt.com.au/pages/shipping-info"
       },
@@ -9413,7 +9408,7 @@
         "early_access": null,
         "conditions": "Collection is live. Extra promotions seen (extra 15% off $135+, free gift over $100) were on ECHT's US storefront and may not apply in Australia.",
         "evidence": "ery* on orders $99 or more. Free returns available within 40 days. Shop new in Undo Select your free gift (s) Black Friday 2026 - Up to 70% Off Selected Items Leggings Outerwear Hoodies Joggers & Track Pants Shorts Short Sleeves Spo",
-        "source_url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=bdf265de-ac3e-48ae-844e-611671b3c599",
+        "source_url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=edf6adc5-e9da-46d2-843d-266d3c8513f0",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
         "sale_type": "black_friday",
@@ -9431,7 +9426,7 @@
           "free_shipping_threshold_hint": null,
           "status": "LIVE",
           "confidence": "medium",
-          "url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=bdf265de-ac3e-48ae-844e-611671b3c599",
+          "url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=edf6adc5-e9da-46d2-843d-266d3c8513f0",
           "title": "Black Friday 2026 - Up to 70% Off Selected Items\n – Echt ApparelAmerican ExpressApple PayGoogle PayMastercardPayPalShop "
         },
         "regular_active": false
@@ -9480,8 +9475,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -9665,8 +9660,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 2,
@@ -9861,8 +9856,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -10002,8 +9997,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -10173,7 +10168,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -10184,7 +10179,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 71,
+        "consecutive_failures": 72,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -10316,8 +10311,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -10500,8 +10495,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -10629,8 +10624,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -10825,8 +10820,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -11004,8 +10999,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -11193,8 +11188,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -11285,7 +11280,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "e Wide Leg Bottoms Sale All In Ones Sale Jackets & Coats Sale Underwear & Nightwear Sale Accessories Trending Black Friday Hub | Build Wishlist Krissy's Style Edit Athlete Edits Leggings Guide Sports Bra Guide Shop Activities About",
+          "evidence": "e Wide Leg Bottoms Sale All In Ones Sale Jackets & Coats Sale Underwear & Nightwear Sale Accessories Trending Black Friday Hub Krissy's Style Edit Athlete Edits Leggings Guide Sports Bra Guide Shop Activities About Us All Products N",
           "free_shipping_threshold_hint": 150,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -11343,8 +11338,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -11547,8 +11542,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -11741,8 +11736,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -11938,8 +11933,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -12119,7 +12114,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": "2026-12-08T02:03:34+00:00",
         "ok": false,
         "pages_ok": 0,
@@ -12134,7 +12129,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 2,
+        "consecutive_failures": 3,
         "discovered": [
           "https://store.sony.com.au/blackfriday"
         ],
@@ -12307,7 +12302,7 @@
         "reason": "HTTP 429 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -12322,7 +12317,7 @@
             "error": "HTTP 429 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 69,
+        "consecutive_failures": 70,
         "discovered": [],
         "stale": true,
         "policy_errors": []
@@ -12483,8 +12478,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -12667,8 +12662,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -12778,8 +12773,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-09T11:28:07+00:00",
-        "last_success": "2026-12-09T11:28:07+00:00",
+        "last_attempt": "2026-12-10T03:06:42+00:00",
+        "last_success": "2026-12-10T03:06:42+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
