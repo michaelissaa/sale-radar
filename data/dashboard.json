@@ -1,15 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T08:36:33+00:00",
-    "run_id": "20261216T083633Z",
+    "generated_at": "2026-12-16T21:06:15+00:00",
+    "run_id": "20261216T210615Z",
     "timezone": "Australia/Sydney",
     "currency": "AUD",
     "black_friday": "2026-11-27",
     "cyber_monday": "2026-11-30",
     "brands_total": 77,
-    "scan_ok": 60,
-    "scan_failed": 17,
-    "last_successful_scan": "2026-12-16T08:36:33+00:00",
+    "scan_ok": 61,
+    "scan_failed": 16,
+    "last_successful_scan": "2026-12-16T21:06:15+00:00",
     "live_black_friday": 7,
     "live_regular": 4,
     "counts": {
@@ -87,7 +87,7 @@
         "summary": "30-day returns by post only. Free delivery for adiClub members; guests free over $120.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -98,7 +98,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -106,20 +106,20 @@
         "errors": [
           {
             "url": "https://www.adidas.com.au/",
-            "error": "HTTP 403 (likely bot protection)"
+            "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 80,
+        "consecutive_failures": 81,
         "discovered": [],
         "stale": true,
         "policy_errors": [
           {
             "url": "https://www.adidas.com.au/help/returns-refunds",
-            "error": "TimeoutError: The read operation timed out"
+            "error": "disallowed by robots.txt"
           },
           {
             "url": "https://www.adidas.com.au/help/shipping-delivery",
-            "error": "HTTP 403 (likely bot protection)"
+            "error": "disallowed by robots.txt"
           }
         ]
       },
@@ -196,8 +196,8 @@
           "free_shipping_threshold_hint": null,
           "status": "NOT_ANNOUNCED",
           "confidence": "low",
-          "url": "https://www.amazon.com.au/",
-          "title": "Amazon.com.au: Shop online for Electronics, Apparel, Toys, Books, DVDs & more"
+          "url": "https://www.amazon.com.au/blackfriday",
+          "title": "Black Friday Sale | Amazon.com.au"
         },
         "regular_active": false
       },
@@ -226,7 +226,7 @@
         "summary": "Free returns within 30 days on eligible Amazon-fulfilled fashion (look for 'FREE Returns'). Free delivery on eligible orders over $59.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -239,12 +239,17 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
-        "pages_ok": 3,
+        "pages_ok": 2,
         "pages_tried": 3,
-        "errors": [],
+        "errors": [
+          {
+            "url": "https://www.amazon.com.au/",
+            "error": "HTTP 503"
+          }
+        ],
         "consecutive_failures": 0,
         "discovered": [
           "https://www.amazon.com.au/blackfriday/"
@@ -253,7 +258,7 @@
         "policy_errors": [
           {
             "url": "https://www.amazon.com.au/gp/help/customer/display.html?nodeId=GZXW7X6AKTHNUP6H",
-            "error": "HTTP 403 (likely bot protection)"
+            "error": "HTTP 503"
           }
         ]
       },
@@ -371,7 +376,7 @@
         "summary": "30 days for exchange or store credit. Online refunds cost an $8.95 handling fee. Free in-store returns.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -381,7 +386,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
         "discounted": 49,
         "share": 0.025,
@@ -389,8 +394,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -564,7 +569,7 @@
         "summary": "Free returns for Australian customers within 30 days (store credit, or refund less a fee). Sale-period returns: store credit only.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -574,7 +579,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
         "discounted": 0,
         "share": 0.0,
@@ -582,8 +587,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -728,7 +733,7 @@
         "summary": "14-day returns via the Loop portal; $9.95 handling and return postage deducted from refunds. Free shipping over AU$250.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -738,7 +743,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 476,
         "discounted": 12,
         "share": 0.025,
@@ -746,18 +751,14 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
-        "pages_ok": 2,
+        "pages_ok": 3,
         "pages_tried": 4,
         "errors": [
           {
             "url": "https://evdnce.com/",
-            "error": "HTTP 500"
-          },
-          {
-            "url": "https://evdnce.com/collections/black-friday-2026-preview",
             "error": "HTTP 500"
           }
         ],
@@ -933,7 +934,7 @@
         "summary": "Free returns in Australia via the returns portal, 30 days. Free standard shipping over $100.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -947,8 +948,8 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1117,7 +1118,7 @@
         "summary": "No change-of-mind refunds on online orders. Statutory rights for faulty goods still apply.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -1128,8 +1129,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1240,23 +1241,23 @@
         "summary": "30-day change-of-mind refunds for unused, unopened products; category exclusions apply.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
-        "discounted": 29,
-        "share": 0.015,
-        "max_pct": 67,
+        "discounted": 25,
+        "share": 0.013,
+        "max_pct": 57,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1369,7 +1370,7 @@
         "summary": "30 days for a refund, 60 days for exchange or store credit. Return postage free only in some cases.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -1378,16 +1379,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
-        "discounted": 216,
-        "share": 0.108,
+        "discounted": 218,
+        "share": 0.109,
         "max_pct": 95,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -1540,7 +1541,7 @@
         "summary": "Free 30-day returns by post or in store, but sale and We Made Too Much items are excluded. Free shipping when signed in.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -1551,7 +1552,7 @@
         "reason": "TimeoutError: The read operation timed out"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -1562,7 +1563,7 @@
             "error": "TimeoutError: The read operation timed out"
           }
         ],
-        "consecutive_failures": 80,
+        "consecutive_failures": 81,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -1655,7 +1656,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "kbook NikeSKIMS Bra Guide NikeSKIMS Collection Guide SNKRS Cancel Cancel Ask NikeAI Popular Search Terms Nike Black Friday (564) 564 Results Gender Kids Shop By Price Sale & Offers Colour Shoes Tops & T-Shirts Hoodies & Sweatshirts",
+          "evidence": "kbook NikeSKIMS Bra Guide NikeSKIMS Collection Guide SNKRS Cancel Cancel Ask NikeAI Popular Search Terms Nike Black Friday (563) 563 Results Gender Kids Shop By Price Sale & Offers Colour Shoes Tops & T-Shirts Hoodies & Sweatshirts",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -1692,7 +1693,7 @@
         "summary": "30-day returns (60 days for 1 Nov to 25 Dec purchases). Free return postage for Nike Members; guests pay $9.95.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -1706,8 +1707,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 4,
@@ -1889,7 +1890,7 @@
         "summary": "Change-of-mind returns only for unopened mobile devices within 14 days. Free delivery on mobile products only.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -1900,8 +1901,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -2019,7 +2020,7 @@
         "summary": "Free change-of-mind returns within 30 days. Sale items returnable unless marked Final Sale.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -2030,7 +2031,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": "2026-11-05T09:05:28+00:00",
         "ok": false,
         "pages_ok": 0,
@@ -2045,7 +2046,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 79,
+        "consecutive_failures": 80,
         "discovered": [
           "https://www.theiconic.com.au/black-friday/"
         ],
@@ -2169,7 +2170,7 @@
         "summary": "Australian return and delivery terms could not be verified; the pages served were US-region content.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -2183,8 +2184,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -2357,7 +2358,7 @@
         "summary": "30-day returns at your cost. Shipping $15, free over A$230, duties included.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -2367,16 +2368,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
-        "products": 1093,
+        "checked_at": "2026-12-16T21:06:15+00:00",
+        "products": 1096,
         "discounted": 2,
         "share": 0.002,
         "max_pct": 50,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -2477,7 +2478,7 @@
         "summary": "30-day returns with return shipping covered. Free worldwide shipping over US$75.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "shipping"
@@ -2486,16 +2487,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
-        "products": 748,
-        "discounted": 132,
-        "share": 0.176,
+        "checked_at": "2026-12-16T21:06:15+00:00",
+        "products": 726,
+        "discounted": 123,
+        "share": 0.169,
         "max_pct": 41,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -2657,7 +2658,7 @@
         "summary": "30-day returns but you pay return postage; no prepaid label or exchanges for international orders. Final Sale excluded.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -2667,16 +2668,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
-        "products": 943,
+        "checked_at": "2026-12-16T21:06:15+00:00",
+        "products": 920,
         "discounted": 173,
-        "share": 0.183,
+        "share": 0.188,
         "max_pct": 60,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -2852,7 +2853,7 @@
         "summary": "14-day returns, free by post or in store. Free delivery.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -2866,8 +2867,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -2970,7 +2971,7 @@
         "summary": "45-day returns (60 for OneASICS members). Free returns for members, $9.99 for guests. Final Sale excluded. Free shipping over $199.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -2981,7 +2982,7 @@
         "reason": "HTTP 302"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -2992,7 +2993,7 @@
             "error": "HTTP 403 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 80,
+        "consecutive_failures": 81,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -3104,7 +3105,7 @@
         "summary": "28-day returns for a refund, $8.99 return fee deducted. No exchanges. Free shipping over $120 or with Premier.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -3115,7 +3116,7 @@
         "reason": "TimeoutError: The read operation timed out"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -3126,7 +3127,7 @@
             "error": "TimeoutError: The read operation timed out"
           }
         ],
-        "consecutive_failures": 80,
+        "consecutive_failures": 81,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -3256,7 +3257,7 @@
         "summary": "30-day returns but return postage is deducted for Australia (free returns only UK/US/EU). Final Sale excluded. Free shipping over $90.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -3266,7 +3267,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
         "discounted": 0,
         "share": 0.0,
@@ -3274,8 +3275,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 3,
@@ -3454,8 +3455,8 @@
         "summary": "Purchases 1 Nov to 29 Dec returnable until 15 Jan 2027. Free delivery, no minimum.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
-        "page_ok": false,
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
+        "page_ok": true,
         "page_changed_since_verified": [
           "returns",
           "shipping"
@@ -3468,8 +3469,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -3477,12 +3478,7 @@
         "consecutive_failures": 0,
         "discovered": [],
         "stale": false,
-        "policy_errors": [
-          {
-            "url": "https://www.dell.com/en-au/shop/dell-experience/lp/shipping-and-delivery",
-            "error": "HTTP 403 (likely bot protection)"
-          }
-        ]
+        "policy_errors": []
       },
       "recent_changes": [
         {
@@ -3576,7 +3572,7 @@
         "summary": "45-day change-of-mind returns with free return delivery; 1 Nov to 17 Dec purchases until 31 Jan 2027. Free delivery over $89.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -3590,8 +3586,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -3727,14 +3723,14 @@
         "summary": "Online store closed for relaunch; current returns and delivery terms not available.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "unverified",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 926,
         "discounted": 267,
         "share": 0.288,
@@ -3742,8 +3738,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -3897,7 +3893,7 @@
         "summary": "30-day returns at your cost to the AU warehouse. In-store returns only in Queensland. Free shipping over $110.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -3911,8 +3907,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -4071,7 +4067,7 @@
         "summary": "60-day returns for 5 Nov to 31 Dec purchases, sale items included. Postal return label costs $10; free in store. Free shipping over $200.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -4082,7 +4078,7 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -4093,7 +4089,7 @@
             "error": "HTTP 403 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 78,
+        "consecutive_failures": 79,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -4202,7 +4198,7 @@
       },
       "sale": {
         "status": "NEEDS_CHECKING",
-        "basis": "stale",
+        "basis": "auto",
         "confidence": "low",
         "name": "Early Black Friday offers",
         "discount_text": "Extra 10% off with code EBF",
@@ -4222,7 +4218,23 @@
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
         "sale_type": null,
-        "auto": null,
+        "auto": {
+          "bf_mentioned": true,
+          "discount_text": null,
+          "discount_max_pct": null,
+          "discount_kind": null,
+          "sitewide_hint": false,
+          "code": null,
+          "future_language": false,
+          "early_access": false,
+          "dates_seen": [],
+          "evidence": "ur top tip above: Sign Up & Save 10% on your first purchase* and never miss a deal again! Just saying… what’s Black Friday Sale, Cyber Monday Offer or Click Frenzy Deal without a gaming laptop as part of the lineup? Do you have Lapt",
+          "free_shipping_threshold_hint": null,
+          "status": "NEEDS_CHECKING",
+          "confidence": "low",
+          "url": "https://www.hp.com/au-en/shop/sale-offers.html",
+          "title": "Sale  - Shop HP.com Australia"
+        },
         "regular_active": false
       },
       "policy": {
@@ -4249,7 +4261,7 @@
         "summary": "14-day change of mind; you pay return costs. Free delivery over $50.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -4263,40 +4275,33 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-15T13:58:09+00:00",
-        "ok": false,
-        "pages_ok": 0,
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
+        "ok": true,
+        "pages_ok": 4,
         "pages_tried": 4,
-        "errors": [
-          {
-            "url": "https://www.hp.com/au-en/shop/",
-            "error": "HTTP 403 (likely bot protection)"
-          },
-          {
-            "url": "https://www.hp.com/au-en/shop/sale-offers.html",
-            "error": "HTTP 403 (likely bot protection)"
-          },
-          {
-            "url": "https://www.hp.com/au-en/shop/sale",
-            "error": "HTTP 403 (likely bot protection)"
-          },
-          {
-            "url": "https://www.hp.com/au-en/shop/business-pc.html",
-            "error": "HTTP 403 (likely bot protection)"
-          }
-        ],
-        "consecutive_failures": 1,
+        "errors": [],
+        "consecutive_failures": 0,
         "discovered": [
           "https://www.hp.com/au-en/shop/sale",
           "https://www.hp.com/au-en/shop/sale-offers.html",
           "https://www.hp.com/au-en/shop/business-pc.html",
           "https://www.hp.com/au-en/shop/accessories/accessories-sale.html"
         ],
-        "stale": true,
+        "stale": false,
         "policy_errors": []
       },
       "recent_changes": [
+        {
+          "id": "614c70c6ed8a",
+          "brand": "hp",
+          "field": "scan.ok",
+          "label": "Scan health",
+          "old": false,
+          "new": true,
+          "at": "2026-12-16T21:06:15+00:00",
+          "run": "20261216T210615Z"
+        },
         {
           "id": "bb8b6d1f8f0e",
           "brand": "hp",
@@ -4366,16 +4371,6 @@
           "new": "Extra 10% off with code EBF",
           "at": "2026-12-08T02:03:34+00:00",
           "run": "20261208T020334Z"
-        },
-        {
-          "id": "bcbc10b9e087",
-          "brand": "hp",
-          "field": "sale.code",
-          "label": "Code",
-          "old": "CYBERMONDAY",
-          "new": "EBF",
-          "at": "2026-12-08T02:03:34+00:00",
-          "run": "20261208T020334Z"
         }
       ],
       "changed_this_run": true
@@ -4442,7 +4437,7 @@
         "summary": "30-day returns; you pay change-of-mind postage. Sale items: in-store exchange or gift card only. Free express over $160.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -4453,7 +4448,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -4464,7 +4459,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 76,
+        "consecutive_failures": 77,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -4570,7 +4565,7 @@
         "summary": "30-day refunds; you pay postage for change-of-mind returns by post. In-store returns accepted. Free delivery over $150.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -4581,8 +4576,8 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 2,
@@ -4765,9 +4760,12 @@
         "summary": "7-day returns for PCs only with a 20% restocking fee; clearance and accessories excluded. Free shipping.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
-        "page_changed_since_verified": [],
+        "page_changed_since_verified": [
+          "returns",
+          "shipping"
+        ],
         "free_shipping_threshold_hint": null
       },
       "markdown": {
@@ -4776,8 +4774,8 @@
         "reason": "HTTP 503"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -4953,7 +4951,7 @@
         "summary": "14-day returns with an A$28.65 return label. Sale items: e-gift card only. Free shipping over A$400.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -4963,7 +4961,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 1456,
         "discounted": 0,
         "share": 0.0,
@@ -4971,8 +4969,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 4,
@@ -5164,7 +5162,7 @@
         "summary": "30-day change-of-mind refunds (online orders: refund, not exchange). Clearance excluded. Free delivery over $99.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "shipping"
@@ -5177,8 +5175,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -5354,7 +5352,7 @@
         "summary": "30-day returns for a refund (no exchanges). Free delivery over $150, otherwise from $9.95.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -5368,8 +5366,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -5528,7 +5526,7 @@
         "summary": "Free 60-day returns by post or in store. Final sale excluded. Free shipping over $150, or free for logged-in members.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -5539,7 +5537,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -5550,7 +5548,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 80,
+        "consecutive_failures": 81,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -5686,7 +5684,7 @@
         "summary": "Free returns; purchases 21 Oct to 31 Dec get 90 days. Free standard shipping including customs.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -5697,8 +5695,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -5870,7 +5868,7 @@
         "summary": "60-day change-of-mind returns including sale items. Postal label costs $10; free in store. Free express shipping over $150.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -5881,8 +5879,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -6059,7 +6057,7 @@
         "summary": "30-day change-of-mind returns; free returns on online orders under 10kg (conditions apply). Free delivery over $150 on tagged items.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -6073,8 +6071,8 @@
         "reason": "HTTP 410"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -6250,7 +6248,7 @@
         "summary": "14 days to send items back for a refund. Shipping to AU $20, free over $420.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -6259,16 +6257,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
-        "products": 1354,
+        "checked_at": "2026-12-16T21:06:15+00:00",
+        "products": 1371,
         "discounted": 0,
         "share": 0.0,
         "max_pct": 0,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -6455,7 +6453,7 @@
         "summary": "Black Friday orders: 60 days for store credit or exchange, not refunds. Outlet not returnable. Free shipping over $120.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -6465,7 +6463,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
         "discounted": 899,
         "share": 0.45,
@@ -6473,8 +6471,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -6619,7 +6617,7 @@
         "summary": "30-day change-of-mind returns. Free returns only for S/PLUS members, and not on sale items. Free standard delivery for S/PLUS members.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -6629,7 +6627,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 1731,
         "discounted": 594,
         "share": 0.343,
@@ -6637,8 +6635,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -6811,7 +6809,7 @@
         "summary": "Free returns only if you pay the returns option at checkout; otherwise a handling fee applies. Full policy not visible while the store is locked.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns"
@@ -6820,7 +6818,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 80,
         "discounted": 17,
         "share": 0.212,
@@ -6828,8 +6826,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -6960,7 +6958,7 @@
         "summary": "Return requests must be emailed within 3 days of delivery. Standard shipping $12, no free-shipping threshold found.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -6970,7 +6968,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 655,
         "discounted": 0,
         "share": 0.0,
@@ -6978,8 +6976,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -7088,7 +7086,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "urs Stores & Hours Gold Service Extras Hub Gift Cards View Our Latest Catalogue Doing Good Careers Home Deals Black Friday Freezer Sale 2026 Black Friday Freezer Sale 2026 The Black Friday and Cyber Monday freezer sale 2026 has ende",
+          "evidence": "Stores & Hours Gold Service Extras Hub Gift Cards View Our Boxing Day Catalogue Doing Good Careers Home Deals Black Friday Freezer Sale 2026 Black Friday Freezer Sale 2026 The Black Friday and Cyber Monday freezer sale 2026 has ende",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -7117,7 +7115,7 @@
         "summary": "Unopened change-of-mind returns only; delivery fee not refunded; opened goods may cost a 20% restocking fee.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -7128,8 +7126,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -7233,7 +7231,7 @@
         "summary": "30-day returns. Posting a return costs $8; exchanges can be done free in an Australian store. Sale items covered. Free shipping over $75.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -7244,7 +7242,7 @@
         "reason": "TimeoutError: The read operation timed out"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -7255,7 +7253,7 @@
             "error": "TimeoutError: The read operation timed out"
           }
         ],
-        "consecutive_failures": 80,
+        "consecutive_failures": 81,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -7383,7 +7381,7 @@
         "summary": "40-day returns and Universal Store pays return shipping. Free express over $145; standard $10.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -7393,16 +7391,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
-        "discounted": 576,
-        "share": 0.288,
+        "discounted": 573,
+        "share": 0.286,
         "max_pct": 98,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -7542,7 +7540,7 @@
           "early_access": false,
           "dates_seen": [],
           "evidence": "ear Matching Sets Accessories All Products Shop By Occasion Gym Yoga & Pilates Comfy Lounge Everyday Featured Black Friday New Drop Black Friday Restocks Best Sellers SALE BLACK FRIDAY FOR HER DROP Collabs ▼ Collabs Attack on Titan",
-          "free_shipping_threshold_hint": null,
+          "free_shipping_threshold_hint": 100,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
           "url": "https://au.youngla.com/",
@@ -7574,7 +7572,7 @@
         "summary": "60-day returns. Exchanges and store credit get a free label; refunds have a label fee. Free AU shipping over $100.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -7584,16 +7582,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
-        "products": 450,
+        "checked_at": "2026-12-16T21:06:15+00:00",
+        "products": 451,
         "discounted": 5,
         "share": 0.011,
         "max_pct": 58,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -7754,7 +7752,7 @@
         "summary": "30-day returns, free in store; drop-point returns cost $3.95. Free shipping over $75 only on full-price items.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -7765,7 +7763,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -7776,7 +7774,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 80,
+        "consecutive_failures": 81,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -7905,7 +7903,7 @@
         "summary": "30-day change-of-mind refunds for full-price and outlet items. Free shipping over $80.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -7915,7 +7913,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 969,
         "discounted": 260,
         "share": 0.268,
@@ -7923,8 +7921,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 5,
@@ -8112,7 +8110,7 @@
         "summary": "Only 3 days for change-of-mind returns; restocking fees may apply. Free delivery.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -8123,8 +8121,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -8270,7 +8268,7 @@
         "summary": "14-day change-of-mind returns for unopened goods; postage deducted from online refunds.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -8281,7 +8279,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -8296,7 +8294,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 76,
+        "consecutive_failures": 77,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -8402,7 +8400,7 @@
         "summary": "14 days for refund or exchange (28 for store credit). First return free in some cases; customs may apply from the UK.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -8412,7 +8410,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 249,
         "discounted": 13,
         "share": 0.052,
@@ -8420,8 +8418,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -8597,7 +8595,7 @@
         "summary": "120-day returns on purchases from 1 Oct. Free shipping for Bonds Rewards members, otherwise over $59.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -8611,8 +8609,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -8730,7 +8728,7 @@
         "summary": "Free 30-day returns with a prepaid label. Free shipping over $100.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -8741,7 +8739,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -8756,7 +8754,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 76,
+        "consecutive_failures": 77,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -8848,7 +8846,7 @@
         "summary": "30-day returns with $7.95 deducted. Online orders can't be returned in store. Free shipping over $125.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -8861,7 +8859,7 @@
         "reason": "HTTP 403 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -8872,7 +8870,7 @@
             "error": "HTTP 403 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 80,
+        "consecutive_failures": 81,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -8986,7 +8984,7 @@
         "summary": "Change-of-mind returns any time with proof of purchase. Free online returns within Australia, or return in store.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -9000,8 +8998,8 @@
         "reason": "HTTP 410"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -9178,7 +9176,7 @@
         "summary": "30-day returns: free in store, $9.95 by post. Free standard delivery over $100.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -9188,16 +9186,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
-        "discounted": 637,
-        "share": 0.319,
+        "discounted": 627,
+        "share": 0.314,
         "max_pct": 90,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -9369,7 +9367,7 @@
         "summary": "30-day refunds or exchanges; sale items returnable. Free delivery over $100.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -9380,8 +9378,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -9424,7 +9422,7 @@
       "notes": null,
       "links": {
         "home": "https://echt.com.au/",
-        "sale": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=89a1b3d6-74f4-4055-b4c2-1d6a7ff4a5d7",
+        "sale": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=4b7147d8-ed27-4c31-9588-85df0f32e6e1",
         "returns": "https://echt.gorgias.help/en-US/how-do-i-return--exchange-an-item-430440",
         "shipping": "https://echt.com.au/pages/shipping-info"
       },
@@ -9446,7 +9444,7 @@
         "early_access": null,
         "conditions": "Collection is live. Extra promotions seen (extra 15% off $135+, free gift over $100) were on ECHT's US storefront and may not apply in Australia.",
         "evidence": "ery* on orders $99 or more. Free returns available within 40 days. Shop new in Undo Select your free gift (s) Black Friday 2026 - Up to 70% Off Selected Items Leggings Outerwear Hoodies Joggers & Track Pants Shorts Short Sleeves Spo",
-        "source_url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=89a1b3d6-74f4-4055-b4c2-1d6a7ff4a5d7",
+        "source_url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=4b7147d8-ed27-4c31-9588-85df0f32e6e1",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
         "sale_type": "black_friday",
@@ -9464,7 +9462,7 @@
           "free_shipping_threshold_hint": null,
           "status": "LIVE",
           "confidence": "medium",
-          "url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=89a1b3d6-74f4-4055-b4c2-1d6a7ff4a5d7",
+          "url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=4b7147d8-ed27-4c31-9588-85df0f32e6e1",
           "title": "Black Friday 2026 - Up to 70% Off Selected Items\n – Echt ApparelAmerican ExpressApple PayGoogle PayMastercardPayPalShop "
         },
         "regular_active": false
@@ -9495,7 +9493,7 @@
         "summary": "40 days for exchange or credit, refunds only within 14 days. You pay return postage unless you bought the free-returns option. Standard AU shipping free.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -9505,7 +9503,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 658,
         "discounted": 337,
         "share": 0.512,
@@ -9513,8 +9511,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -9685,7 +9683,7 @@
         "summary": "Returns in any Foot Locker store or by mail; window and fees not verified. Free standard delivery over $150.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "shipping"
@@ -9698,8 +9696,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 2,
@@ -9881,7 +9879,7 @@
         "summary": "30-day returns with free return shipping. Free shipping over $49.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns"
@@ -9894,8 +9892,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 3,
@@ -9990,8 +9988,8 @@
         },
         "regular": {
           "name": "Store-wide markdowns",
-          "discount_text": "Up to 94% off (93% of products)",
-          "discount_max_pct": 94,
+          "discount_text": "Up to 95% off (93% of products)",
+          "discount_max_pct": 95,
           "basis": "feed"
         },
         "regular_active": true
@@ -10022,7 +10020,7 @@
         "summary": "Full-price items: 30-day returns by Refundid portal or in store. Final Sale not returnable. Free shipping over $145.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -10032,16 +10030,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
-        "discounted": 1858,
-        "share": 0.929,
-        "max_pct": 94,
+        "discounted": 1854,
+        "share": 0.927,
+        "max_pct": 95,
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -10200,7 +10198,7 @@
         "summary": "30-day returns by post with a prepaid label; non-members pay $10.95. Online orders can't be returned in store. Free shipping over $75 for members.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -10211,7 +10209,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -10222,7 +10220,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 80,
+        "consecutive_failures": 81,
         "discovered": [],
         "stale": true,
         "policy_errors": [
@@ -10336,7 +10334,7 @@
         "summary": "30 days from shipping confirmation to return. Free delivery on all orders.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -10346,7 +10344,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 1229,
         "discounted": 0,
         "share": 0.0,
@@ -10354,8 +10352,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -10527,7 +10525,7 @@
         "summary": "30-day money-back guarantee. Free shipping over $80.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -10538,8 +10536,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -10649,7 +10647,7 @@
         "summary": "Sale styles: exchange or gift card only (30 days), no refunds. Free in-store returns. Free shipping over $160.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -10659,7 +10657,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
         "discounted": 1576,
         "share": 0.788,
@@ -10667,8 +10665,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 4,
         "pages_tried": 4,
@@ -10845,7 +10843,7 @@
         "summary": "15 days to lodge a return. Return postage free only if you chose Checkout Plus. Free AU shipping over $130.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -10855,16 +10853,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
-        "products": 1901,
-        "discounted": 439,
+        "checked_at": "2026-12-16T21:06:15+00:00",
+        "products": 1902,
+        "discounted": 440,
         "share": 0.231,
         "max_pct": 88,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -11024,7 +11022,7 @@
         "summary": "30-day returns; refunds cost $10, exchanges and store credit free. Promo items: store credit only. Free shipping over $175.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -11034,16 +11032,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
-        "products": 483,
-        "discounted": 298,
-        "share": 0.617,
-        "max_pct": 65,
+        "checked_at": "2026-12-16T21:06:15+00:00",
+        "products": 481,
+        "discounted": 296,
+        "share": 0.615,
+        "max_pct": 64,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -11217,7 +11215,7 @@
         "summary": "30-day refunds or exchanges in store (365 days with OnePass). Free metro delivery over $65.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -11231,8 +11229,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -11363,7 +11361,7 @@
         "summary": "Free 30-day returns with a prepaid label, but discounted and outlet items cannot be returned. Free shipping over $150.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -11373,7 +11371,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 2000,
         "discounted": 916,
         "share": 0.458,
@@ -11381,8 +11379,8 @@
         "capped": true
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -11536,7 +11534,7 @@
         },
         "regular": {
           "name": "Store-wide markdowns",
-          "discount_text": "Up to 80% off (81% of products)",
+          "discount_text": "Up to 80% off (90% of products)",
           "discount_max_pct": 80,
           "basis": "feed"
         },
@@ -11567,7 +11565,7 @@
         "summary": "30-day free returns, but sale and Black Friday items are store credit or in-store exchange only; final sale not returnable. Free shipping over $150.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [
           "returns",
@@ -11577,16 +11575,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
-        "products": 1988,
-        "discounted": 1602,
-        "share": 0.806,
+        "checked_at": "2026-12-16T21:06:15+00:00",
+        "products": 1989,
+        "discounted": 1785,
+        "share": 0.897,
         "max_pct": 80,
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 5,
         "pages_tried": 5,
@@ -11766,7 +11764,7 @@
         "summary": "Free 30-day returns (one free return per order). Free shipping over $150, otherwise $10.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns"
@@ -11779,8 +11777,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 3,
         "pages_tried": 3,
@@ -11961,14 +11959,14 @@
         "summary": "Free 30-day returns with a prepaid slip, or in store. Final sale excluded. Free shipping over $99.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-15T13:58:09+00:00",
+        "checked_at": "2026-12-16T21:06:15+00:00",
         "products": 1498,
         "discounted": 1168,
         "share": 0.78,
@@ -11976,8 +11974,8 @@
         "capped": false
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -12143,7 +12141,7 @@
         "summary": "30-day money-back for My Sony members on eligible products. Free shipping over $200.",
         "verified_at": "2026-11-05T11:30:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [
           "returns",
@@ -12157,7 +12155,7 @@
         "reason": "disallowed by robots.txt"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": "2026-12-13T04:30:21+00:00",
         "ok": false,
         "pages_ok": 0,
@@ -12172,7 +12170,7 @@
             "error": "disallowed by robots.txt"
           }
         ],
-        "consecutive_failures": 4,
+        "consecutive_failures": 5,
         "discovered": [
           "https://store.sony.com.au/blackfriday"
         ],
@@ -12334,7 +12332,7 @@
         "summary": "30-day returns including sale items. Free standard shipping Australia-wide.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -12345,7 +12343,7 @@
         "reason": "HTTP 429 (likely bot protection)"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
         "last_success": null,
         "ok": false,
         "pages_ok": 0,
@@ -12360,7 +12358,7 @@
             "error": "HTTP 429 (likely bot protection)"
           }
         ],
-        "consecutive_failures": 78,
+        "consecutive_failures": 79,
         "discovered": [],
         "stale": true,
         "policy_errors": []
@@ -12459,24 +12457,24 @@
         "code": null,
         "early_access": null,
         "conditions": "An earlier 30% off sitewide promotion ended 2 Nov 2026 (per the research pass). Black Friday deals not yet published.",
-        "evidence": "THE SECOND 50% OFF* Shop Now. GET IT BEFORE CHRISTMAS: BUY 1, GET THE SECOND 50% OFF* Shop Now. Filter / Sort Black Friday 2027 Friday 26th November 2027 Black Friday 2026 has wrapped up. Black Friday 2027 falls on Friday 26th Novem",
+        "evidence": "ED OFF! 40% OFF Sitewide* Shop Now. BOXING DAY SALE HAS KICKED OFF! 40% OFF Sitewide* Shop Now. Filter / Sort Black Friday 2027 Friday 26th November 2027 Black Friday 2026 has wrapped up. Black Friday 2027 falls on Friday 26th Novem",
         "source_url": "https://www.underarmour.com.au/en-au/t/black-friday/",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "verified",
         "sale_type": "black_friday",
         "auto": {
           "bf_mentioned": true,
-          "discount_text": "50% OFF",
-          "discount_max_pct": 50,
+          "discount_text": "40% OFF",
+          "discount_max_pct": 40,
           "discount_kind": "flat",
-          "sitewide_hint": false,
+          "sitewide_hint": true,
           "code": null,
           "future_language": true,
           "early_access": true,
           "dates_seen": [
             "26th November"
           ],
-          "evidence": "THE SECOND 50% OFF* Shop Now. GET IT BEFORE CHRISTMAS: BUY 1, GET THE SECOND 50% OFF* Shop Now. Filter / Sort Black Friday 2027 Friday 26th November 2027 Black Friday 2026 has wrapped up. Black Friday 2027 falls on Friday 26th Novem",
+          "evidence": "ED OFF! 40% OFF Sitewide* Shop Now. BOXING DAY SALE HAS KICKED OFF! 40% OFF Sitewide* Shop Now. Filter / Sort Black Friday 2027 Friday 26th November 2027 Black Friday 2026 has wrapped up. Black Friday 2027 falls on Friday 26th Novem",
           "free_shipping_threshold_hint": null,
           "status": "UPCOMING",
           "confidence": "low",
@@ -12510,7 +12508,7 @@
         "summary": "Free 30-day returns with a prepaid label. Free shipping over $129.",
         "verified_at": "2026-11-05T09:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -12521,8 +12519,8 @@
         "reason": "no public product feed"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 2,
         "pages_tried": 2,
@@ -12694,7 +12692,7 @@
         "summary": "60-day returns for 5 Nov to 31 Dec purchases; free in store. Free express over $150.",
         "verified_at": "2026-11-05T11:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": true,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -12705,8 +12703,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
@@ -12805,7 +12803,7 @@
         "summary": "Free express shipping and free returns on all orders (AU store). Returns window not stated.",
         "verified_at": "2026-11-05T10:00:00+00:00",
         "verification": "sourced",
-        "page_checked_at": "2026-12-15T13:58:09+00:00",
+        "page_checked_at": "2026-12-16T21:06:15+00:00",
         "page_ok": false,
         "page_changed_since_verified": [],
         "free_shipping_threshold_hint": null
@@ -12816,8 +12814,8 @@
         "reason": "HTTP 404"
       },
       "scan": {
-        "last_attempt": "2026-12-16T08:36:33+00:00",
-        "last_success": "2026-12-16T08:36:33+00:00",
+        "last_attempt": "2026-12-16T21:06:15+00:00",
+        "last_success": "2026-12-16T21:06:15+00:00",
         "ok": true,
         "pages_ok": 1,
         "pages_tried": 1,
