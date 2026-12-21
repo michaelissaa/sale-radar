@@ -1,7 +1,7 @@
 {
   "brands": {
     "adidas": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -9,22 +9,22 @@
       "errors": [
         {
           "url": "https://www.adidas.com.au/",
-          "error": "disallowed by robots.txt"
+          "error": "TimeoutError: The read operation timed out"
         }
       ],
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.adidas.com.au/help/returns-refunds",
-            "error": "disallowed by robots.txt"
+            "error": "TimeoutError: The read operation timed out"
           },
           {
             "url": "https://www.adidas.com.au/help/shipping-delivery",
-            "error": "disallowed by robots.txt"
+            "error": "TimeoutError: The read operation timed out"
           }
         ],
         "ok": false
@@ -36,8 +36,8 @@
       }
     },
     "culture-kings": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -101,7 +101,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -112,21 +112,21 @@
           "returns": "0f1af4a4538eb3c2",
           "shipping": "0f1af4a4538eb3c2"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
-        "discounted": 46,
-        "share": 0.023,
-        "max_pct": 70,
+        "discounted": 123,
+        "share": 0.061,
+        "max_pct": 85,
         "capped": true
       }
     },
     "gymshark": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -173,18 +173,18 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 100,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "6a2d2056e315293c",
-          "shipping": "e5cc2c7ef0b196f2"
+          "returns": "c3377901c9e30e7d",
+          "shipping": "8d5f9ee5657ce0f9"
         },
         "baseline_fingerprints": {
           "returns": "b79a4efdaaefd4e7",
           "shipping": "c5ec3ab827921ec0"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -193,8 +193,8 @@
       }
     },
     "lskd": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -240,7 +240,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.lskd.co/pages/shipping",
@@ -257,16 +257,16 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
-        "discounted": 202,
-        "share": 0.101,
+        "discounted": 200,
+        "share": 0.1,
         "max_pct": 95,
         "capped": true
       }
     },
     "lululemon": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -277,11 +277,11 @@
           "error": "TimeoutError: The read operation timed out"
         }
       ],
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.lululemon.com.au/en-au/help/returns",
@@ -301,8 +301,8 @@
       }
     },
     "nike": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 4,
@@ -348,7 +348,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "kbook NikeSKIMS Bra Guide NikeSKIMS Collection Guide SNKRS Cancel Cancel Ask NikeAI Popular Search Terms Nike Black Friday (499) 499 Results Gender Kids Shop By Price Sale & Offers Colour Shoes Tops & T-Shirts Hoodies & Sweatshirts",
+          "evidence": "kbook NikeSKIMS Bra Guide NikeSKIMS Collection Guide SNKRS Cancel Cancel Ask NikeAI Popular Search Terms Nike Black Friday (500) 500 Results Gender Kids Shop By Price Sale & Offers Colour Shoes Tops & T-Shirts Hoodies & Sweatshirts",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -365,7 +365,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "kbook NikeSKIMS Bra Guide NikeSKIMS Collection Guide SNKRS Cancel Cancel Ask NikeAI Popular Search Terms Nike Black Friday / Running / Shoes Nike Black Friday Running Shoes (43) 43 Results (1) Sports (1) Colour Shoe Height Collectio",
+          "evidence": "kbook NikeSKIMS Bra Guide NikeSKIMS Collection Guide SNKRS Cancel Cancel Ask NikeAI Popular Search Terms Nike Black Friday / Running / Shoes Nike Black Friday Running Shoes (44) 44 Results (1) Sports (1) Colour Shoe Height Collectio",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -374,7 +374,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -385,7 +385,7 @@
           "returns": "172eae9db4a633e6",
           "shipping": "172eae9db4a633e6"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -394,7 +394,7 @@
       }
     },
     "the-iconic": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": "2026-11-05T09:05:28+00:00",
       "ok": false,
       "pages_ok": 0,
@@ -409,7 +409,7 @@
           "error": "disallowed by robots.txt"
         }
       ],
-      "consecutive_failures": 94,
+      "consecutive_failures": 95,
       "discovered": [
         "https://www.theiconic.com.au/black-friday/"
       ],
@@ -433,7 +433,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.theiconic.com.au/returns-policy/",
@@ -462,8 +462,8 @@
       }
     },
     "abercrombie": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 2,
@@ -495,18 +495,18 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "7517c0a67709d26e",
-          "shipping": "7517c0a67709d26e"
+          "returns": "db78e18962129c62",
+          "shipping": "c86df1c3b90f13b1"
         },
         "baseline_fingerprints": {
           "returns": "da39a3ee5e6b4b0d",
           "shipping": "da39a3ee5e6b4b0d"
         },
-        "last_success": "2026-12-20T12:21:51+00:00",
+        "last_success": "2026-12-21T15:28:19+00:00",
         "free_shipping_threshold_hint": 99
       },
       "markdown": {
@@ -516,8 +516,8 @@
       }
     },
     "alphalete": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -581,22 +581,22 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "5a135c01338bb7c5",
-          "shipping": "5a135c01338bb7c5"
+          "returns": "c455f4ebaaf40e3f",
+          "shipping": "c455f4ebaaf40e3f"
         },
         "baseline_fingerprints": {
           "returns": "489b20c19ec4db5d",
           "shipping": "489b20c19ec4db5d"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 915,
         "discounted": 173,
         "share": 0.189,
@@ -605,7 +605,7 @@
       }
     },
     "asics": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -616,11 +616,11 @@
           "error": "HTTP 403 (likely bot protection)"
         }
       ],
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.asics.com/au/en-au/returns",
@@ -640,7 +640,7 @@
       }
     },
     "asos": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -651,11 +651,11 @@
           "error": "TimeoutError: The read operation timed out"
         }
       ],
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.asos.com/au/customer-care/returns-refunds/",
@@ -675,8 +675,8 @@
       }
     },
     "hallensteins": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -722,18 +722,18 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "50000c2791b5249e",
-          "shipping": "50000c2791b5249e"
+          "returns": "1f4587f8b1deb88f",
+          "shipping": "1f4587f8b1deb88f"
         },
         "baseline_fingerprints": {
           "returns": "352ae3f00c729f67",
           "shipping": "352ae3f00c729f67"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -742,8 +742,8 @@
       }
     },
     "maniere-de-voir": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 4,
@@ -790,7 +790,7 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 400,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -801,12 +801,12 @@
           "returns": "08ae1373a54e9c89",
           "shipping": "08ae1373a54e9c89"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
-        "products": 1456,
+        "checked_at": "2026-12-21T15:28:19+00:00",
+        "products": 1454,
         "discounted": 0,
         "share": 0.0,
         "max_pct": 0,
@@ -814,8 +814,8 @@
       }
     },
     "myprotein": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -881,18 +881,18 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 150,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "bd733d9b1aa9db10",
-          "shipping": "d6fad0e765720363"
+          "returns": "fbacfbef9a824fa1",
+          "shipping": "702cdf73e4ee661d"
         },
         "baseline_fingerprints": {
           "returns": "4584e27db9e3da1e",
           "shipping": "50bf04068568a744"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -901,7 +901,7 @@
       }
     },
     "new-balance": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -912,11 +912,11 @@
           "error": "disallowed by robots.txt"
         }
       ],
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.newbalance.com.au/returns",
@@ -936,8 +936,8 @@
       }
     },
     "ryderwear": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -986,7 +986,7 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 120,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -997,21 +997,21 @@
           "returns": "c580c20e89eb2da3",
           "shipping": "c580c20e89eb2da3"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
-        "discounted": 897,
-        "share": 0.449,
+        "discounted": 891,
+        "share": 0.446,
         "max_pct": 80,
         "capped": true
       }
     },
     "salomon": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 4,
       "pages_tried": 4,
@@ -1095,7 +1095,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -1106,11 +1106,11 @@
           "returns": "3898219f57ec95d1",
           "shipping": "d66e7ff101aa0ac5"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 1731,
         "discounted": 594,
         "share": 0.343,
@@ -1119,7 +1119,7 @@
       }
     },
     "uniqlo": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -1130,11 +1130,11 @@
           "error": "TimeoutError: The read operation timed out"
         }
       ],
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://faq-au.uniqlo.com/",
@@ -1154,8 +1154,8 @@
       }
     },
     "youngla": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -1220,7 +1220,7 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 100,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -1231,11 +1231,11 @@
           "returns": "8db57e7f48a44e33",
           "shipping": "8d0b41cc0d7ee041"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 451,
         "discounted": 5,
         "share": 0.011,
@@ -1244,7 +1244,7 @@
       }
     },
     "zara": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -1255,11 +1255,11 @@
           "error": "disallowed by robots.txt"
         }
       ],
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.zara.com/au/en/help-center/ReturnsAndRefunds",
@@ -1279,7 +1279,7 @@
       }
     },
     "cos": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -1290,11 +1290,11 @@
           "error": "HTTP 403 (likely bot protection)"
         }
       ],
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.cos.com/en-au/customer-service/shipping",
@@ -1316,8 +1316,8 @@
       }
     },
     "cotton-on": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 5,
       "pages_tried": 5,
@@ -1419,18 +1419,18 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 30,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "b4badd349e80bee6",
-          "shipping": "b73d98c6c5bbaa9e"
+          "returns": "163859e11e4a663b",
+          "shipping": "4eaedcac6189fb2e"
         },
         "baseline_fingerprints": {
           "returns": "36bedc67e6f3b3c6",
           "shipping": "0fc3b479ab3a6731"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -1439,8 +1439,8 @@
       }
     },
     "echt": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -1464,7 +1464,7 @@
           "free_shipping_threshold_hint": null,
           "status": "NOT_ANNOUNCED",
           "confidence": "low",
-          "url": "https://us.echt.com.au/?shpxid=4d0361e1-1279-43fd-8868-f76a9e209eb6",
+          "url": "https://us.echt.com.au/?shpxid=bf6ba853-7ec0-4e0c-b337-ea082f16a18f",
           "title": "Shop ECHT Gym Wear Online | Gym Clothes & Accessories\n – Echt ApparelAmerican ExpressApple PayGoogle PayMastercardPayPal"
         },
         "https://echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items": {
@@ -1481,7 +1481,7 @@
           "free_shipping_threshold_hint": null,
           "status": "LIVE",
           "confidence": "medium",
-          "url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=a1e5620e-3edc-497d-9c45-0a2a5bf237e8",
+          "url": "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items?shpxid=c483c31f-74b3-4c77-b4ad-5e69f811fe09",
           "title": "Black Friday 2026 - Up to 70% Off Selected Items\n – Echt ApparelAmerican ExpressApple PayGoogle PayMastercardPayPalShop "
         },
         "https://us.echt.com.au/collections/boxing-day-early-access": {
@@ -1504,22 +1504,22 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 99,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
           "returns": "d78a06c27d420e7c",
-          "shipping": "ed5244df2e77eda5"
+          "shipping": "3e2c55b1fcb8ff93"
         },
         "baseline_fingerprints": {
           "returns": "86c409bcfec01d1f",
           "shipping": "c6e3217042dca6af"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 658,
         "discounted": 338,
         "share": 0.514,
@@ -1528,7 +1528,7 @@
       }
     },
     "hm": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -1539,11 +1539,11 @@
           "error": "disallowed by robots.txt"
         }
       ],
-      "consecutive_failures": 95,
+      "consecutive_failures": 96,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www2.hm.com/en_au/customer-service/returns.html",
@@ -1563,8 +1563,8 @@
       }
     },
     "muscle-nation": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 5,
       "pages_tried": 5,
@@ -1592,7 +1592,7 @@
           "free_shipping_threshold_hint": null,
           "status": "NOT_ANNOUNCED",
           "confidence": "low",
-          "url": "https://musclenation.us/?shpxid=6e678de7-ff52-45d1-b9e5-c6af51b26040",
+          "url": "https://musclenation.us/?shpxid=032cdd5f-ba38-4c93-bedc-3445561f961e",
           "title": "Gym Clothes & Supplements - Shop Online | Muscle Nation\nAmerican ExpressApple PayBizumGoogle PayMastercardMB WAYPayPalSa"
         },
         "https://musclenation.org/pages/black-friday-browse": {
@@ -1609,7 +1609,7 @@
           "free_shipping_threshold_hint": null,
           "status": "NOT_ANNOUNCED",
           "confidence": "low",
-          "url": "https://musclenation.us/pages/black-friday-browse?shpxid=fca5e228-b203-4c19-ae3e-2d981f273f0e",
+          "url": "https://musclenation.us/pages/black-friday-browse?shpxid=5f86d9ab-6e91-4aaa-8549-4ed9552b962d",
           "title": "Black Friday Browse\n – Muscle NationAmerican ExpressApple PayBizumGoogle PayMastercardMB WAYPayPalSatispayShop PayUnion "
         },
         "https://musclenation.us/pages/black-friday-browse": {
@@ -1639,7 +1639,7 @@
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": "(NZD) United Kingdom (GBP) United States (USD) Search Added to your cart! Continue shopping View Cart Home / Black Friday | All Black Friday | All x Styles in Black Friday | All Aura Afterglow Bralette - Indigo Blue $46 Aura Peachy",
+          "evidence": "(NZD) United Kingdom (GBP) United States (USD) Search Added to your cart! Continue shopping View Cart Home / Black Friday | All Black Friday | All x Styles in Black Friday | All Aura Afterglow Bralette - Indigo Blue $47 Aura Peachy",
           "free_shipping_threshold_hint": null,
           "status": "NEEDS_CHECKING",
           "confidence": "low",
@@ -1665,7 +1665,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -1676,12 +1676,12 @@
           "returns": "0c336820c37ed85c",
           "shipping": "7ba8d21c26fb66f4"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
-        "products": 1898,
+        "checked_at": "2026-12-21T15:28:19+00:00",
+        "products": 1899,
         "discounted": 437,
         "share": 0.23,
         "max_pct": 88,
@@ -1689,8 +1689,8 @@
       }
     },
     "oner-active": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -1737,22 +1737,22 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 150,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "0328e2c69fdd3144",
-          "shipping": "d21e4e5ec7e5b3f0"
+          "returns": "e5694990a9071680",
+          "shipping": "d948bb7fe302e305"
         },
         "baseline_fingerprints": {
           "returns": "a116618799cdbceb",
           "shipping": "be1038dae6d90e0a"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
         "discounted": 906,
         "share": 0.453,
@@ -1761,8 +1761,8 @@
       }
     },
     "puma": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -1826,7 +1826,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://au.puma.com/au/en/help/shipping",
@@ -1835,7 +1835,7 @@
         ],
         "ok": false,
         "fingerprints": {
-          "returns": "314c179fac80824f"
+          "returns": "0798b1e98958b9c2"
         },
         "baseline_fingerprints": {
           "returns": "500ecbf966535d5e"
@@ -1848,8 +1848,8 @@
       }
     },
     "reebok": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -1895,7 +1895,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.reebok.com.au/pages/returns",
@@ -1910,7 +1910,7 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 1498,
         "discounted": 1178,
         "share": 0.786,
@@ -1919,8 +1919,8 @@
       }
     },
     "under-armour": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -1968,7 +1968,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.underarmour.com.au/en-au/returns",
@@ -1988,12 +1988,21 @@
       }
     },
     "evdnce": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
-      "pages_ok": 4,
+      "pages_ok": 2,
       "pages_tried": 4,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://evdnce.com/",
+          "error": "HTTP 500"
+        },
+        {
+          "url": "https://evdnce.com/collections/black-friday-2026-preview",
+          "error": "HTTP 500"
+        }
+      ],
       "consecutive_failures": 0,
       "discovered": [
         "https://evdnce.com/collections/black-friday-2026-preview",
@@ -2002,40 +2011,6 @@
         "https://evdnce.com/collections/womens-new-for-black-friday"
       ],
       "signals_by_url": {
-        "https://evdnce.com/": {
-          "bf_mentioned": false,
-          "discount_text": null,
-          "discount_max_pct": null,
-          "discount_kind": null,
-          "sitewide_hint": false,
-          "code": null,
-          "future_language": false,
-          "early_access": false,
-          "dates_seen": [],
-          "evidence": null,
-          "free_shipping_threshold_hint": 250,
-          "status": "NOT_ANNOUNCED",
-          "confidence": "low",
-          "url": "https://evdnce.com/",
-          "title": "EVDNCE | Premium Activewear Designed To Inspire"
-        },
-        "https://evdnce.com/collections/black-friday-2026-preview": {
-          "bf_mentioned": true,
-          "discount_text": "Up to 50% off",
-          "discount_max_pct": 50,
-          "discount_kind": "up_to",
-          "sitewide_hint": false,
-          "code": null,
-          "future_language": false,
-          "early_access": false,
-          "dates_seen": [],
-          "evidence": "w Arrivals New Arrivals Up to 50% off. New colourways, new styles and the return of your favourites. Live now Black Friday Up to 50% off 00 Days 00 Hrs 00 Min 00 Sec Shop the sale New styles just dropped Up to 50% off Free gift + sh",
-          "free_shipping_threshold_hint": 250,
-          "status": "LIVE",
-          "confidence": "medium",
-          "url": "https://evdnce.com/collections/black-friday",
-          "title": "New Arrivals\n\n    – EVDNCE"
-        },
         "https://evdnce.com/collections/black-friday": {
           "bf_mentioned": true,
           "discount_text": "Up to 50% off",
@@ -2072,7 +2047,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "free_shipping_threshold_hint": 250,
@@ -2084,11 +2059,11 @@
           "returns": "b7d6e0b0d16559da",
           "shipping": "b7d6e0b0d16559da"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 481,
         "discounted": 17,
         "share": 0.035,
@@ -2097,8 +2072,8 @@
       }
     },
     "aybl": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 3,
@@ -2151,22 +2126,22 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "ba57d958956b32aa",
-          "shipping": "41dc45307ad77804"
+          "returns": "fc5a9de765b080ce",
+          "shipping": "06078a959f7ea7cb"
         },
         "baseline_fingerprints": {
           "returns": "cb135e9f45ef5dcc",
           "shipping": "25cd1151c4d86a9d"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
         "discounted": 0,
         "share": 0.0,
@@ -2175,8 +2150,8 @@
       }
     },
     "glue-store": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -2203,22 +2178,22 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": false
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 1086,
-        "discounted": 291,
-        "share": 0.268,
-        "max_pct": 67,
+        "discounted": 290,
+        "share": 0.267,
+        "max_pct": 68,
         "capped": false
       }
     },
     "hoka": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -2229,11 +2204,11 @@
           "error": "HTTP 403 (likely bot protection)"
         }
       ],
-      "consecutive_failures": 93,
+      "consecutive_failures": 94,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://help.au.hoka.com/hc/en-us/articles/4899736773657-WHAT-IS-YOUR-CHANGE-OF-MIND-RETURNS-POLICY",
@@ -2249,8 +2224,8 @@
       }
     },
     "jd-sports": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 2,
@@ -2284,7 +2259,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.jd-sports.com.au/pages/terms-and-conditions",
@@ -2300,8 +2275,8 @@
       }
     },
     "on-running": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -2345,7 +2320,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -2356,7 +2331,7 @@
           "returns": "da39a3ee5e6b4b0d",
           "shipping": "da39a3ee5e6b4b0d"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -2365,8 +2340,8 @@
       }
     },
     "platypus": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -2410,7 +2385,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://help.platypusshoes.com.au/hc/en-us/articles/360045681613-WHAT-IS-YOUR-CHANGE-OF-MIND-RETURNS-POLICY",
@@ -2426,8 +2401,8 @@
       }
     },
     "rebel": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -2490,7 +2465,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "free_shipping_threshold_hint": 150,
@@ -2502,7 +2477,7 @@
           "returns": "14703a5d3611824c",
           "shipping": "aef39c9787f7f7eb"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -2511,32 +2486,33 @@
       }
     },
     "represent": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
       "errors": [],
       "consecutive_failures": 0,
       "discovered": [
-        "https://row.representclo.com/pages/black-friday-faqs"
+        "https://row.representclo.com/collections/black-friday-sale",
+        "https://row.representclo.com/collections/vault"
       ],
       "signals_by_url": {
         "https://au.representclo.com/": {
-          "bf_mentioned": false,
-          "discount_text": "10% off",
-          "discount_max_pct": 10,
-          "discount_kind": "flat",
+          "bf_mentioned": true,
+          "discount_text": "Up to 70% off",
+          "discount_max_pct": 70,
+          "discount_kind": "up_to",
           "sitewide_hint": false,
           "code": null,
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
-          "evidence": null,
+          "evidence": "a return Stockists United Kingdom IL / ₪ / English The Vault Sale Close Shop All Vault Sale Shop The Sale The Black Friday Vault is Open. Sign up now for news on Sales of Up to 70% off across Menswear, Womenswear and 247 Clothing Al",
           "free_shipping_threshold_hint": null,
-          "status": "NOT_ANNOUNCED",
-          "confidence": "low",
-          "url": "https://row.representclo.com/?shpxid=3e2c4ee2-0a08-45d1-b9ea-85a473521bf1",
+          "status": "LIVE",
+          "confidence": "medium",
+          "url": "https://row.representclo.com/?shpxid=3b38e2b3-78ab-4373-a35b-ad7f9ac1ccde",
           "title": "Luxury British Streetwear | Official Global Store®\n        | REPRESENT"
         },
         "https://row.representclo.com/pages/black-friday-faqs": {
@@ -2549,7 +2525,7 @@
           "future_language": false,
           "early_access": true,
           "dates_seen": [],
-          "evidence": "Skip to content Represent 247 Black Friday FAQs | Sign Up & Receive Early Access | REPRESENT Retail The Vault Prestige IL / ILS 0 items Account 0 New Ar",
+          "evidence": "Skip to content Represent 247 Black Friday FAQs | Sign Up & Receive Early Access | REPRESENT Retail The Vault Prestige IL / ILS 0 items Account 0 The Va",
           "free_shipping_threshold_hint": null,
           "status": "UPCOMING",
           "confidence": "low",
@@ -2558,7 +2534,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://row.representclo.com/pages/shipping-returns-product-page",
@@ -2582,17 +2558,17 @@
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
-        "products": 1372,
-        "discounted": 0,
-        "share": 0.0,
-        "max_pct": 0,
+        "checked_at": "2026-12-21T15:28:19+00:00",
+        "products": 1968,
+        "discounted": 1533,
+        "share": 0.779,
+        "max_pct": 90,
         "capped": false
       }
     },
     "stax": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -2619,20 +2595,20 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "6b7f9355d6e582d0"
+          "returns": "bd23451ce75a92c6"
         },
         "baseline_fingerprints": {
           "returns": "268fa8b3b32b9014"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 80,
         "discounted": 17,
         "share": 0.212,
@@ -2641,8 +2617,8 @@
       }
     },
     "stussy": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -2669,32 +2645,32 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "3229fa92e2cf068f",
-          "shipping": "3229fa92e2cf068f"
+          "returns": "e7d5213204a67fcf",
+          "shipping": "e7d5213204a67fcf"
         },
         "baseline_fingerprints": {
           "returns": "b8f61ecb8cf81aa3",
           "shipping": "b8f61ecb8cf81aa3"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 655,
-        "discounted": 0,
-        "share": 0.0,
-        "max_pct": 0,
+        "discounted": 10,
+        "share": 0.015,
+        "max_pct": 30,
         "capped": false
       }
     },
     "universal-store": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -2721,7 +2697,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -2732,21 +2708,21 @@
           "returns": "8678224d71b7696b",
           "shipping": "48c3853e57d67cd2"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
-        "discounted": 482,
-        "share": 0.241,
+        "discounted": 474,
+        "share": 0.237,
         "max_pct": 98,
         "capped": true
       }
     },
     "2xu": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 5,
@@ -2807,23 +2783,23 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "free_shipping_threshold_hint": 80,
         "fingerprints": {
-          "returns": "f5b36e77f5ac1855",
-          "shipping": "0a33987a280fd0e9"
+          "returns": "d69fce5dc55aee14",
+          "shipping": "e9555a4abdf68574"
         },
         "baseline_fingerprints": {
           "returns": "60016f5ad5c1599a",
           "shipping": "fe3562dfebc1d297"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 963,
         "discounted": 255,
         "share": 0.265,
@@ -2832,8 +2808,8 @@
       }
     },
     "bo-tee": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -2896,33 +2872,33 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "0a8872701e6e22ef",
-          "shipping": "f69e28707a64c75a"
+          "returns": "611c605ec8077b21",
+          "shipping": "de09c86d810b2386"
         },
         "baseline_fingerprints": {
           "returns": "9662a879f736836e",
           "shipping": "b5679ee541268c32"
         },
-        "last_success": "2026-12-20T12:21:51+00:00",
+        "last_success": "2026-12-21T15:28:19+00:00",
         "free_shipping_threshold_hint": 160
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 249,
-        "discounted": 13,
-        "share": 0.052,
-        "max_pct": 60,
+        "discounted": 10,
+        "share": 0.04,
+        "max_pct": 55,
         "capped": false
       }
     },
     "country-road": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -2949,7 +2925,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "free_shipping_threshold_hint": 100,
@@ -2961,21 +2937,21 @@
           "returns": "444cc89aec6fc709",
           "shipping": "761267c85dc88ebd"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
-        "discounted": 582,
-        "share": 0.291,
+        "discounted": 560,
+        "share": 0.28,
         "max_pct": 90,
         "capped": true
       }
     },
     "foot-locker": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 2,
@@ -3007,7 +2983,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://help.footlocker.com.au/hc/en-gb/articles/34438200648219-Returns-Exchanges",
@@ -3030,8 +3006,8 @@
       }
     },
     "general-pants": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -3058,32 +3034,32 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "e2b29172a375cf05",
-          "shipping": "aa3ef226a354abe1"
+          "returns": "f43392c734c13899",
+          "shipping": "64b8bc45fd2594ba"
         },
         "baseline_fingerprints": {
           "returns": "c51d132fbed584d8",
           "shipping": "a94214dc5607720c"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
-        "discounted": 1817,
-        "share": 0.908,
-        "max_pct": 96,
+        "discounted": 1922,
+        "share": 0.961,
+        "max_pct": 98,
         "capped": true
       }
     },
     "levis": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -3129,7 +3105,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -3140,11 +3116,11 @@
           "returns": "09dcc8df94e67d8a",
           "shipping": "f5d4c122de46178c"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 1227,
         "discounted": 0,
         "share": 0.0,
@@ -3153,8 +3129,8 @@
       }
     },
     "lorna-jane": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 4,
       "pages_tried": 4,
@@ -3235,23 +3211,23 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "free_shipping_threshold_hint": 160,
         "fingerprints": {
-          "returns": "6a1425506234ce5e",
-          "shipping": "bba1c1ce6a7b24e5"
+          "returns": "04338bc08828532b",
+          "shipping": "5b5cfd24795011bb"
         },
         "baseline_fingerprints": {
           "returns": "121d1abcd2119180",
           "shipping": "5f4e5ab216a7c6f7"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
         "discounted": 1583,
         "share": 0.791,
@@ -3260,8 +3236,8 @@
       }
     },
     "nimble": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -3324,33 +3300,33 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "free_shipping_threshold_hint": 169,
         "fingerprints": {
           "returns": "f3ff34d7639cbd38",
-          "shipping": "0f110c94d2159d36"
+          "shipping": "07f81a2c19a236b2"
         },
         "baseline_fingerprints": {
           "returns": "1a1fbc1df3f5e08a",
           "shipping": "f3466b27efca6f63"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
-        "products": 481,
+        "checked_at": "2026-12-21T15:28:19+00:00",
+        "products": 484,
         "discounted": 296,
-        "share": 0.615,
+        "share": 0.612,
         "max_pct": 65,
         "capped": false
       }
     },
     "pe-nation": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 5,
       "pages_tried": 5,
@@ -3458,22 +3434,22 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "7120ed1aa3685480",
-          "shipping": "455427f9ed96b87e"
+          "returns": "17ac06c8cf64e90b",
+          "shipping": "bda1a656274448c9"
         },
         "baseline_fingerprints": {
           "returns": "0dee2aa72b9a0547",
           "shipping": "13a010d4b75d7540"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 1989,
         "discounted": 1785,
         "share": 0.897,
@@ -3482,7 +3458,7 @@
       }
     },
     "the-north-face": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -3497,11 +3473,11 @@
           "error": "HTTP 429 (likely bot protection)"
         }
       ],
-      "consecutive_failures": 93,
+      "consecutive_failures": 94,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": false
       },
@@ -3512,8 +3488,8 @@
       }
     },
     "vuori": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -3540,7 +3516,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": false
       },
@@ -3551,8 +3527,8 @@
       }
     },
     "amazon": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -3564,8 +3540,8 @@
       "signals_by_url": {
         "https://www.amazon.com.au/": {
           "bf_mentioned": false,
-          "discount_text": "25% off",
-          "discount_max_pct": 25,
+          "discount_text": "36% off",
+          "discount_max_pct": 36,
           "discount_kind": "flat",
           "sitewide_hint": false,
           "code": null,
@@ -3615,7 +3591,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.amazon.com.au/gp/help/customer/display.html?nodeId=GZXW7X6AKTHNUP6H",
@@ -3624,7 +3600,7 @@
         ],
         "ok": false,
         "fingerprints": {
-          "returns": "ee26a97ad39085fa"
+          "returns": "3615876450c9ef03"
         },
         "baseline_fingerprints": {
           "returns": "596e06c2bcf8244a"
@@ -3637,8 +3613,8 @@
       }
     },
     "elite-eleven": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -3684,23 +3660,23 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "dcbd0eeaaa025abb",
+          "returns": "0ccb3ac0c6768cc4",
           "shipping": "dcbd0eeaaa025abb"
         },
         "baseline_fingerprints": {
           "returns": "e49eaf98f13492b3",
           "shipping": null
         },
-        "last_success": "2026-12-20T12:21:51+00:00",
+        "last_success": "2026-12-21T15:28:19+00:00",
         "free_shipping_threshold_hint": 100
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
         "discounted": 0,
         "share": 0.0,
@@ -3709,8 +3685,8 @@
       }
     },
     "harvey-norman": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -3754,7 +3730,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -3763,7 +3739,7 @@
         "baseline_fingerprints": {
           "returns": "da39a3ee5e6b4b0d"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -3772,8 +3748,8 @@
       }
     },
     "jb-hifi": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -3817,7 +3793,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -3828,21 +3804,21 @@
           "returns": "da39a3ee5e6b4b0d",
           "shipping": "da39a3ee5e6b4b0d"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 2000,
-        "discounted": 23,
-        "share": 0.011,
-        "max_pct": 67,
+        "discounted": 35,
+        "share": 0.018,
+        "max_pct": 57,
         "capped": true
       }
     },
     "samsung": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -3888,7 +3864,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -3899,7 +3875,7 @@
           "returns": "f4c0acef14798a27",
           "shipping": "0055f882a404e75e"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -3908,8 +3884,8 @@
       }
     },
     "adanola": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -3937,7 +3913,7 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 135,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -3948,11 +3924,11 @@
           "returns": "e7faf0892227f791",
           "shipping": "5c1af983271a963e"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 1096,
         "discounted": 2,
         "share": 0.002,
@@ -3961,8 +3937,8 @@
       }
     },
     "alo-yoga": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -3990,7 +3966,7 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 75,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4000,21 +3976,21 @@
         "baseline_fingerprints": {
           "shipping": "90de74cea392337a"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": true,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "products": 726,
-        "discounted": 96,
-        "share": 0.132,
-        "max_pct": 41,
+        "discounted": 93,
+        "share": 0.128,
+        "max_pct": 56,
         "capped": false
       }
     },
     "apple": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -4081,7 +4057,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4092,7 +4068,7 @@
           "returns": "b76e27b5bdda81ac",
           "shipping": "428cd89d1d889bfa"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4101,8 +4077,8 @@
       }
     },
     "dell": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 2,
@@ -4134,23 +4110,18 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
-        "errors": [
-          {
-            "url": "https://www.dell.com/en-au/shop/lp/return-policy",
-            "error": "HTTP 403 (likely bot protection)"
-          }
-        ],
-        "ok": false,
+        "checked_at": "2026-12-21T15:28:19+00:00",
+        "errors": [],
+        "ok": true,
         "fingerprints": {
-          "returns": "fba50f6951bd7058",
+          "returns": "8a60def10838b32e",
           "shipping": "635a24d38cc7fa02"
         },
         "baseline_fingerprints": {
           "returns": "8f4f6b58ec116cd5",
           "shipping": "65b6ef1fdb0d1f89"
         },
-        "last_success": "2026-12-16T21:06:15+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4159,8 +4130,8 @@
       }
     },
     "dyson": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -4206,7 +4177,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4217,7 +4188,7 @@
           "returns": "d7727fb63ed8cffc",
           "shipping": "d7727fb63ed8cffc"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4226,8 +4197,8 @@
       }
     },
     "hp": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 4,
       "pages_tried": 4,
@@ -4242,11 +4213,11 @@
       "signals_by_url": {
         "https://www.hp.com/au-en/shop/": {
           "bf_mentioned": false,
-          "discount_text": "Up to 35% off",
-          "discount_max_pct": 35,
+          "discount_text": "Up to 45% Off",
+          "discount_max_pct": 45,
           "discount_kind": "up_to",
           "sitewide_hint": false,
-          "code": null,
+          "code": "BYODBD",
           "future_language": false,
           "early_access": false,
           "dates_seen": [],
@@ -4311,7 +4282,7 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 50,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4322,7 +4293,7 @@
           "returns": "f8103301c0cf3a8d",
           "shipping": "f8103301c0cf3a8d"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4331,7 +4302,7 @@
       }
     },
     "hype-dc": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -4342,11 +4313,11 @@
           "error": "disallowed by robots.txt"
         }
       ],
-      "consecutive_failures": 91,
+      "consecutive_failures": 92,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.hypedc.com/au/articles/faq/returns-faq",
@@ -4366,8 +4337,8 @@
       }
     },
     "lenovo": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -4430,7 +4401,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4441,7 +4412,7 @@
           "returns": "f87df41aae7f3116",
           "shipping": "f87df41aae7f3116"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4450,8 +4421,8 @@
       }
     },
     "myer": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -4461,8 +4432,8 @@
       "signals_by_url": {
         "https://www.myer.com.au/": {
           "bf_mentioned": false,
-          "discount_text": "UP TO 40% OFF",
-          "discount_max_pct": 40,
+          "discount_text": "UP TO 30% OFF",
+          "discount_max_pct": 30,
           "discount_kind": "up_to",
           "sitewide_hint": false,
           "code": null,
@@ -4496,7 +4467,7 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 99,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4507,7 +4478,7 @@
           "returns": "845ab76225fcdf8e",
           "shipping": "41859393dd9c2138"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4516,8 +4487,8 @@
       }
     },
     "the-good-guys": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 5,
       "pages_tried": 5,
@@ -4618,7 +4589,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4627,7 +4598,7 @@
         "baseline_fingerprints": {
           "returns": "e4fa6c9dad94a3f5"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4636,8 +4607,8 @@
       }
     },
     "asus": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -4683,7 +4654,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://au.store.asus.com/rog/shopping-faqs",
@@ -4703,7 +4674,7 @@
       }
     },
     "bing-lee": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -4718,11 +4689,11 @@
           "error": "disallowed by robots.txt"
         }
       ],
-      "consecutive_failures": 91,
+      "consecutive_failures": 92,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.binglee.com.au/articles/help/returns-refunds-warranties-and-repairs/returns-policy",
@@ -4742,22 +4713,13 @@
       }
     },
     "bonds": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-20T21:38:45+00:00",
-      "ok": false,
-      "pages_ok": 0,
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
+      "ok": true,
+      "pages_ok": 2,
       "pages_tried": 2,
-      "errors": [
-        {
-          "url": "https://www.bonds.com.au/",
-          "error": "disallowed by robots.txt"
-        },
-        {
-          "url": "https://www.bonds.com.au/stories/warehouse-clearance-top-50/cyber-monday.html",
-          "error": "disallowed by robots.txt"
-        }
-      ],
-      "consecutive_failures": 1,
+      "errors": [],
+      "consecutive_failures": 0,
       "discovered": [
         "https://www.bonds.com.au/stories/warehouse-clearance-top-50/cyber-monday.html"
       ],
@@ -4799,7 +4761,7 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 59,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4810,7 +4772,7 @@
           "returns": "a2a033332ddf626a",
           "shipping": "f53e3ba43f214c60"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4819,7 +4781,7 @@
       }
     },
     "converse": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": null,
       "ok": false,
       "pages_ok": 0,
@@ -4834,11 +4796,11 @@
           "error": "disallowed by robots.txt"
         }
       ],
-      "consecutive_failures": 91,
+      "consecutive_failures": 92,
       "discovered": [],
       "signals_by_url": {},
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://www.converse.com.au/help/returns-policy",
@@ -4858,8 +4820,8 @@
       }
     },
     "david-jones": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -4886,7 +4848,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4897,7 +4859,7 @@
           "returns": "da39a3ee5e6b4b0d",
           "shipping": "da39a3ee5e6b4b0d"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4906,8 +4868,8 @@
       }
     },
     "garmin": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 3,
@@ -4962,7 +4924,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -4971,7 +4933,7 @@
         "baseline_fingerprints": {
           "returns": "6afa763c50d9eb55"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -4980,8 +4942,8 @@
       }
     },
     "logitech": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 2,
       "pages_tried": 2,
@@ -5025,7 +4987,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": false
       },
@@ -5036,8 +4998,8 @@
       }
     },
     "officeworks": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 3,
       "pages_tried": 3,
@@ -5100,18 +5062,18 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
-          "returns": "893e22e524e71727",
-          "shipping": "b808eacf4f497e8e"
+          "returns": "5053e1ad0217942e",
+          "shipping": "4cb42a97a7c6b5fe"
         },
         "baseline_fingerprints": {
           "returns": "0feeb58b380262ba",
           "shipping": "53555da2e4039da6"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -5120,13 +5082,22 @@
       }
     },
     "sony": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
       "last_success": "2026-12-21T05:44:12+00:00",
-      "ok": true,
-      "pages_ok": 2,
+      "ok": false,
+      "pages_ok": 0,
       "pages_tried": 2,
-      "errors": [],
-      "consecutive_failures": 0,
+      "errors": [
+        {
+          "url": "https://store.sony.com.au/",
+          "error": "disallowed by robots.txt"
+        },
+        {
+          "url": "https://store.sony.com.au/blackfriday",
+          "error": "disallowed by robots.txt"
+        }
+      ],
+      "consecutive_failures": 1,
       "discovered": [
         "https://store.sony.com.au/blackfriday"
       ],
@@ -5168,7 +5139,7 @@
       },
       "policy": {
         "free_shipping_threshold_hint": 200,
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [
           {
             "url": "https://store.sony.com.au/30day-faq.html",
@@ -5197,8 +5168,8 @@
       }
     },
     "vans": {
-      "last_attempt": "2026-12-21T05:44:12+00:00",
-      "last_success": "2026-12-21T05:44:12+00:00",
+      "last_attempt": "2026-12-21T15:28:19+00:00",
+      "last_success": "2026-12-21T15:28:19+00:00",
       "ok": true,
       "pages_ok": 1,
       "pages_tried": 1,
@@ -5225,7 +5196,7 @@
         }
       },
       "policy": {
-        "checked_at": "2026-12-20T12:21:51+00:00",
+        "checked_at": "2026-12-21T15:28:19+00:00",
         "errors": [],
         "ok": true,
         "fingerprints": {
@@ -5234,7 +5205,7 @@
         "baseline_fingerprints": {
           "returns": "da39a3ee5e6b4b0d"
         },
-        "last_success": "2026-12-20T12:21:51+00:00"
+        "last_success": "2026-12-21T15:28:19+00:00"
       },
       "markdown": {
         "ok": false,
@@ -5245,31 +5216,31 @@
   },
   "http_cache": {
     "https://www.culturekings.com.au/": {
-      "etag": "W/\"sfr:computation:v2:50fce114746a025b6e6c37bd432f4401a594a0b744a2b863972ad93b72ffdf9a:4c234517223ab83132104cd020386ff3\"",
+      "etag": "W/\"sfr:computation:v2:703ebf9092a36f1e6266ef144bd728ef7a4af9c180c7cc1053de85c5b0558f7b:0a81d0062337c5fbfdfd36cc72e1566f\"",
       "last_modified": null
     },
     "https://www.culturekings.com.au/pages/shipping-returns": {
-      "etag": "W/\"sfr:computation:v2:898442c7e6c1a54a379128270d879acedce5cf0a7e5b3d0062207903e071d006:e9574dca7120f34ae438376250633b99\"",
+      "etag": "W/\"sfr:computation:v2:4833596b8f39c8d5f7905d7ac9887ff87ad216fc403fdf0fe15b689b51b19cce:268ab03e209d27da5f38b290c0a8a4e0\"",
       "last_modified": null
     },
     "https://au.gymshark.com/": {
-      "etag": "W/\"106rapbgcwn14t59\"",
+      "etag": "W/\"jlmr7zumduwut4\"",
       "last_modified": null
     },
     "https://au.gymshark.com/pages/black-friday": {
-      "etag": "W/\"14e1e9ovqxjsdps\"",
+      "etag": "W/\"12358rp0slypk9z\"",
       "last_modified": null
     },
     "https://support.gymshark.com/en-US/article/returns-policy": {
-      "etag": "W/\"67ed7ff5924f2fd19457f789dfbb8825\"",
+      "etag": "W/\"c1ad45b5fcaecef6210f993c2fdd1dc8\"",
       "last_modified": null
     },
     "https://support.gymshark.com/en-US/article/delivery-information": {
-      "etag": "W/\"9c500a30b73dce190c6c72712e48c79f\"",
+      "etag": "W/\"960704370998b9f6da7a13f600f145d0\"",
       "last_modified": null
     },
     "https://www.lskd.co/": {
-      "etag": "W/\"sfr:computation:v2:8e93ff3552c173a2f054423307dbd3fd1430b801e27af5b9af74a65763b08f37:0828af23b03b25bad7e81814effd9ccc:6a799e849fc6603d1f4754e78898dba9\"",
+      "etag": "W/\"sfr:computation:v2:6376e2012e201dc4414646b0c422306746a4c9e1f957a8352cb3cb760c46efc6:79211eff2447dbaabb7ae98e1cec4090:6a799e849fc6603d1f4754e78898dba9\"",
       "last_modified": null
     },
     "https://lskd-au.gorgias.help/en-US/returns-policy-info-92275": {
@@ -5277,7 +5248,7 @@
       "last_modified": null
     },
     "https://www.nike.com/au/": {
-      "etag": "\"43ax3j1woh8kqr\"",
+      "etag": "\"z53f2luagy8kqr\"",
       "last_modified": null
     },
     "https://www.nike.com/au/help/a/returns-policy": {
@@ -5305,8 +5276,8 @@
       "last_modified": null
     },
     "https://www.abercrombie.com/shop/wd/black-friday": {
-      "etag": "\"1797831467:dtagent10351261123132658OYY7:dtagent10351261123132658OYY7\"",
-      "last_modified": "Mon, 21 Dec 2026 05:37:45 GMT"
+      "etag": "\"1797867014:dtagent10351261123132658OYY7:dtagent10351261123132658OYY7\"",
+      "last_modified": "Mon, 21 Dec 2026 15:30:12 GMT"
     },
     "https://www.abercrombie.com/shop/wd/help/online-return-exchange-policy": {
       "etag": null,
@@ -5333,11 +5304,11 @@
       "last_modified": null
     },
     "https://au.manieredevoir.com/": {
-      "etag": "W/\"sfr:computation:v2:67792e999401573bc84e0336ccaa711e2d01df6381b55a1c7009f6d2b88d9639:94f54634067bcb7eba2462db7337bf3e\"",
+      "etag": "W/\"sfr:computation:v2:78b72caf61fe1864c460aeac076650c7222eb1729998e32148103d99298acf73:85ccd8f0bc212403674304cd0e3ef3d8\"",
       "last_modified": null
     },
     "https://au.manieredevoir.com/pages/delivery-returns": {
-      "etag": "W/\"sfr:computation:v2:41debd2161984473bde172ef5b8d1f751024f0085d6e7dc72d8053cb5b9f46df:696312056633a4115f93f92096fd8b7a\"",
+      "etag": "W/\"sfr:computation:v2:e7550779da3a179c965719f37b7d6a387295d76e15688b5e649e91a3984b6797:f7439fafb992a58f0cdc0d5d1bb6c10e\"",
       "last_modified": null
     },
     "https://au.myprotein.com/": {
@@ -5357,31 +5328,31 @@
       "last_modified": null
     },
     "https://au.ryderwear.com/": {
-      "etag": "W/\"sfr:computation:v2:f4b426feab56f97be92899962315d6b5de9aa873acdf3332e255f802afc862e5:bfaa37a6976755934f5fa918c4b6ede1\"",
+      "etag": "W/\"sfr:computation:v2:a776d06c95fa73237b5776dc1e5a13484181f1a94bfd3aed6ca62215508d582e:7a063c4e5c67ae8d254060cd79b0ac48\"",
       "last_modified": null
     },
     "https://au.ryderwear.com/pages/black-friday": {
-      "etag": "W/\"sfr:computation:v2:a9d6020c3859e1b0a39f02a6f9f7dda61b62222a3c290b36450172c27a4fe274:608121f02ae85cbaf25fcdab0c66bce4\"",
+      "etag": "W/\"sfr:computation:v2:baf14c1b0ac8ee843143c1893e078c526135242ea5623e77441958f763e700e6:26629b6a045b72649a04762645aa2c61\"",
       "last_modified": null
     },
     "https://www.ryderwear.com/pages/returns": {
-      "etag": "W/\"sfr:computation:v2:580fbccc539f979d3b0ac78cfb99bf3444ef5826eb055f95f190f7a108ab6814:8a7eeeeb35d4b61f9cab1f3960c1ef6b\"",
+      "etag": "W/\"sfr:computation:v2:259751cb26497815e94cc289075d3d6c61ad45d7eb4f70cd1a7c9cc86ee1dd94:755ef66a889a8314e72cbc7dc0d904dc\"",
       "last_modified": null
     },
     "https://salomon.com.au/": {
-      "etag": "W/\"sfr:computation:v2:5eda6272705b990cd5de3c80cd3f0468e9e28e65ac32d9b2e70cc725de645fdc:2bca9e10c25312262e563f3956ef1b73\"",
+      "etag": "W/\"sfr:computation:v2:86948abe94ea53871aaff4a7fe9239456a0b9762f4774ca5a2781833f886bcb1:c460f9fcc8cd95388d6575476a82bf9c\"",
       "last_modified": null
     },
     "https://salomon.com.au/collections/womens-black-friday": {
-      "etag": "W/\"sfr:computation:v2:07ca3ffecf8040d6e73a67ba402c68525f5d41bd8d1d69858a2f70e4d2e4db3e:5a045872db8ba325c6e42b75f29f7f92\"",
+      "etag": "W/\"sfr:computation:v2:98dc0e23dde4b08a8f0151f018a6e44e86509bbbd65c8dca2cbad1df85ffd40a:10479c8e3d965a2b9ab470194792fd71\"",
       "last_modified": null
     },
     "https://salomon.com.au/pages/returns-2": {
-      "etag": "W/\"sfr:computation:v2:54995a314b39ad6be906cc597a7b57b5844dfc659100a109f2a2a0bd3d6519de:0054cb2f3378d696f4915487e3a43aa8\"",
+      "etag": "W/\"sfr:computation:v2:618aaaf5d793077ee36f922f4d77d6c1c3b390218636ae2ab45bdad6efd11748:dc0799f97b38be7fdd627d85870f5168\"",
       "last_modified": null
     },
     "https://salomon.com.au/pages/shipping": {
-      "etag": "W/\"sfr:computation:v2:1fc7d81560a5e228449d7dd7df60ed66cdee99468f7e1bcfbb62f15648945bbe:1c188b76c2f5ff2b5f5ef5820df2c3de\"",
+      "etag": "W/\"sfr:computation:v2:e46ca8f5d8b8865b6298f1d22c983eb4872c5c61560fdefff52833d3d94bfeb6:546defd37ff12eaea092fa25024f182d\"",
       "last_modified": null
     },
     "https://au.youngla.com/": {
@@ -5393,7 +5364,7 @@
       "last_modified": null
     },
     "https://www.cos.com/en-au/customer-service/returns": {
-      "etag": "\"5sb5syjka5c4wv\"",
+      "etag": "\"150wtthuttscbav\"",
       "last_modified": null
     },
     "https://cottonon.com/AU/": {
@@ -5413,11 +5384,11 @@
       "last_modified": null
     },
     "https://echt.com.au/": {
-      "etag": "W/\"sfr:computation:v2:60561325045a7ba74dfbfdb5e3e052a1d43e572a607b59be8d5ea97ffbbf25d9:225609af070964de27f3246bce335b39\"",
+      "etag": "W/\"sfr:computation:v2:84453d33e48bc8a75d02df36f871a1710e8d3948edb07c1bba82e42b5023939c:0a3ee56d5ac85d030f2b01793421d3ab\"",
       "last_modified": null
     },
     "https://echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items": {
-      "etag": "W/\"sfr:computation:v2:7cbc5d139573991ace8880906813cd8a9a27b754bdf8547a102f77cfc1df634f:ecb2869f2c87941faee5047f00bbe940\"",
+      "etag": "W/\"sfr:computation:v2:bf4710058fff8701adedb92f085cb262a213386831475a9ee59fef92329fad0d:f984968db74ebadef313edbe4edfe4f1\"",
       "last_modified": null
     },
     "https://echt.gorgias.help/en-US/how-do-i-return--exchange-an-item-430440": {
@@ -5425,47 +5396,47 @@
       "last_modified": null
     },
     "https://echt.com.au/pages/shipping-info": {
-      "etag": "W/\"sfr:computation:v2:756ff66b9d153f00c5836364ae6e2310ad830edc987eaeee4144995522c99ce2:fbabe8b99da70cdd62ba404736c7f4ef\"",
+      "etag": "W/\"sfr:computation:v2:7990c7514f70f3e6a9d8471346ee02730770f8d499c3e03bb1188cf9e2385451:3285340ba0e7bea16810e274a59aa0c2\"",
       "last_modified": null
     },
     "https://musclenation.org/": {
-      "etag": "W/\"sfr:computation:v2:2d143293eb7b85562d41a1e46a6d6dede44159848cc444e4ed5212384669c993:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:62918c8c9b0f507880dcddb21636040d77a6bb8e4b47fc13d2f9c64aa156afc5:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://musclenation.org/pages/black-friday-browse": {
-      "etag": "W/\"sfr:computation:v2:068009a35879c63a47b79ce3ac588f563da86709c04006c9d04f0cda33f81ded:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:f003e3cd1ccd50aeead2cd8c96dbb427501585ceb72a652297895761c659bd9d:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://musclenation.org/pages/returns-policy": {
-      "etag": "W/\"sfr:computation:v2:8ae9d655e03a657a64ca7a7dfdeaa780de7f1422e19ce516af46481d15985ea0:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:ca85f3de68607645e8113c4d5f3bf46050fbbd16f892fb6a96b883e6f53bd9f9:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://musclenation.org/policies/shipping-policy": {
-      "etag": "W/\"sfr:computation:v2:c5a8aed8a3a015abf9da8a3f279da17491f96bc550cb951d3bbd7c12724c4edf:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:f4d22f7f0293101512dd21bfad129817a80c95942fbbf75a8c477c9f81761bfc:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://au.oneractive.com/": {
-      "etag": "W/\"sfr:computation:v2:e7ba3080bb2e83d6bacf79eab7c7dca08d9a78a61936978d32ccbeb740eab716:70fea955ae73b5e8005928adf32259e4\"",
+      "etag": "W/\"sfr:computation:v2:a2e420edffb2e6cd16de81dc9e753fab068dbc05e6d00f551ab9a93bc887d366:b406a48a975635026bc69846cf244a9d\"",
       "last_modified": null
     },
     "https://au.oneractive.com/pages/help-center/returns": {
-      "etag": "W/\"sfr:computation:v2:38b78f67d53eb684437e0d8c35b33eecdfacc387a010d43dfa3189783f36f9f1:0ce3f3dc283d3b35311e7f775e262645\"",
+      "etag": "W/\"sfr:computation:v2:49da08eb7503e7154e4e44f834db47fd951b684e92afec93a9612d51fbce622e:9dbd5667e4b801397076d32f935f331b\"",
       "last_modified": null
     },
     "https://au.oneractive.com/pages/shipping-policy": {
-      "etag": "W/\"sfr:computation:v2:3003839dfe9dd599f4a83e3a389234276f3eb1ba4ff99c89d31d592223cd840c:1ccd75d4111bb067c985016bd3934d49\"",
+      "etag": "W/\"sfr:computation:v2:299099686c8f9e0dfddf13e36544e86bf6832e7ccf979f10e4f7a726bf15b8ee:6165ac4f1589fa0614444e940d0f01ae\"",
       "last_modified": null
     },
     "https://au.puma.com/au/en": {
-      "etag": "\"35xjarti41iidn\"",
+      "etag": "\"2zb9qwf8fhij1q\"",
       "last_modified": null
     },
     "https://au.puma.com/au/en/help/returns": {
-      "etag": "\"nh7cvl6av4g49y\"",
+      "etag": "\"14z2md158nrg4q9\"",
       "last_modified": null
     },
     "https://www.reebok.com.au/": {
-      "etag": "W/\"sfr:computation:v2:eff7ea00c89e7ca0f9ad04344ea23a446b00f66b06277844830d9d3f7b29cea9:a36f5ebc53f040f49344c94a26e1031f\"",
+      "etag": "W/\"sfr:computation:v2:7d8b7787559628272c94e802e5fbf3a546ee2a75e3a4487857e338d979de6ffe:f0ee0e23cb9172784f2f36414d526c71\"",
       "last_modified": null
     },
     "https://www.underarmour.com.au/": {
@@ -5493,7 +5464,7 @@
       "last_modified": null
     },
     "https://au.oneractive.com/collections/shop": {
-      "etag": "W/\"sfr:computation:v2:81554e472da2d9d04633b5af75f680eea6d0f8c0fbf98c951565064f5bf13e1c:105cae0ae2fec3a2f09056e824b18006\"",
+      "etag": "W/\"sfr:computation:v2:bee253079002c5937ae834cf21a9fc06b6e9f3f3924a5350f74f0a99acd436e0:bae94fffac92ddf6ea5f70750781fa50\"",
       "last_modified": null
     },
     "https://evdnce.com/": {
@@ -5501,20 +5472,20 @@
       "last_modified": null
     },
     "https://www.aybl.com/": {
-      "etag": "W/\"sfr:computation:v2:1e3cf108cadea3a0cb554a45a1c4174bc16b30577e647d227cc85e7db7392795:cd194a4494e84bf040d81601fc2adc1e\"",
+      "etag": "W/\"sfr:computation:v2:7d101eeb8062e09121f0117ec445f3f647c194d86ffed11f4112dd282199b1d3:ac6edab09dbd0d99260dfdb028f74f41\"",
       "last_modified": null
     },
     "https://www.gluestore.com.au/": {
-      "etag": "W/\"sfr:computation:v2:5aa7362e1846eb2420009307fa49a7b7da7122c1580c65bc23161cb585b03ef9:efa027d9ed6f926a24553c895c31cf25\"",
+      "etag": "W/\"sfr:computation:v2:c3d0ed0e9802ed9602cec65cc17b3973c77193b59430ce145e8c89652023132b:02a99a388f701cca8a51056241840fbb\"",
       "last_modified": null
     },
     "https://www.jd-sports.com.au/": {
-      "etag": "W/\"sfr:computation:v2:f09325d7ae868e1e2b1cd5138488a179aa5d87e513f9cb6f74e2bf979db92818:b85dfbf450f5fc4bda94e99b6d685508\"",
+      "etag": "W/\"sfr:computation:v2:7be9840ea35026bcb693e5b6fa9f045819b9b0f2d9daba0df89157030ac96fe7:3213107289a435b714d3625fed072f39\"",
       "last_modified": null
     },
     "https://www.on.com/en-au/": {
       "etag": null,
-      "last_modified": "Mon, 21 Dec 2026 05:47:18 GMT"
+      "last_modified": "Mon, 21 Dec 2026 15:37:35 GMT"
     },
     "https://www.platypusshoes.com.au/": {
       "etag": null,
@@ -5529,27 +5500,27 @@
       "last_modified": null
     },
     "https://stax.com.au/": {
-      "etag": "W/\"sfr:computation:v2:cfa9babf5cc583cebadd0282c9b11ed582503acc7436cee13a7e37b99fce296c:87831dd52a29f5bc2850d57b2d9c75ba\"",
+      "etag": "W/\"sfr:computation:v2:94189aeffaec4a9bb8f710159965d7a7a7146bfc5fac5b5a0016819565874bf3:0b8e50cb1b8942ddee0e6868d54b97f9\"",
       "last_modified": null
     },
     "https://stussy.com.au/": {
-      "etag": "W/\"sfr:computation:v2:1c15bebe34cc87ec59cc316e3eedfbd2bb80a6d2ad1a1e22f13ce72fdc9001cb:f4ebb77756f1027858d527ded158e755\"",
+      "etag": "W/\"sfr:computation:v2:6e07971b843eb2868a3907e49d9ed7709f523fcd31f84f4e91791b663b573765:6d0fd8b6c0c3b6277f8946a4c5260200\"",
       "last_modified": null
     },
     "https://www.universalstore.com/": {
-      "etag": "W/\"sfr:computation:v2:abec880f87b8ee36a0e36df4b39d935fc2a9896a06e81444c9555df3e65a07d8:dc9bd1035f51b4cb0d18368375cfd6ea\"",
+      "etag": "W/\"sfr:computation:v2:12ffbbf73290d3880d6d3593b4eec21ef5b96a0b870d3f5d566bcfeda02213fd:83ea1771dd48da5a0e6a1e91f0b0d432\"",
       "last_modified": null
     },
     "https://2xu.com/": {
-      "etag": "W/\"sfr:computation:v2:2c9220d87d8995fe28a94fd90cf9cb17cdd079d6314e37cd19c6809d3f1d9ab8:19248076210dea3e9013fa7214c53b8c\"",
+      "etag": "W/\"sfr:computation:v2:054eaa3d1f8a8289934b700f2383ac58e11fb7b36458d06ed85f448183dae098:0245e06348edfdc5826337688d8332b9\"",
       "last_modified": null
     },
     "https://boandtee.com/": {
-      "etag": "W/\"sfr:computation:v2:5f541883cf55f85e3714f8b2aaabce927c1a037bb1f7e0a7170b6d45036b94e2:fe36bedb59e278f1aeaba22f461b20db\"",
+      "etag": "W/\"sfr:computation:v2:b8eea96a83fed8995beccfcf941dd6914c325e150cd8387a94d4877fc937deb8:2889b378fd2771ba3b04444c994ac39d\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/": {
-      "etag": "W/\"sfr:computation:v2:799f7adfc927456ae98f8ea405ca517321759263f2da43cf1cbf6afffb27d162:ed80fabe7b152b7edbd1069e42a011ff:523ae92f51ab4c6ab538d33c99a3c12e\"",
+      "etag": "W/\"sfr:computation:v2:61290f8b4871540548b8d9e9cc38c2a88b0d0309df227443c9706759734ed92f:4b3d1e9b5e54edd6a928c92dba712543:523ae92f51ab4c6ab538d33c99a3c12e\"",
       "last_modified": null
     },
     "https://us.echt.com.au/collections/black-friday-2026-up-to-70-off-selected-items": {
@@ -5565,31 +5536,31 @@
       "last_modified": null
     },
     "https://www.footlocker.com.au/": {
-      "etag": "W/\"bfdc2-FeUcPGi1qN8PPm2YSwQPjuNFcRg\"",
+      "etag": "W/\"bfe68-tAivng4U4BvzeWBV0a5gwpBVjKI\"",
       "last_modified": null
     },
     "https://www.generalpants.com/": {
-      "etag": "W/\"sfr:computation:v2:22dab88a0a7250f1f96a835b30d145044f865a9a2978ff45c1a793d9f8749577:e6cbeaf772775a8fcca1775623c571c8\"",
+      "etag": "W/\"sfr:computation:v2:8dc626b8bd0de89f784f366fb5d81314d60f2920314f5c379c6de024b52a6f68:427350ec6f59b3309aa0ca328694e7ea\"",
       "last_modified": null
     },
     "https://levis.com.au/": {
-      "etag": "W/\"sfr:computation:v2:666012fd35072015fec2493406bd5c9268a1845e8e5d806c7c994671476c817b:b02529c23da1f93e814bd99593641073\"",
+      "etag": "W/\"sfr:computation:v2:4c536e876185d985d04002f58b015d120920b018a4af1a564b50e8e846ab00b0:17d43d9c2641a57d7a38826177e5db89\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/": {
-      "etag": "W/\"sfr:computation:v2:68eb8bf5a7322ab3c71ec1162acd6048fb0e23f84ff67430c8bb9c169f275391:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:80fc2306ef558e544bd18ff89455f55ea32f92c7823614a3a0b918f7b12642bf:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://musclenation.us/pages/black-friday-browse": {
-      "etag": "W/\"sfr:computation:v2:149f49dd6da594f0e2a96085bc3d303d75bd500738f7cdf84d2a040877c15c37:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:f003e3cd1ccd50aeead2cd8c96dbb427501585ceb72a652297895761c659bd9d:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://nimbleactivewear.com/": {
-      "etag": "W/\"sfr:computation:v2:b0c1db950152724c5ae77c1e45c61406a2ab995e1e49ee761965b3d3bb6f08c1:3ba7ed0d64ae7c0a4228aa9158412652\"",
+      "etag": "W/\"sfr:computation:v2:5e3a6db526d79b0b97db4a5b316a07e100d63f91b2a666e4b0cc8c47cddcf01b:60d0474bdec6023137fe9ddcc5b7e9fa\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/": {
-      "etag": "W/\"sfr:computation:v2:67fc3404c7214fb1b63b37e75a95d636e5d209389ecc6788a33b030e6e02485b:f6ef6cd10033a76b79db364efbc3f8da\"",
+      "etag": "W/\"sfr:computation:v2:f335d02f0d50f3bab2fd44801d54c9fa3b0b9b952b54dbdd14b9353b3e1eed20:dc0c211e723ba075910d093096f7e03c\"",
       "last_modified": null
     },
     "https://vuoriclothing.com/": {
@@ -5597,7 +5568,7 @@
       "last_modified": null
     },
     "https://www.aybl.com/pages/black-friday-2026": {
-      "etag": "W/\"sfr:computation:v2:128c4f5a80dfe31f3e80b9b89c672202e8bd60a2816700b79fdc4396915aa5af:8606956b26efbe0b96fd2dd765999336\"",
+      "etag": "W/\"sfr:computation:v2:e2c2e732b3adcc0f1677443e70e9bb5f8dbf55ac20e036ce0400030cee8ef8de:4329a394d83833b5afc9704fba45af40\"",
       "last_modified": null
     },
     "https://www.aybl.com/pages/early-access": {
@@ -5606,7 +5577,7 @@
     },
     "https://www.on.com/en-au/collection/black-friday": {
       "etag": null,
-      "last_modified": "Mon, 21 Dec 2026 05:47:20 GMT"
+      "last_modified": "Mon, 21 Dec 2026 15:38:33 GMT"
     },
     "https://www.platypusshoes.com.au/post/the-platypus-guide-to-black-friday-and-cyber-monday.html": {
       "etag": null,
@@ -5621,11 +5592,11 @@
       "last_modified": null
     },
     "https://au.representclo.com/": {
-      "etag": "W/\"sfr:computation:v2:e54833b1a79ea106d6d5eec6b19e703257a9ffec3e8444cbe76ea21285cfe041:919fdcf2937398b49285557a3ecbffa3\"",
+      "etag": "W/\"sfr:computation:v2:bfdef4fbb6c37f6bcf9fa2564135f8626b07ce9f4fa43551ad94e06fa0bc58ae:84619664d714c1ec6400794147e49c01\"",
       "last_modified": null
     },
     "https://row.representclo.com/pages/black-friday-faqs": {
-      "etag": "W/\"sfr:computation:v2:6fb3cce02e9ca981ba2dca5e5d7b9e4d7ac8174faa3409428e16c415aad14496:62a56b5c81bc8860c4ea910fa6208758\"",
+      "etag": "W/\"sfr:computation:v2:467e22706677726264039f6903a8cac082ed6f89ef2eb20f03faf504cde9c03a:2aea56d32f82c2a2f3e755c8efcc3d4c\"",
       "last_modified": null
     },
     "https://2xu.com/pages/black-friday-early-access": {
@@ -5633,7 +5604,7 @@
       "last_modified": null
     },
     "https://boandtee.com/pages/30-off": {
-      "etag": "W/\"sfr:computation:v2:51fae7eac09a342f48977f45ddc57c3442d5b7d89f6a76be931680d89b9d5526:dc1d9dc621fb16a22556d04c989ac368\"",
+      "etag": "W/\"sfr:computation:v2:1ba3d97f15db697c703694613596c69243c56bc1b2651f7411bf9ff2641bc8f7:c0ce1815b4337b2c6157c2bc89d84dc8\"",
       "last_modified": null
     },
     "https://www.footlocker.com.au/en/blackfriday.html": {
@@ -5641,27 +5612,27 @@
       "last_modified": null
     },
     "https://www.lornajane.com.au/collections/black-friday-event": {
-      "etag": "W/\"sfr:computation:v2:7c2e58718d99d6aa89f5373e831d99564be623b91fbc1ac9aff415033b95a6c9:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:3e12af8f54bd8051436e87530a81138dff13bc08bfed1b9fb657ce645d7f1dd3:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/collections/black-friday": {
-      "etag": "W/\"sfr:computation:v2:c5e7e880a8b8d8b72644edb45791b467e2e7887daf753711d4b09d1f50ba1224:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:eb0f5c4216a411949e4661a56d55c40164c1b2ea3859a30f89471dda26fbdeb1:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://nimbleactivewear.com/pages/black-friday-sale": {
-      "etag": "W/\"sfr:computation:v2:38ee478c734a585211ae0811da39e46ac7852c3e6fd9461b8cc5d55cd53d7eb7:229c3775355c82aafa87a5b906e4b360\"",
+      "etag": "W/\"sfr:computation:v2:5831ee47a721b4a8fa62e87c7cc68b5ce5f908b452cc6d049c1903398fbb7724:72a755cb2a6bab6950c3fa511732c90b\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/pages/black-friday-faqs": {
-      "etag": "W/\"sfr:computation:v2:f80c06f800b289407dd8666267c7490dcca5085dc20df0d248828a40d5c46eeb:b3c1bf0e51d6a86c9d5abdcc0bfca002\"",
+      "etag": "W/\"sfr:computation:v2:375c1cbe34fa5551f24d21c0aaca215ab17d7f204fa7eef2e720698eec9c87d9:b7d89253ee85dc158c0b0669fd5c3488\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/collections/black-friday-sale": {
-      "etag": "W/\"sfr:computation:v2:74f370968a88b7815a87dda1b90cf9ffaae1c310c270ae65628f0b81e685f531:7b28fa8bb90c2a658a819fe430834b2f\"",
+      "etag": "W/\"sfr:computation:v2:9d71fbc13052dfbe8db8a43cf5b9d1537c19c3dd31618558f33ce40d9ab1ac2b:6e02343d8f8070aee5beb7fb89d807f4\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/en-us/collections/black-friday-sale": {
-      "etag": "W/\"sfr:computation:v2:74f370968a88b7815a87dda1b90cf9ffaae1c310c270ae65628f0b81e685f531:10e9620731867d25ffc87805765576eb\"",
+      "etag": "W/\"sfr:computation:v2:9d71fbc13052dfbe8db8a43cf5b9d1537c19c3dd31618558f33ce40d9ab1ac2b:7cb563163d07c55858ff7db687914816\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/en-us/pages/black-friday-sign-up": {
@@ -5669,7 +5640,7 @@
       "last_modified": null
     },
     "https://vuoriclothing.com.au/": {
-      "etag": "\"4db5m7hyyd61x\"",
+      "etag": "\"18b87dlmm7sd3tf\"",
       "last_modified": null
     },
     "https://www.amazon.com.au/": {
@@ -5685,83 +5656,83 @@
       "last_modified": null
     },
     "https://www.culturekings.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:91fe7ba2cef5773bbcfa21a7dfb8e0f3425067a276fdddd2ab239ac5dd54351a\"",
+      "etag": "W/\"sfr:computation:v2:33494a417114fea9fd5a895727e13d58897d7dc33212a36672d983e7affd70eb\"",
       "last_modified": null
     },
     "https://www.culturekings.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:0db81c3b6d5bd7c4e3770fa02893ba5726c0350d2cfc40eab157b9f15be3a991\"",
+      "etag": "W/\"sfr:computation:v2:7fb858c93b53abd191541a6583f23107689322b74f0b2c2be7ae94a0de878ea9\"",
       "last_modified": null
     },
     "https://www.culturekings.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:ca2198c929128cd12338982c7952f7c9c6e9d6708bca083ac0db693198b837ed\"",
+      "etag": "W/\"sfr:computation:v2:75e6e315dfcc3c9dcd0dbed4fa68bab6c5b4894ac6c7022a1d48ba20ee4fe189\"",
       "last_modified": null
     },
     "https://www.culturekings.com.au/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:70c3168c6ccf7e566ea7bdff71fcec2ee6ea2c68cd862778bb6296fe2ef045ae\"",
+      "etag": "W/\"sfr:computation:v2:f729feca59f1e515c960ec96b1cd4eaa0a2f8aad511f72c0f4c6dfcb4fda6187\"",
       "last_modified": null
     },
     "https://www.culturekings.com.au/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:98b384a65c231ec5c0c79fb5210f469df743a719485ec464bd846f2362f80a66\"",
+      "etag": "W/\"sfr:computation:v2:778bed727acdf75507b10cf9a63c30816ff336159cd9ad80a3e0447a62506644\"",
       "last_modified": null
     },
     "https://www.culturekings.com.au/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:15560e9bf32b430ec7576553668128729e9520f04331f35f07c52eb189c17990\"",
+      "etag": "W/\"sfr:computation:v2:0a3bc49eeef8bd39d35849fcc7aea8db3995372a27a8e098fbe1852700cd0873\"",
       "last_modified": null
     },
     "https://www.culturekings.com.au/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:200c840e5909cda0e7a5f65b176e5fcbcd5657c7332a7d33195b479e663c9928\"",
+      "etag": "W/\"sfr:computation:v2:9c46f8c71979dad3412b3418d3be6c0aea1c17c441645a4a0ba57f0b5c8385c0\"",
       "last_modified": null
     },
     "https://www.culturekings.com.au/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:bab01a7498421ccb05434a5bcab48b47e83a2eff4458b5e1bc71541f78fc97c2\"",
+      "etag": "W/\"sfr:computation:v2:57d632423b7a5715075ac48c1fb9cc67c90c6ea2adc7cd2c57d538f7cc363b44\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/": {
-      "etag": "W/\"sfr:computation:v2:8a2512830dfb0559f39bfd5945f4a82a267c3304cbefac71e9b9596e56af2c30:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:4e43010ebf5862c0487975522f86664981071b2a8f2c4f6918036b8c7a8bb03d:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/pages/faqs": {
-      "etag": "W/\"sfr:computation:v2:a9d3ebf9bf847596288215750ae7515dcb8f01fee3a65b54328e910b93fac60f:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:23aebddf8908254cd3f0f9ac16a75027683a223fbcca1f702d545b7a9bcb3de8:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:d4f9489ed569721584bd6f7a89461f9e3136b804efcb6b51ce5cd8413c7178af\"",
+      "etag": "W/\"sfr:computation:v2:cf29644296dbe94a1b861b3e57fd36e987681a664a51d7a718fd9fb1b0692010\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:4bf94523fd1b846ba4bdf5470a776711f1a7cbc9ec7e3f940c6050d2fe0bdd1e\"",
+      "etag": "W/\"sfr:computation:v2:ab1ec099c44c38ce56b8a12fdc4300c7129b3a48a9125c31fcf38fdd8530e066\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:3dfd06ab5684dc9168812831e8bbfd3e45c9d71b234db484397bac867cb88a22\"",
+      "etag": "W/\"sfr:computation:v2:3b6a8f3eea0b258b338a232325927de19d62ed9cb0dfabdd8def67a307982c1d\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:15ff7bbf1019292cd000a4bf60f77bd75590d14f0f34f16ba6e1e2942b287526\"",
+      "etag": "W/\"sfr:computation:v2:5f5d273c851530bfc7ece0e11cfaaf342c18429fe5b26b7d641052dbbc865076\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:f74ce513689f73944036ef7272fcdbd6754d4297bc4cf5747cb12ac29ca84766\"",
+      "etag": "W/\"sfr:computation:v2:94b5533456bbaa2b373bfd6e393c973efc3d3d8e3ea88b9391a9d38f38b3505d\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:c8a8f9980c5a29105177a593a15ef6954692bcc4df1862bb433386342d5da81b\"",
+      "etag": "W/\"sfr:computation:v2:08ace5c34592f433cb533d6ca818ce4d800a1d78952305ba3a141ba48eb1359a\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:a65e6a601f9d06f02d2171d88b15159ebbfbc04e41f3d62d07f40d6f5d2d11ae\"",
+      "etag": "W/\"sfr:computation:v2:ef319628f2b2a60e83b78ad2cc62e5e31d7beaeed65865fd6008cf6665e94203\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:377291de369436848f4b63bc748d762f76f797369eb1ebcc1bdd602e6aee8c2c\"",
+      "etag": "W/\"sfr:computation:v2:6f257a5b550bae8660a87394a7d41e467001c5fdbf9d6bb6c55745aa201a0dea\"",
       "last_modified": null
     },
     "https://evdnce.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:5dd08a5da9db8b16d051b674de2a37c201be8394a6c5b0ae374282acf5d3b3aa\"",
+      "etag": "W/\"sfr:computation:v2:920dc3fad08056098e76721c8a70abfa33303ab17657f52fe86733099e4d2561\"",
       "last_modified": null
     },
     "https://evdnce.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:7af305521f43611bfad3e2b4a28724c606c68312667ed0aecb6ade2778a26e6a\"",
+      "etag": "W/\"sfr:computation:v2:009583a01ee0e1dc99c6a912cffd0b3d243f97d67923ea2a69b5a656d2f7820a\"",
       "last_modified": null
     },
     "https://www.harveynorman.com.au/": {
@@ -5793,76 +5764,76 @@
       "last_modified": null
     },
     "https://www.jbhifi.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:606a349846b383a82d792c385212cb9ad21d592c30078ed01e0910990a7b7823\"",
+      "etag": "W/\"sfr:computation:v2:760804e035bb92dc5887cd2e6ebe86f32d68c98b6cf0e04252d64c124c583438\"",
       "last_modified": null
     },
     "https://www.jbhifi.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:aad961c14a56eab52ab6bb59385fdf9660694d932a93619f070bee8da1cd044c\"",
+      "etag": "W/\"sfr:computation:v2:8b6a75fcf1aef68d9b3f8db9ee7337e11cc83d0534187d65e0381d67362043d1\"",
       "last_modified": null
     },
     "https://www.jbhifi.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:0a407e5bcd120a5849f4e67ad1c34e5a3a642b1064c9ddc383ef235c6802042b\"",
+      "etag": "W/\"sfr:computation:v2:c8d2cb5a167c95546c6eae37aec6315c6feec79434aacbf166a89703f4926001\"",
       "last_modified": null
     },
     "https://www.jbhifi.com.au/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:2e6039fca194a2323939867726fad407500a766a1e626c571a02e271837875fa\"",
+      "etag": "W/\"sfr:computation:v2:5cf293d3543a162beb490cd3a20c96b3eb120743afcd35b39f5b427e549fc108\"",
       "last_modified": null
     },
     "https://www.jbhifi.com.au/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:de1422de434391c816810c1c09b9d22c7cdb2107b5a5cdac4f60126f22ecf357\"",
+      "etag": "W/\"sfr:computation:v2:4582683bdb3c9905cb0c8c5329f2d118cd2815a0718816692504d8723fd6f70a\"",
       "last_modified": null
     },
     "https://www.jbhifi.com.au/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:d6b21518a10376fe76daf92b19554e09b3becfeddc4314d9dc3a531795851f6a\"",
+      "etag": "W/\"sfr:computation:v2:4a094c4b477b69c3f9c97b9ac2722fef76ec918a85a349353886b254cfb7aa39\"",
       "last_modified": null
     },
     "https://www.jbhifi.com.au/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:c9ab733f8c95b4ce8dbc723445f787a69f39b9a7b58bb4c7499fdb113067df63\"",
+      "etag": "W/\"sfr:computation:v2:b99085fe7c9453417c2f748f2aeacba5912686885874660cebc6adf764496970\"",
       "last_modified": null
     },
     "https://www.jbhifi.com.au/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:90a7859a70535739e5f0ed1c303d69a80d7a24cc67ced52e950c14db56a1bb7d\"",
+      "etag": "W/\"sfr:computation:v2:6f7af20b4fd27704bcad0fd0de1be4efdba544686d10a0e75992ccf4e5a6b9ea\"",
       "last_modified": null
     },
     "https://www.lskd.co/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:2e1b1382c85eecb06f32f9a6930c00210ed13ff49adcb68dec802553c9843247\"",
+      "etag": "W/\"sfr:computation:v2:5ace27901dcf263e8f8dd6e836cad31169283050f0c44aa9b2b57f8e5fd44adf\"",
       "last_modified": null
     },
     "https://www.lskd.co/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:5035ab17d39ce9b292c670e55f2dab43e5756523e20e4d65ec3daa6cb4e86c02\"",
+      "etag": "W/\"sfr:computation:v2:6aeeeae99d1c0354c5417c1ca50addbd4b1a15c9aa9dbd243aae52dd056a12eb\"",
       "last_modified": null
     },
     "https://www.lskd.co/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:5118a12ea8dda1a5fc75a766a6885a253e2f51117b862a52bbf25c600dda43e1\"",
+      "etag": "W/\"sfr:computation:v2:7f9eb928bdfae72de45a7c7e0c4d306b23d6bdef1019ff4a2842af3a95be7d15\"",
       "last_modified": null
     },
     "https://www.lskd.co/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:3945c11769250df59385de2db5c3bdcec68cf8ac5337729baa908540ec8435cf\"",
+      "etag": "W/\"sfr:computation:v2:db9e6edd51f0372fbb75dde3e0893979e7f664615b8370090bf55797a7081603\"",
       "last_modified": null
     },
     "https://www.lskd.co/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:d4c56c52a7999486c2873aa33606592df4855d76428ae361615505294d90dbe0\"",
+      "etag": "W/\"sfr:computation:v2:34825fb51099e1655663e271787d140a7de85331446a2f276377b0f0542b4562\"",
       "last_modified": null
     },
     "https://www.lskd.co/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:429d304d05e6dea716a637e92d0f880d754ff5487c4d52c198eb95cd94408cca\"",
+      "etag": "W/\"sfr:computation:v2:6cf1a436eb6742b095d7510b4bb8b5485c3732bdfcf477dd5efc55b1305680d8\"",
       "last_modified": null
     },
     "https://www.lskd.co/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:e29120ac68e560b594f6aeff650048bf6afaba2f09253c8f789a6c12369f5b49\"",
+      "etag": "W/\"sfr:computation:v2:0df60474eeb9fa55b84b43b9fd6c1c62dabe4a66d86d4b7b37168f135228f94b\"",
       "last_modified": null
     },
     "https://www.lskd.co/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:344f602406a253c00c721197f8064bc0de6a92b116a48e76209f9c5232474fb8\"",
+      "etag": "W/\"sfr:computation:v2:de62e117b2c01a18a42e948ec3e7068517cda63787f1922afebd19014dc9f2bd\"",
       "last_modified": null
     },
     "https://www.samsung.com/au/": {
-      "etag": null,
-      "last_modified": null
+      "etag": "W/\"70c0b-66324b9f658f0\"",
+      "last_modified": "Mon, 21 Dec 2026 13:20:50 GMT"
     },
     "https://www.samsung.com/au/offer/black-friday-sale/": {
-      "etag": null,
-      "last_modified": null
+      "etag": "W/\"b7e67-6631df6c47318\"",
+      "last_modified": "Mon, 21 Dec 2026 05:16:45 GMT"
     },
     "https://www.samsung.com/au/shop-faq/returns-and-cancellations/": {
       "etag": "W/\"6f7d8-662dfbf03cf98\"",
@@ -5873,51 +5844,51 @@
       "last_modified": "Fri, 18 Dec 2026 02:49:17 GMT"
     },
     "https://adanola.com/en-au": {
-      "etag": "W/\"sfr:computation:v2:19f91e2c0e95d278816fe9615901560da04d5108390f8d09c8d9947a302180b0:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:7660cd8b1abbcb4d3cf564a5870cb8c0a7f66eb028be36cdfe04fc79ef01d3af:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://adanola.com/en-au/pages/returns": {
-      "etag": "W/\"sfr:computation:v2:87fea2a142ea5097b7876b0cc9439ad578326d9da60f926d8a6e012c017cb694:ad397ebd37665cda402c14d73dcfdd57\"",
+      "etag": "W/\"sfr:computation:v2:280e8e62c7c9614a3f5e1b7158e87a6b901f62a0dc0618fcdae8d8a9b20d390d:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://adanola.com/pages/worldwide-shipping": {
-      "etag": "W/\"sfr:computation:v2:235d785617437eed5d4480334203af449c3ccf16e9039bfa66c37753e2fad51c:81c8ce070fa8640de4f8f1850d84b5a3\"",
+      "etag": "W/\"sfr:computation:v2:cead267b3184d6dda6dff34f0cfe6295192599c82b333977aac0671703d581d2:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://adanola.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:19abda45ae6e6e3f238fb974e5309a818ae62f423e085ba91a42403bece930c3\"",
+      "etag": "W/\"sfr:computation:v2:1e22b6a79714b188d864f22f4489db5476c7ccc31907c30a4028cf8aa8c7f14a\"",
       "last_modified": null
     },
     "https://www.aloyoga.com/en-au": {
-      "etag": "W/\"sfr:computation:v2:f22ff4f9fb1c5b9e701c05c77fbeead8f8f93d9a8607f37cfb72c708906e4ded:58de7922ef5c92d459529f87641297c9\"",
+      "etag": "W/\"sfr:computation:v2:986689d1bd55a178ad720d9345a7a98aad007b65bbb831781acc2b4aadb31e59:3afc7ffbed589e750aec6d134d4cf5d1\"",
       "last_modified": null
     },
     "https://www.aloyoga.com/pages/shipping-info": {
-      "etag": "W/\"sfr:computation:v2:3805f0cad973017bff5bb738266b30db1c3fdf37fb2ccdd465f44f33c14830fd:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:3ab479c491ecf3c805de6396ebeff619ca46efeaf7da900e6932cd4fb663e03f:26323cdb4105c0832f3d8c4675f7458b\"",
       "last_modified": null
     },
     "https://www.aloyoga.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:cd0dee728021d5c138cec80a5519a1efd2951cfdd14d08284ae889057e786cdb\"",
+      "etag": "W/\"sfr:computation:v2:17772ac0a0c9b0448d0a24a57bf166e4da4d5f6c2fe6e5310cfbd52aede113e5\"",
       "last_modified": null
     },
     "https://www.aloyoga.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:40a7e6d79299893f5523c57be7d686c0a56a17ee7317daeaa46ff790afa801da\"",
+      "etag": "W/\"sfr:computation:v2:02cda070e27e955dd9fb1f624a88c9341667251977785a4bc071662a12bb7f6a\"",
       "last_modified": null
     },
     "https://alphaleteathletics.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:07f500a4ef85fff63e0fe2300242b91a60bd0689dcab3eb1883e1f9211671d15\"",
+      "etag": "W/\"sfr:computation:v2:3afd4465b70062b73857f1343bf6bb0aa320fcaab73925fd4c738479baa4c42e\"",
       "last_modified": null
     },
     "https://alphaleteathletics.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:cc4f52beded6dda70a73c21a6cc3079994f7f0e263d5563193423ebdf41dcdbd\"",
+      "etag": "W/\"sfr:computation:v2:d13cc65cbd1b1ce9748de9badf77acc5978893823d4f0fb3c3b1a234f8d4aa68\"",
       "last_modified": null
     },
     "https://alphaleteathletics.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:24b47b565e8b623f5cb5ec61a23d7e87370ba1ad53ef86d3b0d01dade52f360a\"",
+      "etag": "W/\"sfr:computation:v2:c74b50315b7f7ca918b76004069f5ed9b1a449a9e3b47e8197dcf8183c6be835\"",
       "last_modified": null
     },
     "https://alphaleteathletics.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:db3fb695bd9e6e1fb346b388693fe6c5105ab937359d1b4415666487ad13a3f5\"",
+      "etag": "W/\"sfr:computation:v2:30e85ec88b510dba5c03f8bc09a1439057e22113fddc817110c809c6f01d0a1f\"",
       "last_modified": null
     },
     "https://alphaleteathletics.com/products.json?limit=250&page=5": {
@@ -5929,43 +5900,43 @@
       "last_modified": null
     },
     "https://www.apple.com/au/shop/help/returns_refund": {
-      "etag": "\"379683472eaafaa445238173a84b0763\"",
-      "last_modified": "Sun, 20 Dec 2026 12:26:29 GMT"
+      "etag": "\"0e33ee0fe1891808c931594ffa9cc845\"",
+      "last_modified": "Mon, 21 Dec 2026 15:32:44 GMT"
     },
     "https://www.apple.com/au/shop/help/shipping_delivery": {
-      "etag": "\"81d1163d8f13f69ca336575a270cbc1b\"",
-      "last_modified": "Sun, 20 Dec 2026 12:26:31 GMT"
+      "etag": "\"200ace01ec23e06881f134e2a7f79ef9\"",
+      "last_modified": "Mon, 21 Dec 2026 15:27:43 GMT"
     },
     "https://www.aybl.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:1884cc34baf096b55c1b0fda356218f88a7e7e5e8ff639a80c62e3d4772a58b5\"",
+      "etag": "W/\"sfr:computation:v2:d007cb1e4be08eb50619e59bec795711c9c8f84bc1cf4cf5afaaffefd11d50ff\"",
       "last_modified": null
     },
     "https://www.aybl.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:3a99db0bb599833173796a4d3b678128648243bbd6086e045f393a4242bd60d6\"",
+      "etag": "W/\"sfr:computation:v2:7fd959296e7bf2923f294876af68739898cb32d89f695aa94563384a67525549\"",
       "last_modified": null
     },
     "https://www.aybl.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:45209bf2694786c6e340403b496a89172813e14d892049cd113b39aa34bbadca\"",
+      "etag": "W/\"sfr:computation:v2:111e79c2677a658b587a284f2ae2ab7cdf962466c0eda7b3ae989eab1f69ea8f\"",
       "last_modified": null
     },
     "https://www.aybl.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:da23f23911c67c7334dc497067d6f9148af4a5d4195c428bb2ead860406aa822\"",
+      "etag": "W/\"sfr:computation:v2:2494e619e7f9a4399b993b2d7b10efabc5a9a466ed42de3829ee4f21faa545f2\"",
       "last_modified": null
     },
     "https://www.aybl.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:ca8d80e1c4db73469d4e96da761653de9b2525ba3a56fd5ee8058c33b87f0dfb\"",
+      "etag": "W/\"sfr:computation:v2:3a7b577b68cefdcf2d868f846e6617809afbb86ade3e06c34e785ba72e817cdb\"",
       "last_modified": null
     },
     "https://www.aybl.com/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:75a727838fe16db1e3963ae9978b670ee69ff9cf76d7c413ec380fd90abd46b2\"",
+      "etag": "W/\"sfr:computation:v2:84dc28d08471938ebee41f38fc70016d106412ace428e07709bd2c3a6eaf827e\"",
       "last_modified": null
     },
     "https://www.aybl.com/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:fcbec04704931946a3baca38c7f6a2448df2aacd7359bb5067ec2f67444cfa95\"",
+      "etag": "W/\"sfr:computation:v2:42b8b71b04fc6dd357254c44829d656c28678b9bf67398d67707fd4a8c922d9d\"",
       "last_modified": null
     },
     "https://www.aybl.com/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:4bd07c579b7f711d5383c53368cd4f079c8f042eb96deb2bb0fc8a6cf23870ce\"",
+      "etag": "W/\"sfr:computation:v2:78fed86c0e1ee7afb3a1e114e7a12d4246427724321e803fdb7dc8d0abaf55bc\"",
       "last_modified": null
     },
     "https://www.dell.com/en-au": {
@@ -6013,43 +5984,43 @@
       "last_modified": null
     },
     "https://au.manieredevoir.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:a3a34c237c86ea992268a6ade13796a5cef063d94b7d9bb03093567adca7e69a\"",
+      "etag": "W/\"sfr:computation:v2:c0b1de295792cdbbca844e42431836028fe70ae7b280b5ae2392e1972c720b1e\"",
       "last_modified": null
     },
     "https://au.manieredevoir.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:88daed25f3d15ba4e1dd49b831209e3f46696dc54daa55cc18f09cfb570b5f2a\"",
+      "etag": "W/\"sfr:computation:v2:6725dfeb4a504952b037d3b6f4e769e38b4de60cb10fcbb83fcb9e1c884edaef\"",
       "last_modified": null
     },
     "https://au.manieredevoir.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:e7f89605144c4b8e1c11f3a2dcab7beb7c2c0e1c01a2cd21ebb0986f3aecb390\"",
+      "etag": "W/\"sfr:computation:v2:9c545e7172b00ba8444ae7cf32064a56d27ec868838c13a2757d00e99cb04b49\"",
       "last_modified": null
     },
     "https://au.manieredevoir.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:8dbcd769635ef9499b1a552c20bd96fb6ef8707b8ae653be05e5dd2d7d36e6ab\"",
+      "etag": "W/\"sfr:computation:v2:ed0b350fe80f8908ce13ad3ac681bd81adea3b1b982fd3e163ae834842f440ca\"",
       "last_modified": null
     },
     "https://au.manieredevoir.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:3f1ccf1f24eab12d3a3dbeada80c790fa8b380f946922818982f4af92e9f0cd1\"",
+      "etag": "W/\"sfr:computation:v2:6441b3f61119a4272ec7cc0a366b7b1c021aac25993899dfcf82e1374e47e064\"",
       "last_modified": null
     },
     "https://au.manieredevoir.com/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:83deb77becfea60da61c63d486ea1b79c1048c1253de2e349dda1bd2bb5aabe6\"",
+      "etag": "W/\"sfr:computation:v2:58787f070186e7794d4fefd9a6089d0bc9139e6f7d4fa39d600435d39ed3375c\"",
       "last_modified": null
     },
     "https://www.myer.com.au/": {
-      "etag": "\"hzl3atxfb0wmsm\"",
+      "etag": "\"yfndgwhgtaxm5s\"",
       "last_modified": null
     },
     "https://www.myer.com.au/content/black-Friday": {
-      "etag": "\"155s2dlkq3ss1c5\"",
+      "etag": "\"1wicm2ukxls1t0\"",
       "last_modified": null
     },
     "https://www.myer.com.au/content/returns-policy": {
-      "etag": "\"sx3fhl3ho6n3av\"",
+      "etag": "\"hj6dz0rxj9n061\"",
       "last_modified": null
     },
     "https://www.myer.com.au/content/payment-and-delivery": {
-      "etag": "\"wcybyijakzn21r\"",
+      "etag": "\"xrdu1p61w3mywx\"",
       "last_modified": null
     },
     "https://www.on.com/products.json?limit=250&page=1": {
@@ -6057,95 +6028,95 @@
       "last_modified": "Fri, 18 Dec 2026 22:06:24 GMT"
     },
     "https://au.representclo.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:fe9e2fe690f4c346121f558c8497c401bac308582883faa06fff39c723ae4d04\"",
+      "etag": "W/\"sfr:computation:v2:2a0ab8d53d61b71c6d42847a93a9b78f09d015888bc740069d17af3c958682b0\"",
       "last_modified": null
     },
     "https://au.representclo.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:c78e0a78b31e749d3db3dd2cd602ac50ddffbc642515eef435dcea5a4fca8f34\"",
+      "etag": "W/\"sfr:computation:v2:7afa38b2697fb8190284ceec914c953a9a4ebab4b21f7a24f52821a133640820\"",
       "last_modified": null
     },
     "https://au.representclo.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:face52e7e8f58c4bfd81405d39f0fd48ecf850e7aa93cb348d610c8ea7911da0\"",
+      "etag": "W/\"sfr:computation:v2:154776b0a65bf05470931ea09fbf0498ebdbe6246d4baf8b15515218ba15103b\"",
       "last_modified": null
     },
     "https://au.representclo.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:372a6783a61272c56bdf5178ebcecb95c5ccdc558e8c2bef06adba1384185de2\"",
+      "etag": "W/\"sfr:computation:v2:5567fa680233cfa13994db4e6044b125dc7557756b84781f649fee7a653572f7\"",
       "last_modified": null
     },
     "https://au.representclo.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:7abe25739fb6d350830b9d5a499df15d284d3b95f56d5ef15187a3e6a277539c\"",
+      "etag": "W/\"sfr:computation:v2:06a6f2b02291eefc98d853fd2ec7599f0d692f2dc3d7d3f66ea599f7e519a69b\"",
       "last_modified": null
     },
     "https://au.ryderwear.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:802f501223f93b64a0caf760b3a187aee82fa66a29c70b07b1e635a7341fe39d\"",
+      "etag": "W/\"sfr:computation:v2:30de62fe3b9e5c1ac8b4364d5cfffc7433080055b0cd69832ecb065a82179615\"",
       "last_modified": null
     },
     "https://au.ryderwear.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:638d4b3983d0a1a6e8b984b3214a466a103cdff9ff0dc1bd33fe22877d3469fc\"",
+      "etag": "W/\"sfr:computation:v2:3243b90a82c2e14a2fd0d6ce96050844e12145abb08d239255ddb22ff7cbca4f\"",
       "last_modified": null
     },
     "https://au.ryderwear.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:93261339533d7392d41f361f06a9b138c7e4412b08d690ed79f4b55c926e8605\"",
+      "etag": "W/\"sfr:computation:v2:02390dab9b3c1b15db3a2cf97f22981085ecd55cfd961d24aa27404c05aff698\"",
       "last_modified": null
     },
     "https://au.ryderwear.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:687a4ecbe48c9b132d60c94c8966c1077b308ca3652daf119897c5f13fb674f2\"",
+      "etag": "W/\"sfr:computation:v2:0d63b8e1c0a1693fff18091d7c98b7a827adabf17b19bfbffcc8939d4cc5d0cf\"",
       "last_modified": null
     },
     "https://au.ryderwear.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:1f43d90ce16df7b8996939d43ce4e1fb03eeec225955d18929f803ce06ec63e0\"",
+      "etag": "W/\"sfr:computation:v2:27dca10925f95887111f5bb7e438b772c899aa0e98c9d0995c37c4f232009e0c\"",
       "last_modified": null
     },
     "https://au.ryderwear.com/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:07e96dd0b121726c7c3d4377b547eed390027c4e12c5b8cc5b5f5c44c0efbf87\"",
+      "etag": "W/\"sfr:computation:v2:33c1dc027b9035892d65cb13ad5a2a092472e8681a011c4afa845df5f9e7f2ef\"",
       "last_modified": null
     },
     "https://au.ryderwear.com/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:cbea5f998e06ab9c296ca345b7589773cecafcaf528c694250d1ac12212fa411\"",
+      "etag": "W/\"sfr:computation:v2:1e5eace38f1455285f92baeebfbd6cef01905018c92841544851081d75945213\"",
       "last_modified": null
     },
     "https://au.ryderwear.com/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:5d499abd2e23d3cd7ba95b95e852161064043eeef068ae2cd6594a8cffb24f83\"",
+      "etag": "W/\"sfr:computation:v2:ff0e33efe01b958e438e7ff1d8c9dd64d1181f446e66a2ceedb1d9dd578aa070\"",
       "last_modified": null
     },
     "https://salomon.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:93440846d7f935dfed3fe5dfb2fde51bbec9d7fc8b8eaf72952e6973f22e59be\"",
+      "etag": "W/\"sfr:computation:v2:86a3af72bc676c35c9ee1553c4b9f6e7d43664d12206201d0006ac4680d89e9f\"",
       "last_modified": null
     },
     "https://salomon.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:3ba14936673a6798ef8bd56abc5f3691a3716ced496d02de9a9bb98dfb0be74f\"",
+      "etag": "W/\"sfr:computation:v2:e467326ef2f8de7f439700d10740728df0416b4d147a6825c0781840cfd66c3e\"",
       "last_modified": null
     },
     "https://salomon.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:ee97b32159b139500b4b7064c7ce4ee55f6555874f8ad5f30d588c348a580fb6\"",
+      "etag": "W/\"sfr:computation:v2:0a1be134e6c7a3d2137ab358cd33a8e73882bf78c65b311b72ec3ad1341dd3de\"",
       "last_modified": null
     },
     "https://salomon.com.au/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:296afc9a2fb6386285aa32b5ff3d95855d37903de7fe49a7966d1cf3cd8abc51\"",
+      "etag": "W/\"sfr:computation:v2:d2df38c960540665f4eb6ae8e2b7fc9bc0a503c4e7188889abccfff7e4cd318f\"",
       "last_modified": null
     },
     "https://salomon.com.au/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:20d64af0bf1d68991874437b148c3348012137a1ce73cad0db432522fe7a14f8\"",
+      "etag": "W/\"sfr:computation:v2:8fc8baa870f23947191411e87ef9fb947fdad4992de8129c1b4d1d9ae0545f84\"",
       "last_modified": null
     },
     "https://salomon.com.au/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:1e5e1e85618a4b1b78779a6061e1b6356402067a64849567d865b24508f0a509\"",
+      "etag": "W/\"sfr:computation:v2:529c6d44f6a83453a84758a257a2d6ce5cf2d5e0e42f4fbbc6657d6d269ae895\"",
       "last_modified": null
     },
     "https://salomon.com.au/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:f4a6500051b725191c0754e879c02af7858ce74e36d78e7b84774ea2f5129a7b\"",
+      "etag": "W/\"sfr:computation:v2:a4ffed35a620e78792df7a4b0e692f1d7216b65c99cdff0519d8fcc95bdb9ff0\"",
       "last_modified": null
     },
     "https://stussy.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:f3be70533f7e0e3fde0d1b7b4e67bdb4f8fe09f0fbb3b2508a4d4e99a966b3f1\"",
+      "etag": "W/\"sfr:computation:v2:ac641a4617d0e41611edbb153a86800fa061f237f7f3efe2f5d3846cbc5c965f\"",
       "last_modified": null
     },
     "https://stussy.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:c874ca6122e07d8c4da3b1a08593c23b4934fb869115e664546bfd54d1f2afd5\"",
+      "etag": "W/\"sfr:computation:v2:0959b4562a3e3bb4c34fa53602b16c4d4a9473341229ac44368c4b9bbfb47027\"",
       "last_modified": null
     },
     "https://stussy.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:a4643cccf3c0cc12c2bb2d51411ae43c3d7f2647a180ad003d69c608a69837b8\"",
+      "etag": "W/\"sfr:computation:v2:4a0c7e87b492baa33762d1e94846d6c59b97d74531907435287d08ff33d9ac3e\"",
       "last_modified": null
     },
     "https://stussy.com.au/products.json?limit=250&page=4": {
@@ -6165,55 +6136,55 @@
       "last_modified": null
     },
     "https://www.universalstore.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:1a1434ece7a7091e4626c072326017c062b6f4abcbaacf5c494adcffc2eab43b\"",
+      "etag": "W/\"sfr:computation:v2:99cdb6cf78f6ef1efb5b17bf41e80f77c532858c8da5823c321e0f88b2cf8817\"",
       "last_modified": null
     },
     "https://www.universalstore.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:7890267c5e689eea6bd698ddbffc2c50db8d88f634ca0b3d8ded997689d73b77\"",
+      "etag": "W/\"sfr:computation:v2:d5bdd429800c68ec3d150b654e6c871f925e74e8ed65e095d31bb5ef2ae28458\"",
       "last_modified": null
     },
     "https://www.universalstore.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:cbe670124af500c239046f9a2d545b313449796c6a47de310f936cc65fb1de27\"",
+      "etag": "W/\"sfr:computation:v2:c3c14224f1203e817bd88960145c61bb6cf4219b129088f677db66d534e5b576\"",
       "last_modified": null
     },
     "https://www.universalstore.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:1282fe3fcd864816b69309f242edb8ca8ebd5fe5b28ff8f998e81e7d509135d0\"",
+      "etag": "W/\"sfr:computation:v2:bb9cf9cc46ba7b841a8659e07855436feacd36ecaa21a626ac65441daf1ef802\"",
       "last_modified": null
     },
     "https://www.universalstore.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:eb901e4a66f033e462a2f1d83bb6f0c8d2170772dc8d227f2f6c0778997e314d\"",
+      "etag": "W/\"sfr:computation:v2:94c1012705924c1fef0ddd45c52181650d72678c0c513b39effa04e827c8973a\"",
       "last_modified": null
     },
     "https://www.universalstore.com/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:fdbd95ecdb1f7b9fd314fb0b1c21376a135848fc1b4329342f3815f49178f128\"",
+      "etag": "W/\"sfr:computation:v2:675327c369f8fc4a13189a40f355c74efb7be54d91b4505edccfc1e891d21fa9\"",
       "last_modified": null
     },
     "https://www.universalstore.com/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:95aa4e2bac85165866f11afbe55e7b8199e0f614e2905950513885f608b8b360\"",
+      "etag": "W/\"sfr:computation:v2:52aa6198d0cfed7859b04c06256cd584c067fbdb56b1225f11a5a32193359ece\"",
       "last_modified": null
     },
     "https://www.universalstore.com/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:86842808e70c3426d1d2d75cf4624adc590c8ec5f578b2cbbbd7d3ffa9d9dabe\"",
+      "etag": "W/\"sfr:computation:v2:60ab4599fbc50b2a94ab15ae82d84e7464273f6f29e5b38f1659905d5a8e8fd6\"",
       "last_modified": null
     },
     "https://au.youngla.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:b39f796b5243b771474beb2a97f0615a0b9aee8b08ede3d392d2a48527afa7ec\"",
+      "etag": "W/\"sfr:computation:v2:ef5151c464d4cdc8441d0d9d7d4b23ad1f607833111578bc07f8c5fe0a269d7d\"",
       "last_modified": null
     },
     "https://2xu.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:31244016c6a3e64628d6802207c68a1648672c7fe2205b41a6d09e5e598e6762\"",
+      "etag": "W/\"sfr:computation:v2:7317881ae1b4ec892cad578dc7d1ec13c8682e5e869d51b21a0ba51674cdf998\"",
       "last_modified": null
     },
     "https://2xu.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:eb7802931fc8e9b4ad994738d3b2c2db9ccee0753843144f2052fdc501f1bbe3\"",
+      "etag": "W/\"sfr:computation:v2:a1cebf026c7924349714508da2bf2f79a58bbdc5b00522962f4f02c127903f87\"",
       "last_modified": null
     },
     "https://2xu.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:2efeb52c3024b97a74be569d661db14e806d5dec9a41a649a536fc8909985319\"",
+      "etag": "W/\"sfr:computation:v2:d540339ca22cc3e6402a48a79add823287c71d2d860899162bda11a44b581f74\"",
       "last_modified": null
     },
     "https://2xu.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:5d109b3f381fcb9f682608ec9879aae42d314161650d537819fe1981b531bba2\"",
+      "etag": "W/\"sfr:computation:v2:eb34d8624f931b81804fb1959017f05538798e429ca5c41265aabae9c2c121c6\"",
       "last_modified": null
     },
     "https://2xu.com/products.json?limit=250&page=5": {
@@ -6229,7 +6200,7 @@
       "last_modified": null
     },
     "https://boandtee.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:ff0c5a8ea8c423ff84f3ea1f636f682fe6629a633eea3e4ae4a740b76af6d201\"",
+      "etag": "W/\"sfr:computation:v2:3766d4e516ceb5ed38d2c5e318d399f9acf5918dd09668cd32b4aeabbd6575b2\"",
       "last_modified": null
     },
     "https://www.bonds.com.au/": {
@@ -6245,35 +6216,35 @@
       "last_modified": null
     },
     "https://www.countryroad.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:70cabe51d9341d75f092c0d049e3f73affb59f609120817819f3b80d6b74d64d\"",
+      "etag": "W/\"sfr:computation:v2:ccb9a23d4212ba8046523602807b20f4a4a5cf58ae3161bee402856ffe0a308d\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:9282fa5baa673cc13eee0f8f57cb73200cb4d244117b2ff606ca1e1aeec65713\"",
+      "etag": "W/\"sfr:computation:v2:3c578fe4a11c12c92a5b2f8c052bd4bdc8cd0be78a54bb739ee6f5dbfc202166\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:445bd5c3208f686e22c78593b658942b2a5387c3e391e4ef5c288fb936e707ed\"",
+      "etag": "W/\"sfr:computation:v2:99240a7cf98b240d61867ed7d5708ccf7d2bcbd3ff818758fa5f90d5097b1bc9\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:4595a1244c784060d7e596d7be0ccbac27a256a76217dbe1d92b871a0e8a4bb7\"",
+      "etag": "W/\"sfr:computation:v2:1a73c90c5c47f562399f34a9db91027bb554d0c7cc25fcf899ebba831f3ea61e\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:0fb45bb0b8992c8df986b71da4b07a1440a90560c8add3a0ea6bb3fdff5e71a7\"",
+      "etag": "W/\"sfr:computation:v2:bbc166e2faf0d0a9fcff75afc2ee0f12bccad98d924033d73a9b71e62de2a879\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:4332d8248a4dd466a63dc5dc1792021dbfebc8d513eea4f59f3c054da0668a35\"",
+      "etag": "W/\"sfr:computation:v2:fc6d52fcb1d616c9e73441a6b55e7f79f39e31170012e2604ba8b99dc40d2ce3\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:4148e9e8208d23021dd66b52b068a1121d8c7cc3e513b06a764e68eb4ec0825f\"",
+      "etag": "W/\"sfr:computation:v2:64ef1a75ecdad64c9d4851d89635959ef39f87dfdf71ebfa251079dc9ba786a2\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:2d6c918d0014c344f770059d79cab208805e54d119bc1b230c709f0a6bc2a645\"",
+      "etag": "W/\"sfr:computation:v2:90f71e0f481851c44542b5830189decfbb01e0426b2f2b7d375b9950b4bb9f2a\"",
       "last_modified": null
     },
     "https://www.davidjones.com/": {
@@ -6293,15 +6264,15 @@
       "last_modified": null
     },
     "https://echt.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:df1148679aaeb1af181f814b09d097f41bc0ddd20d178f75445cb811e1f5d256\"",
+      "etag": "W/\"sfr:computation:v2:d0dfc7057641a550dc740b45fab92de413a361c4bbba947f4048df5fd188eaf2\"",
       "last_modified": null
     },
     "https://echt.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:115250295f2c5dda2b97d5316d1e4dfaaf6843d6ed8fa2a9fb5525167974271c\"",
+      "etag": "W/\"sfr:computation:v2:7c66ec4912edec8bd9dd3e991e9b0310e3be54bc19b6012d7d8913cab1887d0d\"",
       "last_modified": null
     },
     "https://echt.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:36bf6ca5896866bd6e1b7cfd5a8f44f1bc0560f8ca3428bf06ff1c0ddecff4db\"",
+      "etag": "W/\"sfr:computation:v2:c14154735583501e7ce75e4a24b06175851bad934d735fb54f0c2c9c3131e965\"",
       "last_modified": null
     },
     "https://echt.com.au/products.json?limit=250&page=4": {
@@ -6325,63 +6296,63 @@
       "last_modified": null
     },
     "https://www.generalpants.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:3472418ed94d6d193d6da3efe7811f641a1e9b456f049a3ab7b1f2b5a4d0f20b\"",
+      "etag": "W/\"sfr:computation:v2:08ca0760785b7d40514e278fc1616f411e439cd45ecc64c8ec152900a7b6b7a1\"",
       "last_modified": null
     },
     "https://www.generalpants.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:41ec7ab7293d2461a3f6046689cef1fddc8a2ceedcb45b1da4ce0d063b9c12ab\"",
+      "etag": "W/\"sfr:computation:v2:108cec89d4fe42f6c9adedf99b7a50b19c6459a2162d6ddeff2df0370f209ceb\"",
       "last_modified": null
     },
     "https://www.generalpants.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:08de7e9b51bc2270df0e95915d017bfadf9df793bc6bbdaa4553deed731dfaae\"",
+      "etag": "W/\"sfr:computation:v2:69449844c2f67a18e3165bc5e7038cea9ee4c871fe396e674a866b33281e1162\"",
       "last_modified": null
     },
     "https://www.generalpants.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:b35dd8a80d9658eb9cf26712ad42c38de4621aa342fc8ec346e635a64ffaca23\"",
+      "etag": "W/\"sfr:computation:v2:57da4a57c8befdfe9871c6b4f5ede157c6da53f595fe655967b5fd830b8d2e24\"",
       "last_modified": null
     },
     "https://www.generalpants.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:24ae01aea3609087bb6293740e50183c73fd89371b81ffe7bedaaf1ec2f06f88\"",
+      "etag": "W/\"sfr:computation:v2:f8e045d5ca5f1b3245aa44262f320f0775ed892af163ce4d98bca9c629c7e0b6\"",
       "last_modified": null
     },
     "https://www.generalpants.com/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:d8bb6b2cebf8ebdc436511b8cac8cf3dccc1f7413076a1f47cf7a1d08bdb8a04\"",
+      "etag": "W/\"sfr:computation:v2:716cdf9f0b9c6c7ebab1dd97340ff22c1e3f7ecf4719bd89ba62048fbb7f2961\"",
       "last_modified": null
     },
     "https://www.generalpants.com/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:5bdd09ccbc4e434796e94bc1dadadd2d99d549fc452327344a77624e4a2e80d9\"",
+      "etag": "W/\"sfr:computation:v2:fa6d67cc777407a96797741a1b570ef232d387017aba6dd0adb8e965cf9a91c4\"",
       "last_modified": null
     },
     "https://www.generalpants.com/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:b03cf483029ed0b1529d25102ab2fd1136862991e90eec331f43685eb4aac3a0\"",
+      "etag": "W/\"sfr:computation:v2:dd3a9404b8cffede3c64a6a520a20d595d5f05b7f2fa7cf0314f3c04caefb1f4\"",
       "last_modified": null
     },
     "https://levis.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:a6e78e5d8af531e12f7436834e471ee55a000a3b744028c7b744cbbf32143a06\"",
+      "etag": "W/\"sfr:computation:v2:f229f6c30339a71e88cedec92980383ac7fc6d4c24e5f997cdeb7257f44e1ca0\"",
       "last_modified": null
     },
     "https://levis.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:12fbf53b2c969bc262d8bb7982049493666efcb180364fcf393b47fbbdd1c0e1\"",
+      "etag": "W/\"sfr:computation:v2:3c9d808f0e3e8090a74666cc471b062f0401f73ef08ff5c83c10b759fb56581c\"",
       "last_modified": null
     },
     "https://levis.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:fa2cf9340bdc62d828f4d09cbbfc53b81a4552d5796c7ceed1a1708285cdd681\"",
+      "etag": "W/\"sfr:computation:v2:f7817d0c429411998d8b19636bee41b236959ff10cb3386b9d8e977e8c1dfdc4\"",
       "last_modified": null
     },
     "https://levis.com.au/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:d87ea694e3a7ea2a375117d86cd266a66006ab2984b8accf3e59bbbe94354efd\"",
+      "etag": "W/\"sfr:computation:v2:5b75c8d4c3f746edb87cf5a8fe1a5266f1e6b5c8b295b72ed7ca9360716821cd\"",
       "last_modified": null
     },
     "https://levis.com.au/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:0e5d7338397d9f99fe265ea71dad8a0c86669c298f1f4a038e02c7fab0c81b72\"",
+      "etag": "W/\"sfr:computation:v2:b862e7a35ac488e8c58d479f231ee3bb93759a33375495d589701b32ec1db17b\"",
       "last_modified": null
     },
     "https://www.logitech.com/en-au": {
-      "etag": "W/\"1psbxl\"",
+      "etag": "W/\"15p21bh\"",
       "last_modified": null
     },
     "https://www.logitech.com/en-au/shop/deals": {
-      "etag": "W/\"e0k1cs\"",
+      "etag": "W/\"nwbinq\"",
       "last_modified": null
     },
     "https://www.logitech.com/products.json?limit=250&page=1": {
@@ -6389,75 +6360,75 @@
       "last_modified": null
     },
     "https://www.lornajane.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:904d3149d96b76bdccccbe587a02c81b7ba1e5a841090b8977770b1f116a1363\"",
+      "etag": "W/\"sfr:computation:v2:71ddfc1b05072b225a0e7f72299a3f9cfb77e0866bab2fa920e1f1b84f2492a5\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:c1aeb003c6d997f5d8e746ac01f4ca3e4dbc69cd3fc0d01a6035e993e107b30b\"",
+      "etag": "W/\"sfr:computation:v2:9bb437bb7c0504da86071ad5cba86ef8856150014034c501e12a729496a2d0ee\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:c2f205e0b7d984a5f2d0b5ab994927af0eea74cf2acec4d0896be9aa4f137dca\"",
+      "etag": "W/\"sfr:computation:v2:3c7535fae71e499d342e02175772d44d64113108a83ffabcf2291cf99de7d563\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:e3eb8fe0ede56c41e6082e06651c8e53b355a40dc556e001f59a18c118ada53b\"",
+      "etag": "W/\"sfr:computation:v2:30e3fa3694748edbcff5c40128048dcca1f20d4e8dcaa7a6403309fdf1e15b12\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:be5c9a548f0fa046a37dbf2fe7763d16a1e02b21fa3b5d8c8f28feec663be51f\"",
+      "etag": "W/\"sfr:computation:v2:24f9d9b08f12056fe0d9fa9e312833d8560fd2f4c20b50f378145dd8b8829367\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:be57ebb2f031ba80e9626f22297a3dcbee7806fe88fc4d031693ac3a2f26615a\"",
+      "etag": "W/\"sfr:computation:v2:fdd208fe399b44149e0fa6ee15a4c9f8e81e45ba8ce9d11107d343982314d31d\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:5c62d16064542d5cb03298b09b8b98084ac6de03c40f247b839881c1570ac65f\"",
+      "etag": "W/\"sfr:computation:v2:bd2474a5dc9a537a22e92480b01499757dab008137c93afe90d1305736e32dbc\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:1910e1b6ba1acdc467f0295a262b159fd79555bcc2e53ad3438dc6784bb12430\"",
+      "etag": "W/\"sfr:computation:v2:5118779a88f138ce4d3942d7d697ea6a66c72e9a0e944cc23f7ebed29190ffd2\"",
       "last_modified": null
     },
     "https://musclenation.org/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:c5296cfe9f60ab8e0c98464ce1252818c1eeffe8a3c100cef0ef7fb57f046eb3\"",
+      "etag": "W/\"sfr:computation:v2:38bac42706a59911d46f0980bd3d21e1733bb28afe2fea0ff670d3436b1edce2\"",
       "last_modified": null
     },
     "https://musclenation.org/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:4c2ab8a22c5a1251698fcbc9fc58c5934c90619e31493dcb44252879a69a6313\"",
+      "etag": "W/\"sfr:computation:v2:90c497452723603d2924b55cacfe756391ca80d05159b0617f34c8d962191d59\"",
       "last_modified": null
     },
     "https://musclenation.org/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:8dc5f63698a3a45b80c55e3f4eb2da91c1bbf110d6df9f0f6b919be91981c613\"",
+      "etag": "W/\"sfr:computation:v2:c7cf809d823023f3c81ebd12a341ac41f7e990642fe504e19195a3c0cc03087f\"",
       "last_modified": null
     },
     "https://musclenation.org/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:6e7acfff398f75a44855d2faae5c5cffeb0361eec3350f1981ff4ef62ed744b2\"",
+      "etag": "W/\"sfr:computation:v2:0924ddfb8924693cee7b4c12168e7861e6e0bd9b8eeab024fda04aaeac9684ab\"",
       "last_modified": null
     },
     "https://musclenation.org/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:cf1342570b3186c57fdd64a0a111376d984ef321db6264bd5be6ae10b55bed38\"",
+      "etag": "W/\"sfr:computation:v2:d05c232ef745ecd5244e98115c7885e3907dba3f1d207da4d1fbbe021038f5e8\"",
       "last_modified": null
     },
     "https://musclenation.org/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:9230773a6216e9875b2be7d4a59dc8e05a4da4dad23c0a48ed3776ff044b7625\"",
+      "etag": "W/\"sfr:computation:v2:e92efdf005db5eebdb350b967a7f8cd1b894974a4bc45f31afd3578e5e85fadc\"",
       "last_modified": null
     },
     "https://musclenation.org/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:30743a040268da99ce8a94335aa485e0ff09a359765bc441553304f5fb62ce67\"",
+      "etag": "W/\"sfr:computation:v2:7026bd73200a49ecea21f33b97defbb16946cdb64a08e0944266724629b15277\"",
       "last_modified": null
     },
     "https://musclenation.org/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:86fc49e1cdb256d98cd999467064edda71b3d0dffb37a00bcbcabd92ff01cd75\"",
+      "etag": "W/\"sfr:computation:v2:285f1866206f145655fe0b804d0c9461b82329667d89fa66006ef4739136590a\"",
       "last_modified": null
     },
     "https://nimbleactivewear.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:90096b2ec9381bc6466997c25043c340d2df9f695ea8e3a7244f5972c2608572\"",
+      "etag": "W/\"sfr:computation:v2:b619acb97e92646993033f70cc3134223cfabaceb7df5511d001971994c0d4d9\"",
       "last_modified": null
     },
     "https://nimbleactivewear.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:c72b77f6736cb215ca7fafb5413fa679e0699dd6565cd6ca6f96aa5e15353cd9\"",
+      "etag": "W/\"sfr:computation:v2:81f7b3b58db8e7afbe49da1893116553e2a64773d97616adf8f10262d7d4a63d\"",
       "last_modified": null
     },
     "https://www.officeworks.com.au/": {
@@ -6477,91 +6448,91 @@
       "last_modified": null
     },
     "https://au.oneractive.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:5d461124e253e5b37880bad003af9f4b31cf58562f35f9dbf50b9f8b65912514\"",
+      "etag": "W/\"sfr:computation:v2:3fbaaa55eee2dc7a825cd5401252d6c3296871ee66a84355d138a5361ba7632d\"",
       "last_modified": null
     },
     "https://au.oneractive.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:84ef61dd2bef11a756bab3b8b442e9d197f407935cd0e873c25e8c7b53a625ba\"",
+      "etag": "W/\"sfr:computation:v2:cfd8551f64694fe67065fb4725711d0397e86eac084766ce3b20edd9fd73a039\"",
       "last_modified": null
     },
     "https://au.oneractive.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:5020e52b250325755e0653f1961ea3548900291eca2bcbf28f35561a65f53f1f\"",
+      "etag": "W/\"sfr:computation:v2:679d838fc8f85dd7be152ecf31dee104a341a098acb4eda2b7b8c5ffb0815570\"",
       "last_modified": null
     },
     "https://au.oneractive.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:e56280d50068529cb0c87222ccbc6dd6402d8af85e8c9059c9500c82ed0864f5\"",
+      "etag": "W/\"sfr:computation:v2:fd96913515c9eaa764ff2683d81182aff153058802a20eb841300df88dd8cfc8\"",
       "last_modified": null
     },
     "https://au.oneractive.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:f478c2ca094c373400083352ad5d5a3266b1069621e00397f0fa6739323352d9\"",
+      "etag": "W/\"sfr:computation:v2:50679058f185c74a850357313c9085a5ee94e55714c806f193e831e798ceac62\"",
       "last_modified": null
     },
     "https://au.oneractive.com/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:1f7e4a7c9e935ad69bb2cd9677bbb9c821be9a5cda9741b1467a283720f65925\"",
+      "etag": "W/\"sfr:computation:v2:490bc5421a2938b72f0576a1bd8396a93495f4b2836ffe57c4c9042b394511aa\"",
       "last_modified": null
     },
     "https://au.oneractive.com/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:295c6e3d8f50c0e2326e5e58984f5c7608c952c903a8f7f23955e3aa0f6bafef\"",
+      "etag": "W/\"sfr:computation:v2:40185a67d0ec15de7957bc36d3cc99ea250fe1eddfb324567d5a0de03c5b6c68\"",
       "last_modified": null
     },
     "https://au.oneractive.com/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:0257ae3314bffc72bfdf9add17a48c9b138a541222d99368e2795f8742d4b21f\"",
+      "etag": "W/\"sfr:computation:v2:c1b12e6345ac265acf41e621808a233733c1eff5eafdd9075095d8ef9bdfb9cd\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:4479d5e3853d0d5cc645dec22d66b9284d7d1a26513644d48018d946d0bfe46b\"",
+      "etag": "W/\"sfr:computation:v2:d2e14331fcd36c76c54c7db6dea9d997f6f33363ec2dbbee9f2a64be3bd12354\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:51b2e4ffd82cb4bbf1530bb07ef26a0c5bfe575310e41b1e4c13da4f96aea896\"",
+      "etag": "W/\"sfr:computation:v2:fac89cb539bf06a019762d7dc7c0ca938a474b9def6da80e5690ac585c069c4f\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:661fb4dde1fe4b6438f6a9e9fb722c402f21fadb1437457d43fd3c72abef12a0\"",
+      "etag": "W/\"sfr:computation:v2:c7103ef8aae67fa9d39a7dd563469c2f867e0a75dc9786792d15315d792f5ea4\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:d20d6d421ca62370bbac073979eb9bf61db643575704d3f0f82df0443aaa5e66\"",
+      "etag": "W/\"sfr:computation:v2:4eb30dbe62a20bbf2baea951d5cc37572233b3155d4f493f42d855ebe730b8d5\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:047314b9326be28f46eba367a728aa07e4bf7930580d3c3e24c6e91816c623e7\"",
+      "etag": "W/\"sfr:computation:v2:690244ef7e21dd13899591c5ec7096d25caf2dfacb615e20004d160ca2a603d2\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:c0f0fd89d77a04c467a03b3493c5f7f05c446bda26a944f8000646dcd47f1303\"",
+      "etag": "W/\"sfr:computation:v2:97d10c2a23829a10b51d4ab62e3d33be5f63955929673a850df70fc221238358\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:cf230cc708d233678e16890b1c64c7bd22fa1c95c261bf965dde157fd9d5f12c\"",
+      "etag": "W/\"sfr:computation:v2:cf82062f1411e17459a2d57c59fdc2483eaefb4f2a56dbedafe853adac4b7199\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:7e5b3e3803ab47020f2a861cb2deace00728b8a2c34c16986d902f0b9f8b2561\"",
+      "etag": "W/\"sfr:computation:v2:92108277761637989f10feaed6351bf6b07c69f8a96c4bea949d62b290dedac0\"",
       "last_modified": null
     },
     "https://www.reebok.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:b0c5787c38426072ac44ca36340294ac920f965596394f78102fde8b717623d1\"",
+      "etag": "W/\"sfr:computation:v2:63085432e04f331d446763e02938f61936308006c1a28fb780a5fc496070be02\"",
       "last_modified": null
     },
     "https://www.reebok.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:491737aa0d21ed0eb3f84233500ed86938148e94a69bed3ed6a41efe741ecb68\"",
+      "etag": "W/\"sfr:computation:v2:5c9341070771a561fa7c0a06da85da1dab4f159d59f2a4a3e673acfc23fb81c1\"",
       "last_modified": null
     },
     "https://www.reebok.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:3e623a709cc4a2316d0a9f88696ffbe69cf07430c4ffc70deb0e9b4bfd222a79\"",
+      "etag": "W/\"sfr:computation:v2:af0134a0407530aaecc39cc16e5f0d6a708bf8dafa63b4352effe23d07bffe42\"",
       "last_modified": null
     },
     "https://www.reebok.com.au/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:a6eba35e39f69c3ca2edac9fb3ddc064f49a5a91a204a8dbe26e9e88ebd6e1d3\"",
+      "etag": "W/\"sfr:computation:v2:4331437799fa2e0c9f5e0cb208a663bd8ab77eb2f5900c8a8adc10d280139098\"",
       "last_modified": null
     },
     "https://www.reebok.com.au/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:4b4280ac60636c52db5db8db1481223093149c43559f945cadf63e2b4552d5c1\"",
+      "etag": "W/\"sfr:computation:v2:0cb4a8acae714772c9773fb41bbe23979ccc935fb1415927486120869d569e85\"",
       "last_modified": null
     },
     "https://www.reebok.com.au/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:a2e11dc50a72aeae3d4d9b56916d5acc93e2047b2cb57166f5df90322c5e3c8e\"",
+      "etag": "W/\"sfr:computation:v2:ee75d4dd0988ddce6e1336ca090c757eaf1c7f22b38d0f47c2f5af6a0e06629a\"",
       "last_modified": null
     },
     "https://store.sony.com.au/": {
@@ -6633,15 +6604,15 @@
       "last_modified": null
     },
     "https://evdnce.com/pages/help-center": {
-      "etag": "W/\"sfr:computation:v2:094727f115caf9f2460991037c6fd7fe1cda02f4d7532589c8cf622ca76e129f:7af6f576f2667f8e9103bcd321ae538b\"",
+      "etag": "W/\"sfr:computation:v2:4fc7bec08437338070b6e9e7b055d89caaf5b3401799cf461e4b80dc7981f0b2:573e005cfa6d88d960d98537ee06224c\"",
       "last_modified": null
     },
     "https://www.aybl.com/pages/returns": {
-      "etag": "W/\"sfr:computation:v2:3aee743f296538d18bc5af028bf7ef174114459233d88a007902f1b8d061bbdc:3a181a162af044a0527d6c161ef8a790\"",
+      "etag": "W/\"sfr:computation:v2:4f5ed15c86e8e51fb45e784d9b2fced236dd6e3ab3a6ef5381df31ab2a6246dd:8f991d4b594a5a7d9c18f16815bc7aed\"",
       "last_modified": null
     },
     "https://www.aybl.com/pages/shipping": {
-      "etag": "W/\"sfr:computation:v2:293eefb08b3f7a8c049cacc00f2c1cbfd78f00669703f5abfa24212e54f8c1d9:03529028711cd8648e1c494f452f1769\"",
+      "etag": "W/\"sfr:computation:v2:d43c809e69e7bcd401e89ca6c68d6e878d2bcc98be875a01dc5df80c04e75599:83b2ef618fc4eb00df206f8d76fa54e0\"",
       "last_modified": null
     },
     "https://www.dell.com/en-au/shop/lp/return-policy": {
@@ -6673,91 +6644,91 @@
       "last_modified": null
     },
     "https://stax.com.au/policies/refund-policy": {
-      "etag": "W/\"sfr:computation:v2:223365a41bc40518675cd925fbc544eaa94928570d4030d5e594d2cf94666224:fc4c0ee56c6390de9ef8e1be3f4d7cc3\"",
+      "etag": "W/\"sfr:computation:v2:df9dedc7b72c6611ff97af56775d2891cd03cc0850ad3fe4ebb974d1e5c75084:b4baf0bd687f46da16944efc36dd2825\"",
       "last_modified": null
     },
     "https://stussy.com.au/pages/shipping-returns": {
-      "etag": "W/\"sfr:computation:v2:97c8f997a5e8a694eec3bf480969d185858a5cdd6907faa6e9cf2149e40ce11f:b4221bd8f9c8cc6c8b948cc9be6a8dfa\"",
+      "etag": "W/\"sfr:computation:v2:df3f38a4e9143f2a87d89acf77eea0d5af35e1d3f76d03d195b17bce73f19047:8e502f42c92fc15b9f74db2d857db300\"",
       "last_modified": null
     },
     "https://www.universalstore.com/pages/all-returns": {
-      "etag": "W/\"sfr:computation:v2:2236b5d4b699f5773cdaf5d4857bbb19291d3dec96531804accce08649317d14:50f1541e72e0c777f60775808af6a420\"",
+      "etag": "W/\"sfr:computation:v2:cd1ca5c8ecec77acaca15d087654c3ed56377889c3563f2143ee8be0f2db051d:646a4f9646914f4fc58872703662077a\"",
       "last_modified": null
     },
     "https://www.universalstore.com/pages/shipping": {
-      "etag": "W/\"sfr:computation:v2:bdec794eb58a6512d796672508765e43bfd106c86b4d2f5a8423d759d541291d:ecdc320fb0c64e933d2c5017bdac112d\"",
+      "etag": "W/\"sfr:computation:v2:66601790d304ae8472f2c95f3572ae223253e9d0d5ec8f6d54191da50321a94a:a44d45b09528748b1826037d72ba9655\"",
       "last_modified": null
     },
     "https://2xu.com/pages/terms-and-conditions": {
-      "etag": "W/\"sfr:computation:v2:630b8c0a5aa84e6344d4cff1c661c6a639e1dd48a038a7740afe15f8e350c674:6bc3b4a27db524799b7314996e0d1b57\"",
+      "etag": "W/\"sfr:computation:v2:1acfc4752f51d681ade8bb45948fd195673fc5a31ae21c8bb8c27019bf873a6d:ffd7ba0910e12eb349899f4f2692e65d\"",
       "last_modified": null
     },
     "https://2xu.com/pages/shipping-and-tracking": {
-      "etag": "W/\"sfr:computation:v2:503fc6663cc7dd0670d762cfbb350fa4a797af989ccdd00abc951fd9c46fbe55:4467b53600cce0ebb7a460d514b7c799\"",
+      "etag": "W/\"sfr:computation:v2:debc3f191587ded9cc3cc1793116f5355391ac5360919eab957b52359b856580:617429410b21eca2e4551dd3ed1b3969\"",
       "last_modified": null
     },
     "https://boandtee.com/pages/returns-information": {
-      "etag": "W/\"sfr:computation:v2:3f87a18ac9827b42c0337b9dbfbb6c2545234c16501206cabcc369780c92effb:2b2cc646957adca0abea5f46a61889d4\"",
+      "etag": "W/\"sfr:computation:v2:ecd0fd2d45b2d0a31c625b54a48a50c9a659c51c00234bfa589a8b96c98f5740:d6692887491a8776e46fa211fb5a0807\"",
       "last_modified": null
     },
     "https://boandtee.com/pages/delivery": {
-      "etag": "W/\"sfr:computation:v2:c609adfda5faf26a4adb56869a9b839bf4e83f468d13bf5a3bcd706d7bc85df2:84633956ae7152cfb4683e4e00c35455\"",
+      "etag": "W/\"sfr:computation:v2:43802634e73a336cdb57db52451eb22ddcfc6e049f31c516d94466ea05344fcf:54b9af0dcb58e9054984f62dde6342d7\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/pages/returns": {
-      "etag": "W/\"sfr:computation:v2:855de24742afa937e3be9bb701944b424115db61a37c0456bc09e8c66d605c69:d24787cee2aa54a8c74c7361602b004d:523ae92f51ab4c6ab538d33c99a3c12e\"",
+      "etag": "W/\"sfr:computation:v2:1a48a625f2df0b23511c6ff5bb2e1cf7c3522cab26f63d46ccd442bb5b7103c0:e8773520f890b0c0fe37d7b6b503b161:523ae92f51ab4c6ab538d33c99a3c12e\"",
       "last_modified": null
     },
     "https://www.countryroad.com.au/pages/delivery": {
-      "etag": "W/\"sfr:computation:v2:f0a22a2e225b9580a6354c41ee25f265f554543abab0fb74299de3bee8915470:5f64ca070e8db0ca3d4d9e6046bd46c8:523ae92f51ab4c6ab538d33c99a3c12e\"",
+      "etag": "W/\"sfr:computation:v2:3c350e9a3cd1485f4f976a750f95ae84e5f0e695a8852630675d9462ec531c30:859b2362beca28d03490a54a32811dcc:523ae92f51ab4c6ab538d33c99a3c12e\"",
       "last_modified": null
     },
     "https://www.footlocker.com.au/en/terms/terms.html": {
-      "etag": "W/\"b820c-S5mwgnS30hGW4wAC8ZIqVp6f3m4\"",
+      "etag": "W/\"b8289-Fm1V6h+gXmAXiWxNVyi9SgxHlao\"",
       "last_modified": null
     },
     "https://www.generalpants.com/pages/returns": {
-      "etag": "W/\"sfr:computation:v2:a202668065d67e0ad14756f462fa7cca89ffa8ae866a301e26b9eb3c1108f40e:62f619a2e6b41ae1c596b782e6561aaa\"",
+      "etag": "W/\"sfr:computation:v2:c4100d5ef24c657720e65149fd5f24b35953534e6c8f8b86b9b67b6dff328f20:cc24f67722a6e1f4a2e67eaf8b88ee53\"",
       "last_modified": null
     },
     "https://www.generalpants.com/pages/delivery": {
-      "etag": "W/\"sfr:computation:v2:431da9a5e4a186affa8cc5e24ee9d683e7a09e65c768980f53a0674ad4ad28a3:d0c2ad5c72544c09725847007718c0b3\"",
+      "etag": "W/\"sfr:computation:v2:a531a3cfd66da3606b88738921534f2fdeef7c828178524fbd5a8012bdf5ee9d:b6a525895c89144c74aa5148d3e451f7\"",
       "last_modified": null
     },
     "https://levis.com.au/policies/refund-policy": {
-      "etag": "W/\"sfr:computation:v2:2e1924afcc5ee013eee826c37a955bb645f3a6e6077c763b9816d84067148992:b0a4247e2cf40ea34cc1ddb08c89a190\"",
+      "etag": "W/\"sfr:computation:v2:8ed62b4c28b390f64fbebf928b8134bc5ee0465ca376a824b44798555388c6d2:63058720be58d3bc4ead3a3ec1510916\"",
       "last_modified": null
     },
     "https://levis.com.au/policies/shipping-policy": {
-      "etag": "W/\"sfr:computation:v2:31a3d25e60492318f34940040a20b7b959cf4dc3900ebce63f699c80273f5238:702c6417972653a5972dbfffd1e1acee\"",
+      "etag": "W/\"sfr:computation:v2:94c72fc7dac861f10aea34863587b4c3b4a8b62d9ab08109c9867c2d13c20f96:6bc2fd96873b75f798e6c388bc3ce787\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/pages/returns-exchanges": {
-      "etag": "W/\"sfr:computation:v2:f008808a3d8b0291c4a5644288b443ff9e59cfaf0817bf30607546424e9a3e85:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:2a212e01f35db2259167d804456389e8a2588ac097f37943be4fb5a697d00c9a:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/pages/shipping-information": {
-      "etag": "W/\"sfr:computation:v2:426f8a7089c434a0b5600f292ce85486db19b7e0c32a852677f18e110fca7090:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:98456f101956d99e83d12bb8f2da86e56eaad089dd50ab94dcd3bd4e093ec7d5:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://nimbleactivewear.com/pages/what-is-your-returns-policy": {
-      "etag": "W/\"sfr:computation:v2:e12877f3a56766dd62c734872bb61fc9e7adb00845dcfeffc50c62c713fd2c40:4c69f9fbc9ef4768f59826f231caefc1\"",
+      "etag": "W/\"sfr:computation:v2:41d0ffdb1dc53469fc24649c1ff0fe7dfd9e2a4be0fbc70f653628bd40bfa460:ff32817ccab904206d4db33509432cc5\"",
       "last_modified": null
     },
     "https://nimbleactivewear.com/pages/shipping": {
-      "etag": "W/\"sfr:computation:v2:159bcc74329fdda7815dad006099f313f190668b95069c428eae4de5ea1ecdbb:52ec797d22af4f5a1e926b2a56a4e42c\"",
+      "etag": "W/\"sfr:computation:v2:ed41eea8231ae04ce9fad6d98bb1c6a581d32f2cfa591d578631bb2d95c9333b:99730eed6afc07c1faa15f42dde4fa67\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/pages/returns": {
-      "etag": "W/\"sfr:computation:v2:ff298643b36101c8c645c43971128f944e8d99572b086f532f9558f45ec6f5fc:90e2e8beb58aa6a240fb7fade206f755\"",
+      "etag": "W/\"sfr:computation:v2:ed58ad6d9e812ccf6d5db83ef6f6ceef3c651ff4fb0cacfa689a1568610dd0d7:e72379cc200f11f4dad0161c6fc1bb7e\"",
       "last_modified": null
     },
     "https://www.pe-nation.com/pages/shipping": {
-      "etag": "W/\"sfr:computation:v2:779b81ff3122e30767733e5c7c64603dd8bc668547408440a6269b0fe7204096:c33db7918d21e938f004f552bc26fb88\"",
+      "etag": "W/\"sfr:computation:v2:064d151176fe934b7b8dbe8e936543e0392c8dbc7159964329357096b80ad18c:ca4d0e32b65f0b4a8ad4b443efdfe721\"",
       "last_modified": null
     },
     "https://www.aloyoga.com/pages/returns-exchanges": {
-      "etag": "W/\"sfr:computation:v2:3538518988a542ac05cf895ac374360bf15fa7a789fcd634fb3eee95cb70250f:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:8c1dc6b5af8611239ba2c51c8892a1a0cad0c5e171c6bb48e5f28471dd9ff198:b83397bfc4f9466438b3c9592b50da9f\"",
       "last_modified": null
     },
     "https://www.dyson.com.au/deals/black-friday": {
@@ -6777,7 +6748,7 @@
       "last_modified": null
     },
     "https://reebok.com.au/collections/black-friday": {
-      "etag": "W/\"sfr:computation:v2:8a0740f763ea2bceaba4ed99dcb2850178833c69253387376ee4d272ff4c1f2f:f635ef7fd264255cdbab16fbd4906839\"",
+      "etag": "W/\"sfr:computation:v2:d093f11d5734f5b00ec5afab1909b59b8296d94ed7d70b3d4f33b3c42ff69545:c9f601b1b4df2ab6fd2aef3177096e07\"",
       "last_modified": null
     },
     "https://www.lornajane.com.au/collections/black-friday ": {
@@ -6785,19 +6756,19 @@
       "last_modified": null
     },
     "https://musclenation.us/collections/black-friday-all": {
-      "etag": "W/\"sfr:computation:v2:2adf64d1f4eb877ca9ab007ba49a475bec46533d88c4786e6280ff2c34c41939:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:b1efa088c269db206b673a3f7125ee14574399656e1589c7c4de901fc2d569a0:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://musclenation.us/collections/black-friday-womens": {
-      "etag": "W/\"sfr:computation:v2:4d7da4a5845419f2d90608bd3267d18bf5d9453b13b40d3a95beae87e51d1bdb:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:c33c00f35cbeb9b8cad1047518834afb6b7c1dc680cea3f5dac62f90dc40032a:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://nimbleactivewear.com/collections/black-friday-sale": {
-      "etag": "W/\"sfr:computation:v2:38ee478c734a585211ae0811da39e46ac7852c3e6fd9461b8cc5d55cd53d7eb7:b2f7ffa3dd358eeda6ea067753216f97\"",
+      "etag": "W/\"sfr:computation:v2:5831ee47a721b4a8fa62e87c7cc68b5ce5f908b452cc6d049c1903398fbb7724:0317009ed3ef019bc31057b281bce86c\"",
       "last_modified": null
     },
     "https://eliteelevensporting.com/pages/black-friday-faqs": {
-      "etag": "W/\"sfr:computation:v2:6264af03d4f47fa56d3114dfc8cd2caf3006b7e9e6488f82a8af3da3d639a624:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:8cf04e7ed630f61ca024f99ecf125ba177694843f322855ff70e1f41d31e4af8:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://www.hallensteins.com/au/c/clothing": {
@@ -6805,7 +6776,7 @@
       "last_modified": null
     },
     "https://au.puma.com/au/en/black-friday": {
-      "etag": "\"6s1ua9oa35fupv\"",
+      "etag": "\"fodrfq2t58fvdy\"",
       "last_modified": null
     },
     "https://boandtee.com/collections/singles-day": {
@@ -6825,7 +6796,7 @@
       "last_modified": null
     },
     "https://www.pe-nation.com/en-us/collections/black-friday-sale-sports-bras": {
-      "etag": "W/\"sfr:computation:v2:db6b4e960fa64b4e7abf2b142f69f7313f557199b58a7f6b530fbf9067d45649:f0578f87e5b7009a6fb2e58d9c89d657\"",
+      "etag": "W/\"sfr:computation:v2:16b33977abb740f44e4b967373ab092f41a946ccb5c3f716c52f5b491a9450cb:ee77107d499d58b92e794ba9247e54d3\"",
       "last_modified": null
     },
     "https://au.puma.com/au/en/sale/singles-day": {
@@ -6833,7 +6804,7 @@
       "last_modified": null
     },
     "https://www.aloyoga.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:f8ee829f1df205d75d33e66afa7b9ba9f53f1e81e1b9ca12eade778a4f4a1d91\"",
+      "etag": "W/\"sfr:computation:v2:db7bd3b296bd32e0264562b55c52a2d4da959006041c39e5bb908c7a093d84fb\"",
       "last_modified": null
     },
     "https://www.rebelsport.com.au/sale-and-offers/sale/black-friday-sale": {
@@ -6853,7 +6824,7 @@
       "last_modified": null
     },
     "https://stax.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:81543d248e9d88feeac421019b35dfa99d3bb3913cea20756a399c72040d8a40\"",
+      "etag": "W/\"sfr:computation:v2:d119f51af7e85f7dd4fa9661346dc81865d82ff67bc46b49b5a8b7ef908a337b\"",
       "last_modified": null
     },
     "https://au.youngla.com/collections/new-launch": {
@@ -6865,11 +6836,11 @@
       "last_modified": null
     },
     "https://salomon.com.au/collections/black-friday": {
-      "etag": "W/\"sfr:computation:v2:f220d78e4eed043dc10e0947a3d0e10c996fcc46c9c77c0e04c96bbf7f7b6b00:e121d3e93389ed59a26f7fd4fa9d2201\"",
+      "etag": "W/\"sfr:computation:v2:4c7ab0830d834f20ce73e328f29a01037b23c79762bbd3781f3726ef4625afc7:e3a1a966cdedd77d97fbc4f11ca5218f\"",
       "last_modified": null
     },
     "https://salomon.com.au/collections/mens-black-friday": {
-      "etag": "W/\"sfr:computation:v2:99df27c2d376b696b7075ac766c473caaecabac95511c1d4ba6e6d81dcdc2b21:36b76f14d43cb0665829b307aafb4e43\"",
+      "etag": "W/\"sfr:computation:v2:a8f3bce1c20801bc4b000689ba88716ee4c787c8fff1b1c9956287794dc86bd0:f1069db8344bc9a71f653572bb0ae397\"",
       "last_modified": null
     },
     "https://au.youngla.com/collections/coming-soon-for-her": {
@@ -6877,7 +6848,7 @@
       "last_modified": null
     },
     "https://au.youngla.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:ca995c759bb0880fc367868af4f44b0c36042b1aac3c348efd795514925703c5\"",
+      "etag": "W/\"sfr:computation:v2:7ec4d5c53291b9628f15ad5dfc3de3492e14875c5ddbe4536e2cb3385a290094\"",
       "last_modified": null
     },
     "https://www.officeworks.com.au/shop/officeworks/b/black-friday-3d-print-deals": {
@@ -6973,15 +6944,15 @@
       "last_modified": null
     },
     "https://au.representclo.com/products.json?limit=250&page=6": {
-      "etag": "W/\"sfr:computation:v2:15e486d0efe220af5adcd8b63ba2bb6bd0523aecc0c82f040c466d98e25a3ce7\"",
+      "etag": "W/\"sfr:computation:v2:0314620238e8bd61f48944b306385d5e0b60341c1f6e920c526609a39b9060aa\"",
       "last_modified": null
     },
     "https://au.representclo.com/products.json?limit=250&page=7": {
-      "etag": "W/\"sfr:computation:v2:6db5a1b900ae1a644d8499792821e14cfd4d91293a45460d7e88cf86f4d138dc\"",
+      "etag": "W/\"sfr:computation:v2:aff68a487873947ad817ea1785f50a34a13134e90513e514d0d331758010921c\"",
       "last_modified": null
     },
     "https://au.representclo.com/products.json?limit=250&page=8": {
-      "etag": "W/\"sfr:computation:v2:a24d966e2747c398eea96299057a653e202a6aafec38ea8e87dc506d54c93b24\"",
+      "etag": "W/\"sfr:computation:v2:0b0416a5c09a89ab7a18c381b6fc9586e45a8895e8eff3a136c1bdd05d4cdbf2\"",
       "last_modified": null
     },
     "https://www.thegoodguys.com.au/deals/black-friday-tvs": {
@@ -7001,7 +6972,7 @@
       "last_modified": null
     },
     "https://au.puma.com/au/en/sale": {
-      "etag": "\"y0nd5ij9mrgv5z\"",
+      "etag": "\"v6xz77i2gvgvu2\"",
       "last_modified": null
     },
     "https://reebok.com.au/collections/black-friday-taf": {
@@ -7049,7 +7020,7 @@
       "last_modified": null
     },
     "https://www.culturekings.com.au/collections/black-friday-3-for-99": {
-      "etag": "W/\"sfr:computation:v2:e9a5dacaae366f024166df561dd2ff623a0cfdf716d7efe1a91853c48407e4f3:f42b232442b137a1a251f9dbdbce1050\"",
+      "etag": "W/\"sfr:computation:v2:4f1e6b6191a80d0b356aaf6dd66b0716124fb0543bb47c7ee8338e1dd74a876f:d37d67bc5e7dc2e73e85a378e236c515\"",
       "last_modified": null
     },
     "https://www.culturekings.com.au/collections/black-friday-2-for-99": {
@@ -7057,15 +7028,15 @@
       "last_modified": null
     },
     "https://www.culturekings.com.au/pages/back-catalogue": {
-      "etag": "W/\"sfr:computation:v2:91374227756ae886833cf4f7733ec66fc804d5da8e301dc6eb096bf499180cd5:45439a580f976b621098e4bf0aed88e8\"",
+      "etag": "W/\"sfr:computation:v2:4aa8a1e06658b5e88e5e19220bccd412a7b85229d86d73b02f895b9ba603ed1c:912d8bc9a0efb2d663b120a1891a7283\"",
       "last_modified": null
     },
     "https://www.nike.com/au/w/black-friday-2phlm": {
-      "etag": "\"dkcyovz02z7wum\"",
+      "etag": "\"p5uiopagrk7vdm\"",
       "last_modified": null
     },
     "https://www.nike.com/au/w/black-friday-running-shoes-2phlmz37v7jzy7ok": {
-      "etag": "\"czy1zjlxgi7ohi\"",
+      "etag": "\"37c42lvd237oh3\"",
       "last_modified": null
     },
     "https://www.nike.com/au/w/black-friday-lifestyle-shoes-13jrmz2phlmzy7ok": {
@@ -7073,8 +7044,8 @@
       "last_modified": null
     },
     "https://www.apple.com/au/shop/goto/gifts/black_friday_event": {
-      "etag": "\"ff293ce95488d7efd26dc769680ebed4\"",
-      "last_modified": "Mon, 21 Dec 2026 05:32:31 GMT"
+      "etag": "\"557d4cb77ec90883baaa7d3b84962417\"",
+      "last_modified": "Mon, 21 Dec 2026 15:22:56 GMT"
     },
     "https://www.officeworks.com.au/shop/officeworks/c/technology/headphones-earphones/apple-airpods": {
       "etag": null,
@@ -7113,7 +7084,7 @@
       "last_modified": null
     },
     "https://www.lskd.co/pages/black-friday": {
-      "etag": "W/\"sfr:computation:v2:8ba373dd4aa92803977b929245370b4a8a5fc0836bc5d3326c56e41d4665756d:d278a205dfbdda926b8bdcd1fc1ed3cb:6a799e849fc6603d1f4754e78898dba9\"",
+      "etag": "W/\"sfr:computation:v2:f308ccd0acb69a81b41e5c31f2484505a5d8601c9953887676dc8b6da66c057d:2b039fcc9f0ed490c836330807d9259c:6a799e849fc6603d1f4754e78898dba9\"",
       "last_modified": null
     },
     "https://au.youngla.com/collections/coming-soon": {
@@ -7125,12 +7096,12 @@
       "last_modified": "Mon, 16 Nov 2026 22:28:36 GMT"
     },
     "https://levis.com.au/collections/black-friday": {
-      "etag": "W/\"sfr:computation:v2:9be04f6e3c8d9509608fd0240d15eee904b1e412e76fc42488a879b3d4d97e31:ecf592636580a4824c5095b76e4c1ba2\"",
+      "etag": "W/\"sfr:computation:v2:ba532c5941bab1327abeec25d2023525f6d5004fb7c48ee08190bf0124050fcb:e1adcd906bb4d252833bdf40175f1ab6\"",
       "last_modified": null
     },
     "https://www.apple.com/au/shop/goto/gifts/black_friday_event/terms_conditions": {
-      "etag": "\"f2177ad89d4f38d2626411ea3a6d8fcb\"",
-      "last_modified": "Mon, 21 Dec 2026 05:45:46 GMT"
+      "etag": "\"add8e7e72554e91d6ca82ea09d7d2fad\"",
+      "last_modified": "Mon, 21 Dec 2026 15:34:19 GMT"
     },
     "https://www.bonds.com.au/stories/warehouse-clearance-top-50/cyber-monday.html": {
       "etag": null,
@@ -7193,23 +7164,23 @@
       "last_modified": null
     },
     "https://evdnce.com/collections/black-friday": {
-      "etag": "W/\"sfr:computation:v2:ac416887672d43413ecee48821826408b4c9a65e7a959bb87721c618ede6b356:7292e22c1390b589de840e80ced48756\"",
+      "etag": "W/\"sfr:computation:v2:d9af703aa196be12baab17ea1620a27fd6c65fc45cd93fa3f1888ef72c3b1a58:fdc70e3d85d14039da2077b62bd06e91\"",
       "last_modified": null
     },
     "https://www.gluestore.com.au/products.json?limit=250&page=1": {
-      "etag": "W/\"sfr:computation:v2:96f4be476da0f55ff24d5a10511729ed0539f2d7e228c1df9ab834d128715be1\"",
+      "etag": "W/\"sfr:computation:v2:e864b67235b64030b7e0d058476f0c82d8e9663cdf85da6950dd17f1aeb1ff41\"",
       "last_modified": null
     },
     "https://www.gluestore.com.au/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:54036822e91a9eab1a751959f6213ac3ed823fc8fb98d57d07346316b1a7bf82\"",
+      "etag": "W/\"sfr:computation:v2:86c60fa86961042a051a966abfbdb68bd139b893ebf33e3d42325647b11e86b8\"",
       "last_modified": null
     },
     "https://www.gluestore.com.au/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:2711d47119037d80addad6ceb8c7056f8404f5a35e7bd8a4d093e9b5f2079db0\"",
+      "etag": "W/\"sfr:computation:v2:0ef6c1aecb5f84ecd9c7795c8eeaad42ce579c908b322909820138b948af61f7\"",
       "last_modified": null
     },
     "https://evdnce.com/collections/mens-new-for-black-friday": {
-      "etag": "W/\"sfr:computation:v2:e8c03e5dc1c6b09563f7d5f32d1217a64b917a9dd531cce7298637f43ecdcba0:c4672fd353284c36ae80473ea012a2c9\"",
+      "etag": "W/\"sfr:computation:v2:8d41a5c49d2a789013f1416c0a5ab2f8ff9e20f55a915cd727df872a98df3dd6:7f45eec6348b872df0b86576c9114220\"",
       "last_modified": null
     },
     "https://boandtee.com/collections/black-friday-main-event-up-to-70-off-us": {
@@ -7253,7 +7224,7 @@
       "last_modified": null
     },
     "https://2xu.com/collections/cyber-monday-daily-deals": {
-      "etag": "W/\"sfr:computation:v2:3b0acc5320bad80fd6d4539d01b939de3cac749b816a5a88250de6160dd94e17:97b1046974ffef51201fd6582379c607\"",
+      "etag": "W/\"sfr:computation:v2:8994697538ea56eb5aaab8043e9468324fdefd18a314e907c33c46c949eb5a43:ae6c8dd356bbe31312031af4639ac8e3\"",
       "last_modified": null
     },
     "https://cottonon.com/AU/co/women/womens-cyber-monday/womens-cyber-tops/": {
@@ -7261,7 +7232,7 @@
       "last_modified": null
     },
     "https://www.lornajane.com.au/collections/black-friday-cyber-monday": {
-      "etag": "W/\"sfr:computation:v2:7a15d253f6f568600892164dc2f66ac6ebd82bcaf713163bde044b42d776b716:62b1a0a3e6f38515e1ba729bee211379\"",
+      "etag": "W/\"sfr:computation:v2:f8168454461643faf15250264450dea2aad3f796130ee31b4606ed511563c94e:62b1a0a3e6f38515e1ba729bee211379\"",
       "last_modified": null
     },
     "https://www.dyson.com.au/deals/cyber-week": {
@@ -7269,7 +7240,7 @@
       "last_modified": null
     },
     "https://www.gluestore.com.au/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:67142058b2b6c4fc5c70c3a008fca946c42ffe357639b89c7714b9eef6785ecc\"",
+      "etag": "W/\"sfr:computation:v2:a98d634fdc845b504d484977edfe4c483b83bb7696024694aa13569a1505475e\"",
       "last_modified": null
     },
     "https://www.officeworks.com.au/shop/officeworks/b/black-friday-fitness-wearables": {
@@ -7293,31 +7264,31 @@
       "last_modified": null
     },
     "https://boandtee.com/pages/coming-soon": {
-      "etag": "W/\"sfr:computation:v2:80e23de8e928433064992b99c16fde066da9716defd62fdcfc6922f4211b1703:896496d1d552d40a4c29bb3fd4ba9fe6\"",
+      "etag": "W/\"sfr:computation:v2:6f5d40ac42e59900a10a353765a502a1cabb4d8e75235f54fd305d02e1c1e403:9bc25b5de8a35e48bac456846e1e2b49\"",
       "last_modified": null
     },
     "https://adanola.com/products.json?limit=250&page=2": {
-      "etag": "W/\"sfr:computation:v2:72b0bcd214d8ee1fe78941f9d1ba8d46501dc9c5873684641e66f36343fdf0e3\"",
+      "etag": "W/\"sfr:computation:v2:678ddcd6942b374657a23fb265370bc795cbc8c1741be98f7333f13ef98ce567\"",
       "last_modified": null
     },
     "https://adanola.com/products.json?limit=250&page=3": {
-      "etag": "W/\"sfr:computation:v2:82fe91a4ba0c1dfa24c5af3f1df4b44e18638564f69963dc36620e4ecceb4e99\"",
+      "etag": "W/\"sfr:computation:v2:eb50db2536a81aa42ed13c608fef3463b076d4542b7a36d24e65f9b95e44d61c\"",
       "last_modified": null
     },
     "https://adanola.com/products.json?limit=250&page=4": {
-      "etag": "W/\"sfr:computation:v2:e621666a0cb426563546b2810fe2f382a28ba4266b688bc91c46a8e792dafcc1\"",
+      "etag": "W/\"sfr:computation:v2:56921dea30c4ee0748ea7025db34d8d44f45563e5ce24c8329dad5c49ddd3301\"",
       "last_modified": null
     },
     "https://adanola.com/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:3f61b430a594b1a97c9ac7e21bee9746cba1803bd840ab00ee864207c24d4a69\"",
+      "etag": "W/\"sfr:computation:v2:074350a1d347eb12499c16f1f953405b7f5658334a7fadaca72bbe75693a00ea\"",
       "last_modified": null
     },
     "https://us.echt.com.au/collections/boxing-day-early-access": {
-      "etag": "W/\"sfr:computation:v2:289114a716cd32809f08f6a406a508fecd94fa8865b1806158862a9845752219:5d8bc0b30cdb07854f18e5a2a4c0c859\"",
+      "etag": "W/\"sfr:computation:v2:a2847f38460268693fcf61bbae1355292cd3fe8261a778d85e02d579317581e4:e0344f2b7afb96291148cf086b25f8e8\"",
       "last_modified": null
     },
     "https://www.gluestore.com.au/products.json?limit=250&page=5": {
-      "etag": "W/\"sfr:computation:v2:fb75851099847caf1130cbda1ac9bf117b6163f034ee76c59ab838c264804919\"",
+      "etag": "W/\"sfr:computation:v2:d7c2e1ab6c9e9a0975466bce602226bc9359e9d928a4396bab4d6b22c63e1107\"",
       "last_modified": null
     }
   }
