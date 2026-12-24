@@ -2,7 +2,10 @@ name: Scan retailers and deploy dashboard
 
 on:
   schedule:
-    - cron: "17 */6 * * *" # every 6 hours (UTC); off the hour to avoid GitHub's busy :00 slot
+    # UTC includes the evening before the earliest Sydney start.
+    - cron: "17 */6 22-30 9 *"
+    - cron: "17 */6 * 10-11 *"
+    - cron: "17 */6 1-13 12 *"
   workflow_dispatch: # "Run workflow" button = manual scan now
     inputs:
       only:
@@ -23,7 +26,48 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  season:
+    runs-on: ubuntu-latest
+    permissions: {}
+    outputs:
+      end: ${{ steps.dates.outputs.end }}
+      active: ${{ steps.dates.outputs.active }}
+      calendar: ${{ steps.dates.outputs.calendar }}
+    steps:
+      - name: Check the inclusive Sydney season
+        id: dates
+        shell: python
+        run: |
+          import os
+          from datetime import date, datetime, timedelta
+          from zoneinfo import ZoneInfo
+
+          def window(year):
+              nov = date(year, 11, 1)
+              thanksgiving = nov + timedelta(days=21 + (3 - nov.weekday()) % 7)
+              friday = thanksgiving + timedelta(days=1)
+              return friday.replace(month=9), friday + timedelta(days=14)
+
+          assert window(2026) == (date(2026, 9, 27), date(2026, 12, 11))
+          assert window(2027) == (date(2027, 9, 26), date(2027, 12, 10))
+          assert window(2030) == (date(2030, 9, 29), date(2030, 12, 13))
+          today = datetime.now(ZoneInfo('Australia/Sydney')).date()
+          start, end = window(today.year)
+          active = start <= today <= end
+          if today > end:
+              start, end = window(today.year + 1)
+          summary = f'Sydney check {today} | Active {active} | Season {start} through {end}'
+          print(summary)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              print(f'end={end}', file=output)
+              print(f'active={str(active).lower()}', file=output)
+              print(f'calendar={summary}', file=output)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary_file:
+              print(summary, file=summary_file)
+
   scan:
+    needs: season
+    if: github.event_name == 'push' || needs.season.outputs.active == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -44,7 +88,10 @@ jobs:
         env:
           NOTIFY_URL: ${{ secrets.NOTIFY_URL }}
           NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
-        run: python scanner/notify.py
+        run: |
+          # A delayed job must not send after the last Sydney midnight.
+          if [[ $(TZ=Australia/Sydney date +%F) > "${{ needs.season.outputs.end }}" ]]; then exit 0; fi
+          python scanner/notify.py
       - name: Commit refreshed data
         if: github.event_name != 'push'
         run: |
