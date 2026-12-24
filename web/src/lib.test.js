@@ -29,6 +29,8 @@ const mk = (id, name, status, pct, extra = {}) => ({
   sale: { status, discount_max_pct: pct, start: null, date_basis: 'unknown', ...extra.sale },
   policy: { returns: extra.returns || {} },
 })
+// Freeze the fixture before Charlie's launch so the expected status never ages.
+const beforeLaunch = new Date('2026-11-05T00:00:00Z')
 const B = [
   mk('a', 'Alpha', 'LIVE', 30, { returns: { free_returns: 'YES', free_return_postage: 'NO' } }),
   mk('b', 'Bravo', 'UPCOMING', null, { sale: { date_basis: 'unknown' } }),
@@ -37,12 +39,12 @@ const B = [
 ]
 
 test('filters keep free returns and free return postage separate', () => {
-  assert.deepEqual(filterBrands(B, { view: 'free_returns' }).map((b) => b.id), ['a', 'c'])
-  assert.deepEqual(filterBrands(B, { view: 'free_return_shipping' }).map((b) => b.id), ['c'])
+  assert.deepEqual(filterBrands(B, { now: beforeLaunch, view: 'free_returns' }).map((b) => b.id), ['a', 'c'])
+  assert.deepEqual(filterBrands(B, { now: beforeLaunch, view: 'free_return_shipping' }).map((b) => b.id), ['c'])
 })
 
 test('confirmed-upcoming filter excludes unconfirmed dates', () => {
-  assert.deepEqual(filterBrands(B, { view: 'upcoming' }).map((b) => b.id), ['c'])
+  assert.deepEqual(filterBrands(B, { now: beforeLaunch, view: 'upcoming' }).map((b) => b.id), ['c'])
 })
 
 test('regular sales are separate from Black Friday', () => {
@@ -72,8 +74,8 @@ test('status sort puts soonest confirmed launch first', () => {
 })
 
 test('search and live filter', () => {
-  assert.deepEqual(filterBrands(B, { q: 'char' }).map((b) => b.id), ['c'])
-  assert.deepEqual(filterBrands(B, { view: 'live' }).map((b) => b.id), ['a'])
+  assert.deepEqual(filterBrands(B, { now: beforeLaunch, q: 'char' }).map((b) => b.id), ['c'])
+  assert.deepEqual(filterBrands(B, { now: beforeLaunch, view: 'live' }).map((b) => b.id), ['a'])
 })
 
 test('sort by discount desc puts nulls last; favourites first', () => {
