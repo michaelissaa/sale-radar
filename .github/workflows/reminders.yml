@@ -4,7 +4,11 @@ name: Black Friday launch reminders
 # launch times, so a 4-hour sale isn't missed between the 6-hourly scans.
 on:
   schedule:
-    - cron: "5 * * * *"
+    # UTC includes the evening before the earliest Sydney start.
+    - cron: "5 * 22-30 9 *"
+    - cron: "5 * * 10-11 *"
+    - cron: "5 * 1-13 12 *"
+    - cron: "37 4 15 1-9,12 *"
   workflow_dispatch:
 
 permissions:
@@ -15,7 +19,68 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  season:
+    runs-on: ubuntu-latest
+    permissions: {}
+    outputs:
+      end: ${{ steps.dates.outputs.end }}
+      active: ${{ steps.dates.outputs.active }}
+      calendar: ${{ steps.dates.outputs.calendar }}
+    steps:
+      - name: Check the inclusive Sydney season
+        id: dates
+        shell: python
+        run: |
+          import os
+          from datetime import date, datetime, timedelta
+          from zoneinfo import ZoneInfo
+
+          def window(year):
+              nov = date(year, 11, 1)
+              thanksgiving = nov + timedelta(days=21 + (3 - nov.weekday()) % 7)
+              friday = thanksgiving + timedelta(days=1)
+              return friday.replace(month=9), friday + timedelta(days=14)
+
+          assert window(2026) == (date(2026, 9, 27), date(2026, 12, 11))
+          assert window(2027) == (date(2027, 9, 26), date(2027, 12, 10))
+          assert window(2030) == (date(2030, 9, 29), date(2030, 12, 13))
+          today = datetime.now(ZoneInfo('Australia/Sydney')).date()
+          start, end = window(today.year)
+          active = start <= today <= end
+          if today > end:
+              start, end = window(today.year + 1)
+          summary = f'Sydney check {today} | Active {active} | Season {start} through {end}'
+          print(summary)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              print(f'end={end}', file=output)
+              print(f'active={str(active).lower()}', file=output)
+              print(f'calendar={summary}', file=output)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary_file:
+              print(summary, file=summary_file)
+
+  # Public repositories lose scheduled workflows after 60 days of inactivity.
+  # Keep a monthly record of the next season without accessing any mail secrets.
+  calendar:
+    needs: season
+    if: github.event.schedule == '37 4 15 1-9,12 *' && needs.season.outputs.active == 'false'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh the off-season calendar only
+        env:
+          SUMMARY: ${{ needs.season.outputs.calendar }}
+        run: |
+          echo "$SUMMARY" > .github/sale-calendar.txt
+          git config user.name "sale-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/sale-calendar.txt
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh next Black Friday season dates"
+          git pull --rebase origin main && git push
+
   remind:
+    needs: season
+    if: needs.season.outputs.active == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -27,7 +92,10 @@ jobs:
         env:
           NOTIFY_URL: ${{ secrets.NOTIFY_URL }}
           NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
-        run: python scanner/notify.py --reminders
+        run: |
+          # A delayed job must not send after the last Sydney midnight.
+          if [[ $(TZ=Australia/Sydney date +%F) > "${{ needs.season.outputs.end }}" ]]; then exit 0; fi
+          python scanner/notify.py --reminders
       - name: Record sent reminders
         run: |
           git config user.name "sale-radar-bot"
